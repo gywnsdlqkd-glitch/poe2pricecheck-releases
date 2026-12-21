@@ -38,9 +38,9 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르
 - **읽는 것**: 클립보드에 들어온 글 가운데 게임의 아이템 글만 읽습니다. 게임 메모리 · 화면 · 파일은 읽지 않습니다.
 - **보내는 곳**: 거래소(poe.kakaogames.com 또는 pathofexile.com) — 검색 조건, poe.ninja — 화폐 환율, github.com — 새 버전 확인. 그 밖의 곳으로는 아무것도 보내지 않습니다. 거래소로 가는 요청에는 프로그램 이름 · 버전과 문의 주소(이 저장소)가 함께 갑니다.
 - **로그인 없음**: 계정 비밀번호 · 세션 쿠키를 묻지도 쓰지도 않습니다. "내 매물 시세표"는 입력한 계정 이름으로 공개된 매물만 검색합니다.
-- **게임 입력**: 기본 설정(Ctrl+C)에서는 게임에 아무 입력도 보내지 않습니다. 설정에서 단축키를 다른 키로 바꾼 때에만, 그 키를 한 번 누를 때 복사 키(Ctrl+Alt+C)를 한 번 보냅니다.
-- **관리자 권한**: 단축키를 바꿨고 게임이 관리자 권한으로 도는 경우(카카오판)에만 윈도우 허용 창을 띄워 관리자 권한으로 다시 켜집니다.
-- **저장하는 곳**: `%APPDATA%\Poe2PriceCheck` (설정 · 거래소 데이터). 지울 때는 프로그램 폴더와 이 폴더를 지웁니다.
+- **게임 입력**: 게임에 보내는 입력은 고급 복사 키(Ctrl+Alt+C) 한 번뿐입니다 — 옵션 등급까지 읽기 위해서입니다. Ctrl+C(또는 설정에서 정한 단축키)를 한 번 누를 때 한 번만 보내고, 그 밖의 키·마우스 입력은 보내지 않습니다.
+- **관리자 권한**: 게임이 관리자 권한으로 도는 경우(카카오판)에만 윈도우 허용 창을 띄워 관리자 권한으로 다시 켜집니다. 그래야 고급 복사가 게임에 닿고, 게임 화면을 누를 때 시세 창이 바로 빠집니다. 처음 한 번 허용하면 다음부터는 허용 창 없이 켜집니다.
+- **저장하는 곳**: `%APPDATA%\Poe2PriceCheck` (설정 · 거래소 데이터). 지울 때는 프로그램 폴더와 이 폴더를 지웁니다. 관리자 권한을 허용한 적이 있으면 작업 스케줄러의 `Poe2PriceCheck Elevated` 작업도 지웁니다.
 - 거래소 요청 한도를 지킵니다. 한도에 가까워지면 검색을 잠시 늦춥니다.
 
 ## 알아 둘 점
@@ -90,9 +90,9 @@ Already using it? Use the **Update** button at the bottom right of Settings (gea
 - **Reads**: only item text that the game puts on the clipboard. It does not read game memory, the screen or game files.
 - **Sends**: search filters to the trade site (pathofexile.com or poe.kakaogames.com), currency rate requests to poe.ninja, and update checks to github.com. Nothing else. Requests to the trade site carry the app name, version and a contact address (this repository).
 - **No login**: it never asks for or uses your password or session cookie. "My listings" searches public listings by the account name you type.
-- **Game input**: with the default hotkey (Ctrl+C) it sends nothing to the game. Only if you set a different hotkey, each press sends one copy keystroke (Ctrl+Alt+C).
-- **Administrator rights**: requested only when you set a different hotkey and the game itself runs as administrator.
-- **Stores**: settings and trade data in `%APPDATA%\Poe2PriceCheck`. To remove the app, delete its folder and this one.
+- **Game input**: the only input it sends to the game is one advanced-copy keystroke (Ctrl+Alt+C), so it can read mod tiers. It sends one per press of Ctrl+C (or of the hotkey you set), and no other key or mouse input.
+- **Administrator rights**: requested only when the game itself runs as administrator, so the advanced copy reaches the game and the price window hides as soon as you click the game. After you allow it once, it starts without asking.
+- **Stores**: settings and trade data in `%APPDATA%\Poe2PriceCheck`. To remove the app, delete its folder and this one. If you ever allowed administrator rights, also delete the `Poe2PriceCheck Elevated` task in Task Scheduler.
 - It respects the trade site's rate limits and slows down when close to them.
 
 ## Notes
