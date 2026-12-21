@@ -1,14 +1,104 @@
-# PoE2 시세 확인 (Poe2PriceCheck) — 배포 파일
+# PoE2 시세 확인 (Poe2PriceCheck)
 
-Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르면 거래소 시세를 작은 창으로 보여 주는 프로그램의 배포 파일을 올려 두는 곳입니다.
+[English](#english)
+
+Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르면, 거래소의 비슷한 매물을 찾아 시세를 작은 창으로 보여 주는 무료 프로그램입니다.
+
+![시세 창](images/overlay-ko.png)
+
+## 기능
+- 대표 가격 · 가격 범위 · 신뢰도 — 미끼 매물과 같은 판매자의 중복 매물은 집계에서 뺌
+- 매물 목록 — 판매자가 올린 값 그대로, 줄에 마우스를 올리면 매물 상세
+- 검색 조건 — 체크와 최소·최대값을 바꾸면 자동 재검색, 바꾼 체크는 같은 종류 아이템에서 기억
+- 화폐류 7일 가격 추이 그래프
+- 내 매물 시세표 — 거래소에 올려 둔 내 아이템을 한꺼번에 시세와 비교
+- 카카오 서버 · 글로벌 서버, 한국어 · 영어 화면 (윈도우 언어에 따라 자동)
+- 프로그램 안에서 업데이트
 
 ## 받기
-1. [최신 릴리스](../../releases/latest)에서 `Poe2PriceCheck-<버전>.zip` 을 받습니다.
-2. 원하는 폴더에 압축을 풀고 `Poe2PriceCheck.exe` 를 실행합니다. 쓰는 법은 함께 들어 있는 `사용법.txt` 에 있습니다.
+1. [최신 릴리스](../../releases/latest)에서 `Poe2PriceCheck.exe` 를 받습니다. (설치 없음 · Windows 10/11)
+2. 원하는 폴더에 두고 실행합니다. 업데이트하면 이전 버전 파일이 옆에 남으므로 전용 폴더를 하나 만들어 두는 것이 좋습니다.
+3. 처음 실행할 때 "Windows의 PC 보호" 화면이 뜨면 "추가 정보" → "실행". 서명이 없는 프로그램이라 뜨는 화면입니다.
+4. 안내 창이 뜨고, 작업 표시줄 오른쪽 알림 영역에 돋보기 아이콘이 생깁니다.
 
-이미 쓰고 있다면 프로그램의 설정(톱니 아이콘) 오른쪽 아래 **업데이트** 단추로 받을 수 있습니다.
+이미 쓰고 있다면 설정(톱니 아이콘) 오른쪽 아래의 **업데이트** 단추로 받습니다.
+
+## 쓰는 법
+1. 게임을 "창 모드 전체 화면"으로 둡니다.
+2. 아이템에 마우스를 올리고 **Ctrl+C**. (Ctrl+Alt+C = 옵션 등급까지 읽음)
+3. 큰 숫자가 보통 가격, 그 아래가 매물 목록, 그 아래가 검색 조건입니다. 체크나 수치를 바꾸면 다시 검색합니다.
+4. 닫기 = Esc 또는 ✕. 게임 화면을 누르면 숨습니다. 핀 아이콘을 켜면 숨지 않습니다.
+5. 설정(톱니 아이콘) = 서버 · 리그 · 단축키 · 게임 실행 시 자동 실행.
+6. 내 매물 시세표 = 알림 영역 아이콘 우클릭.
+7. 완전히 끄기 = 알림 영역 아이콘 우클릭 → 종료.
+
+전체 설명은 [사용법.txt](사용법.txt)에 있습니다.
+
+## 이 프로그램이 하는 일
+- **읽는 것**: 클립보드에 들어온 글 가운데 게임의 아이템 글만 읽습니다. 게임 메모리 · 화면 · 파일은 읽지 않습니다.
+- **보내는 곳**: 거래소(poe.kakaogames.com 또는 pathofexile.com) — 검색 조건, poe.ninja — 화폐 환율, github.com — 새 버전 확인. 그 밖의 곳으로는 아무것도 보내지 않습니다. 거래소로 가는 요청에는 프로그램 이름 · 버전과 문의 주소(이 저장소)가 함께 갑니다.
+- **로그인 없음**: 계정 비밀번호 · 세션 쿠키를 묻지도 쓰지도 않습니다. "내 매물 시세표"는 입력한 계정 이름으로 공개된 매물만 검색합니다.
+- **게임 입력**: 기본 설정(Ctrl+C)에서는 게임에 아무 입력도 보내지 않습니다. 설정에서 단축키를 다른 키로 바꾼 때에만, 그 키를 한 번 누를 때 복사 키(Ctrl+Alt+C)를 한 번 보냅니다.
+- **관리자 권한**: 단축키를 바꿨고 게임이 관리자 권한으로 도는 경우(카카오판)에만 윈도우 허용 창을 띄워 관리자 권한으로 다시 켜집니다.
+- **저장하는 곳**: `%APPDATA%\Poe2PriceCheck` (설정 · 거래소 데이터). 지울 때는 프로그램 폴더와 이 폴더를 지웁니다.
+- 거래소 요청 한도를 지킵니다. 한도에 가까워지면 검색을 잠시 늦춥니다.
 
 ## 알아 둘 점
-- 서명이 없는 프로그램이라 처음 실행할 때 Windows 보호 화면이 뜰 수 있습니다. ("추가 정보" → "실행")
-- 게임에 입력을 보내거나 키를 가로채지 않습니다. 클립보드에 들어온 아이템 글만 봅니다.
-- 시세 출처: 거래소 공식 API(매물), poe.ninja(화폐 환율)
+- 팬이 만든 프로그램입니다. Grinding Gear Games · 카카오게임즈와 관계가 없고, 승인받은 프로그램이 아닙니다. 사용에 따른 책임은 사용자에게 있습니다.
+- 거래소 사이트가 바뀌면 한동안 동작하지 않을 수 있습니다.
+- 문의 · 오류 제보: [Issues](../../issues)
+
+## 후원
+프로그램이 도움이 됐다면 창 왼쪽 아래의 "☕ 개발자에게 커피 한잔"으로 응원해 주세요.
+
+---
+
+<a name="english"></a>
+# PoE2 Price Check (Poe2PriceCheck)
+
+A free price-check tool for Path of Exile 2. Hover an item in game, press **Ctrl+C**, and a small window shows what similar items are listed for on the trade site.
+
+![Price window](images/overlay-en.png)
+
+## Features
+- Typical price, price range and a confidence rating — bait listings and duplicate listings from one seller are left out
+- Listings shown at the price the seller set; hover a row for item details
+- Search filters — toggle a stat or edit min/max and it searches again; your toggles are remembered per item type
+- 7-day price chart for currency items
+- My listings — price-check everything you have listed at once
+- Global and Kakao (Korea) realms; English and Korean UI, chosen from your Windows language
+- Updates from inside the app
+
+## Download
+1. Get `Poe2PriceCheck.exe` from the [latest release](../../releases/latest). (No installer · Windows 10/11)
+2. Put it in a folder of its own and run it. Updates keep the previous version next to it.
+3. If "Windows protected your PC" appears, choose "More info" → "Run anyway". The app is not code-signed.
+4. A small window appears and a magnifier icon is added to the notification area.
+
+Already using it? Use the **Update** button at the bottom right of Settings (gear icon).
+
+## How to use
+1. Run the game in "Windowed Fullscreen".
+2. Hover an item and press **Ctrl+C**. (Ctrl+Alt+C also reads mod tiers)
+3. The big number is the typical price; below it are the listings, then the search filters. Change a filter and it searches again.
+4. Close with Esc or ✕. Clicking the game hides the window; the pin keeps it open.
+5. Settings (gear icon): realm, league, hotkey, start with the game.
+6. My listings: right-click the notification area icon.
+7. Quit: right-click the notification area icon → Exit.
+
+## What it does and does not do
+- **Reads**: only item text that the game puts on the clipboard. It does not read game memory, the screen or game files.
+- **Sends**: search filters to the trade site (pathofexile.com or poe.kakaogames.com), currency rate requests to poe.ninja, and update checks to github.com. Nothing else. Requests to the trade site carry the app name, version and a contact address (this repository).
+- **No login**: it never asks for or uses your password or session cookie. "My listings" searches public listings by the account name you type.
+- **Game input**: with the default hotkey (Ctrl+C) it sends nothing to the game. Only if you set a different hotkey, each press sends one copy keystroke (Ctrl+Alt+C).
+- **Administrator rights**: requested only when you set a different hotkey and the game itself runs as administrator.
+- **Stores**: settings and trade data in `%APPDATA%\Poe2PriceCheck`. To remove the app, delete its folder and this one.
+- It respects the trade site's rate limits and slows down when close to them.
+
+## Notes
+- Fan-made. Not affiliated with or endorsed by Grinding Gear Games. Use at your own risk.
+- It may stop working for a while when the trade site changes.
+- Questions and bug reports: [Issues](../../issues)
+
+## Support
+If the tool helps you, "☕ Buy me a coffee" at the bottom left of the window is appreciated.
