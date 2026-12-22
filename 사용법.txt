@@ -20,7 +20,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
     - 설정에서 단축키를 다른 키로 정했으면 그 키로만 열림 (Ctrl+C 로는 열리지 않음)
  3. 창 읽는 법
     - 큰 숫자 = 보통 이 가격 (매물이 주로 쓰는 화폐로 표시 · 옆에 엑잘·신성 환산)
-    - 매물 목록 위 오른쪽 "12 ~ 20 엑잘 · 20건" = 값 범위와 매물 수 (마우스를 올리면 가격대별 매물 수)
+    - 매물 목록 위 오른쪽 "12 ~ 20 엑잘" = 값 범위 (마우스를 올리면 매물 수 · 환율 · 가격대별 매물 수)
+    - 화폐·재료: 가격에 마우스를 올리면 가진 개수의 합과 환율
     - 매물 목록의 값 = 판매자가 올린 값 그대로 (차례는 엑잘 환산값이 낮은 순)
     - 매물 줄에 마우스를 올리면 창 옆에 그 매물의 상세 (속성 · 옵션 · 올린 값 · 판매자)
     - 흐린 줄 = 집계에서 뺀 매물 (오른쪽에 이유)
@@ -33,7 +34,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
     - 최대 칸의 흐린 값 = 그 등급의 최대 수치 (표시만, 검색 미적용 · 휠을 돌리면 그 값부터 적용)
     - 체크를 바꾸면 같은 종류 아이템에서 그 체크를 기억함 (최소/최대값은 기억 안 함)
     - 하늘색 체크박스 = 기본 선택과 다르게 바꿔 둔 줄 (기억한 체크 포함)
-    - 추이 그래프 (화폐류·일부 젬) = 창 아래쪽에 7일 날짜별 값. 마우스를 올리면 그 날의 값
+    - 추이 그래프 (화폐류·일부 젬) = 창 아래쪽에 7일 날짜별 값과 거래량 막대. 마우스를 올리면 그 날의 값과 거래량
     - 매물 0건 = 조건을 하나씩(최대 2개) 빼고 자동 재검색. 가격 아래 "조건 N개 자동 해제" 표시 · 신뢰도 한 단계 낮춤
  5. 닫기 = Esc, ✕. 게임 화면을 누르면 숨음. 핀 아이콘 = 숨지 않음
  6. 창은 화면 한가운데에 뜸. 머리줄을 끌면 그 자리를 기억함 (화면 밖으로는 안 나감)
@@ -52,7 +53,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
  - 시세는 기본 조건으로 낸 값이라 거칠 수 있음. 이상한 줄은 두 번 눌러 확인
 
 
-■ 설정 (창의 톱니 아이콘)
+■ 설정 (창 오른쪽 위의 조절 막대 아이콘)
  - 서버(카카오/글로벌), 리그, 최소값 비율(100 · 90 · 80 · 70%)
  - 단축키: 기본 Ctrl+C. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = Ctrl+C 로 되돌림
    · 다른 키로 정하면: 게임에서 아이템에 마우스를 올리고 그 키 = 고급 복사 후 시세 표시 (Ctrl+C 로는 열리지 않음)
@@ -75,7 +76,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 ■ 새 판으로 바꾸기 (업데이트)
  1. 설정 패널 오른쪽 아래 "업데이트 확인" 단추
-    - 새 판이 있으면 단추가 노랗게 "0.5.0 으로 업데이트"로 바뀜 (톱니 아이콘에도 노란 점)
+    - 새 판이 있으면 단추가 노랗게 "0.5.0 으로 업데이트"로 바뀜 (설정 아이콘에도 노란 점)
     - 누르면 새 판을 받아 바꾸고 프로그램이 조용히 다시 켜짐 (바뀐 버전은 설정 패널에서 확인)
     - 누르지 않으면 아무것도 바뀌지 않음
     - 새 판이 나왔다는 알림 창은 뜨지 않음. 새 판이 있는지는 시작할 때와 하루에 한 번 확인
@@ -97,11 +98,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 
 ■ 알아 둘 점
- - 키를 가로채지 않음. 클립보드에 들어온 아이템 글만 봄
- - 단축키를 정했을 때만 게임에 고급 복사(Ctrl+Alt+C)를 한 번 보냄 (그 밖의 입력은 보내지 않음)
+ - 키를 가로채지 않음. 복사된 글이 아이템 글인지 확인하고, 아니면 저장하거나 보내지 않음
+ - Ctrl+C(또는 정한 단축키)를 한 번 누를 때 게임에 고급 복사(Ctrl+Alt+C)를 많아야 한 번 보냄 (옵션 등급까지 읽으려고 · 그 밖의 입력은 보내지 않음)
  - 거래소는 요청 횟수를 제한함. 창 아래에 "요청 속도 조절"이 뜨면 적힌 시간만큼 기다리기
  - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색"
  - 서버가 카카오여도 매물은 더 빠른 글로벌 주소에서 받음 (같은 시장, 같은 매물·가격)
+   · 한글 이름(베이스·고유 이름)이 든 검색도 이름을 영어로 바꿔 글로벌 주소로 보냄 (영어 이름을 확신할 수 없는 이름만 카카오 주소로 — 대개 한 번 검색한 뒤부터 빨라짐)
    · 매물 줄에 마우스를 올렸을 때 아이템 이름과 일부 옵션이 영어로 보일 수 있음
    · 글로벌 주소가 안 되면 카카오 주소로 받음 (그동안은 예전처럼 느림)
  - 시세 출처: 거래소 사이트(매물), poe.ninja(화폐 환율)
@@ -110,10 +112,16 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
  - 화면 언어: 윈도우 표시 언어가 한국어면 한국어, 그 밖은 영어
  - 창 왼쪽 아래 "개발자에게 커피 한잔": 한국어 화면은 카카오페이 QR 을 띄움 (휴대폰 카메라로 스캔) · 영어 화면은 Buy Me a Coffee 페이지를 브라우저에서 엶
 
+■ 고지
+ - 팬이 만든 프로그램. GGG · 카카오게임즈가 만들거나 승인한 것이 아님. 사용에 따른 책임은 사용자에게 있음
+ - GGG 는 외부 도구가 허용되는지 확인해 주지 않음. 계정 제재가 없다고 보장할 수 없음
+ - This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+
+
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
  - In game, hover an item and press Ctrl+C. The price window opens
- - Gear icon = settings (server, league, hotkey, start with game, update)
+ - Sliders icon = settings (server, league, hotkey, start with game, update)
  - Server: Global for the international realm, Kakao for the Korean realm
  - Item and modifier names follow the game language and the server
- - It only reads item text from the clipboard. It does not hook keys or read the screen
+ - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read the screen
