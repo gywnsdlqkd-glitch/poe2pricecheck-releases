@@ -1,6 +1,6 @@
 # PoE2 시세 확인 (Poe2PriceCheck)
 
-[English](#english)
+**[소개 페이지](https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/)** · [English](#english)
 
 Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르면, 거래소의 비슷한 매물을 찾아 시세를 작은 창으로 보여 주는 무료 프로그램입니다.
 
@@ -11,7 +11,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르
 - 매물 목록 — 판매자가 올린 값 그대로, 줄에 마우스를 올리면 매물 상세
 - 검색 조건 — 체크와 최소·최대값을 바꾸면 자동 재검색, 바꾼 체크는 같은 종류 아이템에서 기억
 - 화폐류 7일 가격 그래프와 날짜별 거래량
-- 내 매물 시세표 — 거래소에 올려 둔 내 아이템을 한꺼번에 시세와 비교
+- 내 매물 시세표 — 보관함 탭을 고르면 거기에 올려 둔 내 아이템을 시세와 비교
 - 카카오 서버 · 글로벌 서버, 한국어 · 영어 화면 (윈도우 언어에 따라 자동)
 - 프로그램 안에서 업데이트
 
@@ -40,7 +40,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르
 - **로그인 없음**: 계정 비밀번호 · 세션 쿠키를 묻지도 쓰지도 않습니다. "내 매물 시세표"는 입력한 계정 이름으로 공개된 매물만 검색합니다.
 - **게임 입력**: 게임에 보내는 입력은 고급 복사 키(Ctrl+Alt+C) 한 번뿐입니다 — 옵션 등급까지 읽기 위해서입니다. Ctrl+C(또는 설정에서 정한 단축키)를 한 번 누를 때 한 번만 보내고, 그 밖의 키·마우스 입력은 보내지 않습니다.
 - **관리자 권한**: 게임이 관리자 권한으로 도는 경우(카카오판)에만 윈도우 허용 창을 띄워 관리자 권한으로 다시 켜집니다. 그래야 고급 복사가 게임에 닿고, 게임 화면을 누를 때 시세 창이 바로 빠집니다. 처음 한 번 허용하면 다음부터는 허용 창 없이 켜집니다.
-- **저장하는 곳**: `%APPDATA%\Poe2PriceCheck` (설정 · 거래소 데이터). 지울 때는 프로그램 폴더와 이 폴더를 지웁니다. 관리자 권한을 허용한 적이 있으면 작업 스케줄러의 `Poe2PriceCheck Elevated` 작업도 지웁니다.
+- **저장하는 곳**: `%APPDATA%\Poe2PriceCheck` (설정 · 거래소 데이터). 지울 때는 설정에서 자동 실행을 끄고 프로그램을 종료한 뒤, 실행 파일(옆에 남은 이전 버전 포함)과 이 폴더를 지웁니다. 관리자 권한을 허용한 적이 있으면 작업 스케줄러의 `Poe2PriceCheck Elevated` 작업도 지웁니다.
 - 거래소 요청 한도를 지킵니다. 한도에 가까워지면 검색을 잠시 늦춥니다.
 
 ## 밴될 수 있나요?
@@ -62,6 +62,8 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르
 <a name="english"></a>
 # PoE2 Price Check (Poe2PriceCheck)
 
+**[Website](https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/)**
+
 A free price-check tool for Path of Exile 2. Hover an item in game, press **Ctrl+C**, and a small window shows what similar items are listed for on the trade site.
 
 ![Price window](images/overlay-en.png)
@@ -71,7 +73,7 @@ A free price-check tool for Path of Exile 2. Hover an item in game, press **Ctrl
 - Listings shown at the price the seller set; hover a row for item details
 - Search filters — toggle a stat or edit min/max and it searches again; your toggles are remembered per item type
 - 7-day price chart and daily trade volume for currency items
-- My listings — price-check everything you have listed at once
+- My listings — pick a stash tab and price-check the items you listed in it
 - Global and Kakao (Korea) realms; English and Korean UI, chosen from your Windows language
 - Updates from inside the app
 
@@ -98,7 +100,7 @@ Already using it? Use the **Update** button at the bottom right of Settings (top
 - **No login**: it never asks for or uses your password or session cookie. "My listings" searches public listings by the account name you type.
 - **Game input**: the only input it sends to the game is one advanced-copy keystroke (Ctrl+Alt+C), so it can read mod tiers. It sends one per press of Ctrl+C (or of the hotkey you set), and no other key or mouse input.
 - **Administrator rights**: requested only when the game itself runs as administrator, so the advanced copy reaches the game and the price window hides as soon as you click the game. After you allow it once, it starts without asking.
-- **Stores**: settings and trade data in `%APPDATA%\Poe2PriceCheck`. To remove the app, delete its folder and this one. If you ever allowed administrator rights, also delete the `Poe2PriceCheck Elevated` task in Task Scheduler.
+- **Stores**: settings and trade data in `%APPDATA%\Poe2PriceCheck`. To remove the app, turn off auto-start in Settings and exit it, then delete the exe (and any older versions next to it) and this folder. If you ever allowed administrator rights, also delete the `Poe2PriceCheck Elevated` task in Task Scheduler.
 - It respects the trade site's rate limits and slows down when close to them.
 
 ## Can I get banned for using it?
