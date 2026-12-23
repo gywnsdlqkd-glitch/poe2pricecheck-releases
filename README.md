@@ -7,7 +7,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+C** 를 누르
 ![시세 창](images/overlay-ko.png)
 
 ## 기능
-- 대표 가격 · 가격 범위 · 신뢰도 — 미끼 매물과 같은 판매자의 중복 매물은 집계에서 뺌
+- 대표 가격 · 가격 범위 · 신뢰도 — 바로 살 수 있는 즉시 구입 매물 기준, 같은 판매자의 중복 매물은 집계에서 뺌 (직접 거래까지 찾으면 유독 낮은 의심 매물도 뺌)
 - 매물 목록 — 판매자가 올린 값 그대로, 줄에 마우스를 올리면 매물 상세
 - 검색 조건 — 체크와 최소·최대값을 바꾸면 자동 재검색, 바꾼 체크는 같은 종류 아이템에서 기억
 - 화폐류 7일 가격 그래프와 날짜별 거래량
@@ -67,7 +67,7 @@ A free price-check tool for Path of Exile 2. Hover an item in game, press **Ctrl
 ![Price window](images/overlay-en.png)
 
 ## Features
-- Typical price, price range and a confidence rating — bait listings and duplicate listings from one seller are left out
+- Typical price, price range and a confidence rating — based on instant buyout listings, with duplicates from one seller left out (if you include in-person trades, suspiciously cheap ones are left out too)
 - Listings shown at the price the seller set; hover a row for item details
 - Search filters — toggle a stat or edit min/max and it searches again; your toggles are remembered per item type
 - 7-day price chart and daily trade volume for currency items

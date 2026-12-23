@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poe2PriceCheck - Path of Exile 2 price checker</title>
+<meta name="description" content="Hover an item, press Ctrl+C, and its trade site price pops up. Free Windows app for Global and Kakao realms.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171c">
+<link rel="canonical" href="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/">
+<link rel="alternate" hreflang="ko" href="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/">
+<link rel="alternate" hreflang="en" href="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/">
+<link rel="alternate" hreflang="x-default" href="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/">
+<meta property="og:title" content="Poe2PriceCheck - Path of Exile 2 price checker">
+<meta property="og:description" content="Hover an item, press Ctrl+C, and its trade site price pops up. Free Windows app for Global and Kakao realms.">
+<meta property="og:image" content="https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/images/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600&family=IBM+Plex+Sans+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="../images/icon.png" alt="" width="32" height="32">Poe2PriceCheck</a>
+  <nav>
+    <a class="wide" href="#features">Features</a>
+    <a class="wide" href="#data">Your data</a>
+    <a class="wide" href="#faq">FAQ</a>
+    <a href="../" hreflang="ko" lang="ko">한국어</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="say">
+    <h1>Press Ctrl+C on an item, see its price</h1>
+    <p class="lead">While playing Path of Exile 2, hover an item and press <kbd>Ctrl+C</kbd>. The app finds similar listings on the trade site and shows a fair price.</p>
+    <a class="get" href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/releases/latest/download/Poe2PriceCheck.exe">Download for free</a>
+    <p class="under">Windows 10/11 · No installer · Global and Kakao realms</p>
+  </div>
+  <div class="show">
+    <img class="item" src="../images/item-en.png" width="444" height="626" alt="Price window for a ring: fair price, listings and search filters">
+  </div>
+</section>
+
+<section class="points" id="features">
+  <h2>Gear prices you can rely on</h2>
+  <ul><li><b>Based on instant buyouts</b>Prices come from listings you can buy right away. If you include in-person trades, suspiciously cheap ones are left out.</li><li><b>Duplicates left out</b>Several listings from one seller count only once.</li><li><b>Change it, search again</b>Toggle a stat or edit a value and it searches again.</li></ul>
+</section>
+
+<section class="feature">
+  <div><h2>Seven days of currency prices</h2><p>See the week's price chart next to daily trade volume, and decide whether to sell now or wait.</p></div>
+  <img src="../images/currency-en.png" width="444" height="294" loading="lazy" alt="Price window for a currency item: price, 7-day chart and trade volume">
+</section>
+
+<section class="feature flip">
+  <div><h2>Check a whole stash tab at once</h2><p>Pick a stash tab and the items you listed in it are compared with the market, the most overpriced and underpriced first.</p></div>
+  <img src="../images/stash-en.png" width="744" height="534" loading="lazy" alt="My listings: listed price, market price and verdict for each item">
+</section>
+
+<section class="steps">
+  <h2>How to use it</h2>
+  <ol><li><b>Download and run</b>It's a single exe. Keep it in a folder of its own.</li><li><b>Press <kbd>Ctrl+C</kbd></b>Hover an item in game and press it. The price window appears.</li><li><b>Adjust the filters</b>Keep only the stats that matter to find closer matches. <kbd>Esc</kbd> closes the window.</li></ol>
+</section>
+
+<section class="data" id="data">
+  <h2>What it reads and where it sends it</h2>
+  <dl><div><dt>Reads</dt><dd>Copied text, to check whether it is a game item. Anything else is never saved to disk or sent. Only the last copied text is kept in memory while the app runs, so the clipboard can be restored. It does not read game memory or the screen.</dd></div><div><dt>Sends</dt><dd>Search filters to the trade site, price requests to poe.ninja, picture requests to GGG's image server and update checks to GitHub. Nothing else.</dd></div><div><dt>Login</dt><dd>Not needed. It never asks for a password or login cookie.</dd></div><div><dt>Game input</dt><dd>At most one advanced copy (<kbd>Ctrl+Alt+C</kbd>) per price check, to read mod tiers. No other key or mouse input.</dd></div><div><dt>Stores</dt><dd>Settings and trade data in <code>%APPDATA%\Poe2PriceCheck</code>.</dd></div></dl>
+</section>
+
+<section class="faq" id="faq">
+  <h2>Questions</h2>
+  <div><details><summary>"Windows protected your PC" appears</summary><p>The app is not code-signed, so Windows shows this screen. Choose "More info", then "Run anyway".</p></details><details><summary>The price window doesn't show over the game</summary><p>Set the game's display mode to "Windowed Fullscreen".</p></details><details><summary>Why does it ask for administrator rights?</summary><p>Only when the game itself runs as administrator, as on the Kakao realm. The rights have to match for the item copy to reach the game.</p></details><details><summary>Can I get banned for using it?</summary><p>Nobody can promise you won't. GGG does not approve third-party tools, and this one is not approved either.</p></details><details><summary>How do I update it?</summary><p>Use "Update" at the bottom right of Settings to check. When a new version is shown, click again to install it.</p></details><details><summary>How do I remove it?</summary><p>Turn off auto-start in Settings and exit the app. Then delete the exe, any older versions next to it, and the <code>%APPDATA%\Poe2PriceCheck</code> folder. If you ever allowed administrator rights, also delete the <code>Poe2PriceCheck Elevated</code> task in Task Scheduler.</p></details><details><summary>Where do I report a bug?</summary><p>Open an issue on <a href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/issues">GitHub</a>.</p></details></div>
+</section>
+
+<section class="last">
+  <h2>Try it on your next drop</h2>
+  <a class="get dark" href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/releases/latest/download/Poe2PriceCheck.exe">Download for free</a>
+</section>
+</main>
+<footer>
+  <p><a href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/releases">Release notes</a><a href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/issues">Report a bug</a><a href="https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases">GitHub</a></p>
+  <p>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</p>
+</footer>
+</body>
+</html>
