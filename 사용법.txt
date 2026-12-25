@@ -1,6 +1,6 @@
 ﻿PoE2 시세 확인 (Poe2PriceCheck)
 
-Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르면
+Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르면
 거래소의 비슷한 매물을 찾아 시세를 작은 창으로 보여 줍니다.
 
 
@@ -15,8 +15,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 ■ 쓰는 법
  1. 게임은 "창 모드 전체 화면"으로 (그래야 창이 게임 위에 보임)
- 2. 아이템에 마우스를 올리고 Ctrl+C
-    - Ctrl+Alt+C = 옵션 등급까지 읽음, 빈 접두어·접미어 조건도 생김
+ 2. 아이템에 마우스를 올리고 Ctrl+E
+    - 옵션 등급까지 읽음, 빈 접두어·접미어 조건도 생김
     - 설정에서 단축키를 다른 키로 정했으면 그 키로만 열림 (Ctrl+C 로는 열리지 않음)
  3. 창 읽는 법
     - 큰 숫자 = 보통 이 가격 (매물이 주로 쓰는 화폐로 표시 · 옆에 엑잘·신성 환산)
@@ -56,8 +56,9 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 ■ 설정 (창 오른쪽 위의 조절 막대 아이콘)
  - 서버(카카오/글로벌), 리그, 최소값 비율(100 · 90 · 80 · 70%)
- - 단축키: 기본 Ctrl+C. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = Ctrl+C 로 되돌림
-   · 다른 키로 정하면: 게임에서 아이템에 마우스를 올리고 그 키 = 고급 복사 후 시세 표시 (Ctrl+C 로는 열리지 않음)
+ - 단축키: 기본 Ctrl+E. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = Ctrl+E 로 되돌림
+   · 게임에서 아이템에 마우스를 올리고 그 키 = 고급 복사 후 시세 표시 (Ctrl+C 로는 열리지 않음)
+   · 전처럼 게임의 복사 키로 열려면 칸을 누르고 Ctrl+C 입력
    · 카카오판(게임이 관리자 권한)은 프로그램이 알아서 관리자 권한으로 다시 켜짐
      (윈도우 허용 창에서 "예" — 처음 한 번. "아니요"면 단축키가 전달되지 않음)
    · 한 번 허용하면 작업 스케줄러에 "Poe2PriceCheck Elevated" 작업이 등록되어 다음부터 허용 창 없이 켜짐
@@ -100,7 +101,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 ■ 알아 둘 점
  - 키를 가로채지 않음. 복사된 글이 아이템 글인지 확인하고, 아니면 저장하거나 보내지 않음
- - Ctrl+C(또는 정한 단축키)를 한 번 누를 때 게임에 고급 복사(Ctrl+Alt+C)를 많아야 한 번 보냄 (옵션 등급까지 읽으려고 · 그 밖의 입력은 보내지 않음)
+ - Ctrl+E(또는 정한 단축키)를 한 번 누를 때 게임에 고급 복사(Ctrl+Alt+C)를 많아야 한 번 보냄 (옵션 등급까지 읽으려고 · 그 밖의 입력은 보내지 않음)
  - 거래소는 요청 횟수를 제한함. 창 아래에 "요청 제한"이 뜨면 적힌 시간만큼 기다리기
  - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색"
  - 서버가 카카오여도 매물은 더 빠른 글로벌 주소에서 받음 (같은 시장, 같은 매물·가격)
@@ -121,7 +122,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+C 를 누르
 
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
- - In game, hover an item and press Ctrl+C. The price window opens
+ - In game, hover an item and press Ctrl+E. The price window opens
  - Sliders icon = settings (server, league, hotkey, start with game, update)
  - Server: Global for the international realm, Kakao for the Korean realm
  - Item and modifier names follow the game language and the server
