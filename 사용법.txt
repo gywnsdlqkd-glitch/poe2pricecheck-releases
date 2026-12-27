@@ -7,7 +7,6 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ 실행
  1. Poe2PriceCheck.exe 를 원하는 폴더에 둡니다. (압축으로 받았다면 풀어서 — 압축 파일 안에서 바로 실행하지 않기)
  2. Poe2PriceCheck.exe 실행
-    - 처음 실행할 때 이용 조건에 동의 (게임과 함께 켜지면 처음 사용할 때)
     - 설치·관리자 권한 불필요, Windows 10/11
     - 처음 실행할 때 "Windows의 PC 보호" 화면이 뜰 수 있음 (서명이 없는 프로그램)
       → "추가 정보" → "실행". "실행" 단추가 없으면 그 PC 의 보안 설정이 막은 것
@@ -267,7 +266,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · "종료"를 누르면 다음 로그인(또는 직접 실행) 전에는 게임을 켜도 켜지지 않음
    · 체크했는데 안 켜지면: 작업 관리자 → 시작 앱 에서 "사용 안 함"인지 확인
  - 버전과 업데이트 단추는 이용 조건 바로 위
- - 설정 맨 아래의 "이용 조건"에서 이용 조건과 오픈소스 고지 다시 보기
+ - 설정 맨 아래의 "이용 조건"에서 이용 조건과 오픈소스 고지 보기
  - PC 를 바꿀 때: 두 PC 모두 프로그램을 종료한 뒤 %APPDATA%\Poe2PriceCheck 폴더를 새 PC 의 같은 자리에 복사
    · 설정 · 관심 목록 · 알림은 그대로 · "게임 실행 시 자동 실행"은 새 PC 에서 다시 체크
 
@@ -279,7 +278,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.38 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.39 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -332,14 +331,13 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
- - Agree to the terms of use on first launch. If the program starts with the game, it asks when you first use it.
  - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, prices the Runeshape Combinations, compares currencies in the Currency Exchange and adds up your currency (see below)
  - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). The "≈" value next to the price is the same price converted: Exalted and Chaos from 1 Chaos up, Exalted and Divine from 1 Divine up
  - The game's own Ctrl+C no longer opens the window. To use it again, click the hotkey box in settings and press Ctrl+C. The game also starts with Ctrl+E on one skill slot: if you use that slot, change one of the two keys
  - Close the window with Esc or ✕. Clicking the game keeps it open. While it is open, Esc pressed in game closes the window instead; press it again for the game menu. It goes behind other programs you bring to the front
  - The sliders icon opens settings to the left of the price window, or to the right if needed. Press Esc to close settings first, then again to close the price window
  - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
- - Select "Terms of use" at the bottom of settings to review the terms and open source notices.
+ - Select "Terms of use" at the bottom of settings to read the terms and open source notices.
  - Click "Listings" to sort by lowest price, highest number (DPS, defences, gem level) or newest. Hover a search filter to see why it is on or off; one button puts changed filters back. "Search again" (the round arrow) starts over with the default filters and fresh listings. "Other filters" opens the rest: sockets, quality, item level, required level, and Any / Yes / No for corrupted, fractured, desecrated, crafted, mirrored, sanctified, identified and so on
  - Items are compared with listings of the same rarity (waystones, tablets, flasks, charms and relics with any rarity). Click the rarity button under the name to pick another; the button next to it switches between the same base and the whole item class
  - Right-click the notification area icon: My listings (your listings next to the market price, one tab or all tabs in one go; the square button frames the item's stash cell in game), Farming comparison (time per map of two pieces of gear, what you earned today, and a summary of the session when you press Off), Builds (adds .build files to the in-game list), Market (biggest 1-day moves, every currency and material by group, your watchlist, search by name and runeshape combinations ranked by reward price), Check history (the price then and now)
