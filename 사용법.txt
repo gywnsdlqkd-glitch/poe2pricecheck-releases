@@ -83,6 +83,20 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  8. 창은 화면 한가운데에 뜸. 머리줄을 끌면 그 자리를 기억함 (화면 밖으로는 안 나감)
 
 
+■ AI 질문 (보고 있는 아이템에 대해 묻기 · 무료)
+ - 시세 창 맨 아래 칸에 질문을 쓰고 Enter로 전송. 같은 아이템에서 Ctrl+E 를 한 번 더 누르면 바로 입력
+ - 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
+ - 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
+ - 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장)
+ - 하루 100회. 전체 이용자의 하루 한도가 먼저 차면 그날은 답하지 않음
+ - Esc = 문답을 접고 게임으로 돌아가기 · ■ = 답변 중지
+ - 질문 칸 왼쪽 별에 마우스를 올리면 보내는 내용과 보관 기간을 확인할 수 있음
+ - 보내는 것: 질문 · 바로 앞의 문답 · 아이템 정보 · 시세 창의 값 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄
+ - 보내지 않는 것: 판매자 이름 · 계정 이름 (직접 쓴 글과 첨부 이미지는 그대로 전송). 질문과 답변은 서버에 저장하지 않음
+   · 하루 횟수를 세려고, 설치 번호와 접속 주소를 되돌릴 수 없게 바꾼 값과 사용량만 둠 (이틀 뒤 삭제 · 서버의 복구 기록에는 최대 30일)
+ - AI 답변은 틀릴 수 있음 → 시세와 옵션은 화면의 값으로 확인
+
+
 ■ 내 매물 시세표 (거래소에 올려 둔 내 아이템을 한꺼번에 시세와 비교하기)
  1. 알림 영역 아이콘 우클릭 → "도구" → "내 매물 시세표"
  2. 거래소 계정 이름(예: 이름#1234) 입력 → "불러오기"
@@ -133,49 +147,36 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 헌정품 강조 (의식의 헌정품 창에서, 쓰고 있는 아이템 필터처럼 강조)
- 1. 헌정품 창을 열고 Ctrl+E (아이템 위에서 누르면 시세 창도 함께 뜸)
-    - 마우스를 목록 밖에 두고 누르면 모두 읽음 (게임 도움말이나 다른 창에 조금이라도 가려진 아이템은 읽지 않음)
-    - 게임의 설명에 덮여 빠진 칸 = 다른 아이템에서 한 번 더 누르면 채워짐
-    - 무작위 변경 = 강조가 모두 지워짐 → Ctrl+E 다시
-    - 사거나 보류한 아이템 = 그 강조만 지워짐
- 2. 표시 읽는 법
-    - 색 테두리 = 아이템 필터가 알리는 것 (필터의 색 그대로 · 굵을수록 크게 알리는 것 · 같은 베이스의 고유가 여럿이면 시세 10엑잘부터 굵게)
-    - 금색 테두리 = 필터로는 알 수 없지만 시세가 10엑잘 이상
-    - 테두리 아래의 숫자와 재화 그림 = 시세 (화폐는 개수까지 곱한 값 · 고유는 이름이 같은 매물의 값)
-      · … = 고유의 시세를 거래소에 묻는 중 (한 번에 8종까지) · "매물 없음" = 파는 사람 없음 · "요청 제한" = 몇 분 뒤 Ctrl+E 다시
-    - 어둡게 덮임 = 필터가 숨기거나 강조하지 않는 것, 또는 필터에 없고 시세가 2엑잘 미만 (강조할 것이 하나도 없으면 모두 어둡게)
-    - 점선과 "인식 실패" = 보이는데 무엇인지 알아보지 못한 것 (아이템마다 하나씩)
-    - "시세 없음" = 무엇인지 알지만 시세를 모르는 아이템 (높은 가격일 수도 있음)
-    - 희귀·마법·일반 장비 = 필터가 알리는 것만 색 테두리, 나머지는 어둡게 (홈·퀄리티·아이템 레벨에 따라 알리는 규칙은 창에 보이지 않아 따르지 못함 · 창에 희귀도도 보이지 않아, 희귀일 때만 알리는 것은 가늘게 · 시세는 옵션을 보아야 알 수 있어 적지 않음)
- 3. 아이템에 마우스를 올리면 게임의 설명에 덮이는 표시만 흐려짐 (마우스를 치우면 다시 또렷하게 보임)
- 4. 지우기 = 창 닫기 (저절로 꺼지지 않음)
-    - 아이템이 없는 곳에서 Ctrl+E = 다시 읽기
- - 한 번 누를 때 게임 화면을 한 번 읽음 (누르지 않으면 읽지 않음 · 저장하거나 보내지 않음)
+ 1. 마우스를 빈 곳에 두고 Ctrl+E
+    - 단축키 한 번에 게임 화면을 많아야 한 번 읽음 (저장하거나 보내지 않음)
+    - 게임 설명이나 다른 창에 가려진 아이템은 읽지 않음 → 빈 곳에서 Ctrl+E 다시
+    - 아래 세 창의 강조에는 거래소 검색을 쓰지 않음. 아이템 위에서 누르면 따로 시세 창이 함께 떠서 그 아이템을 조회할 수 있음
+ 2. 표시 읽는 법 (헌정품 · 전쟁 약탈품 · 전투의 전리품 공통)
+    - 색 테두리 = 필터가 알리는 아이템. 크게 알릴수록 굵고, 가장 크게 알리면 빛이 번짐
+    - 고유 = 베이스(장비의 바탕 종류)의 고유 규칙만 따름. 그림이 같으면 더 크게 알리는 쪽을 따름. 필터나 맞는 규칙이 없으면 표시 없음
+    - 희귀 · 마법 · 일반 장비 = 희귀도에 따라 갈리면 가늘게 표시. 홈 · 퀄리티 · 아이템 레벨은 보이지 않아 그 조건은 따르지 못할 수 있음
+    - 어둡게 덮임 = 필터가 숨기거나 강조하지 않는 장비, 필터가 숨긴 싼 화폐, 필터에 없고 2엑잘 미만인 화폐. 강조할 것이 없으면 판단한 것을 모두 덮음
+    - 금색 테두리 = 필터로 알 수 없거나 필터가 숨겨도 겹친 값이 10엑잘 이상인 화폐
+    - 테두리 아래의 숫자와 재화 그림 = 화폐만 표시 (화폐 교환 기록의 한 개 값 × 개수). ≥28 은 적어도 28, "시세 없음"은 화폐 값을 모름
+    - 점선과 "인식 실패" = 온전히 보이는데 무엇인지 알아보지 못한 아이템
+ 3. 게임 화면 어디서든 마우스 왼쪽이나 오른쪽 단추를 누르면 표시가 모두 지워짐 (사기 · 보류 · 무작위 변경도 같음) → 다시 보려면 Ctrl+E
+    - 시세 창 · 설정 등 다른 창에서 누르거나, 단축키를 누를 때부터 계속 누르고 있던 단추는 세지 않음
+    - 휠이나 마우스 움직임으로는 지워지지 않음. 아이템 설명에 덮이는 표시만 흐려졌다가 마우스를 치우면 다시 또렷해짐
+    - 게임에서 Esc 등으로 창을 닫을 때도 전처럼 지워짐
 
 
-■ 전쟁 약탈품 강조 (아이템 하나만 가져가는 창에서, 보상마다 시세와 가장 비싼 것)
- 1. 전쟁 약탈품 창을 열고, 마우스를 아이템이 없는 곳에 두고 Ctrl+E
- 2. 표시 읽는 법
-    - 금색 테두리와 큰 금색 숫자 = 시세가 가장 높은 것
-    - 칸 오른쪽 아래의 숫자와 재화 그림 = 시세 (화폐는 개수까지 곱한 값 · 고유는 이름이 같은 미확인 매물의 값)
-    - 다른 색의 테두리 = 아이템 필터가 알리는 것 (필터의 색)
-    - 어둡게 덮임 = 아이템 필터가 숨기는 것 (모두 숨기는 필터면 덮지 않고 모두 시세를 적음)
-    - … = 고유의 시세를 거래소에 묻는 중 (여섯이면 12초쯤 · 매물이 적은 고유가 있으면 더 걸림 · 다 묻고 나면 하나에 금색 테두리)
-    - ≈28 = 미확인 매물이 몇 건 없어, 확인된 매물까지 보고 어림한 값
-    - ≤28 = 매물이 아주 많은 흔한 고유 (많아야 그만큼)
-    - ≥28 = 개수를 읽지 못한 화폐 (적어도 그만큼)
-    - "매물 없음" · "시세 없음" = 시세를 모르는 것 (금색 테두리보다 비쌀 수도 있음)
-    - "요청 제한" = 거래소에 더 물을 수 없음 → 몇 분 뒤 Ctrl+E 다시
-    - 위쪽의 "설명에 가린 칸 있음" = 아이템 설명에 덮인 칸이 있어 아직 고르지 않음 → 마우스를 빈 곳에 두고 Ctrl+E 다시
-    - 희귀·마법·일반 장비 = 필터가 알리는 것만 색 테두리와 "시세 없음" (시세는 옵션을 보아야 알 수 있음)
- 3. 지우기 = 아무 데나 누르기 · 창 닫기
+■ 전쟁 약탈품 강조 (아이템 하나만 가져가는 창)
+ 1. 마우스를 빈 곳에 두고 Ctrl+E
+ 2. 전투의 전리품과 같은 필터 강조. 고유는 테두리나 어두운 덮개만, 화폐는 테두리 아래에 시세도 표시
+    - 가장 비싼 하나를 고르지 않음. 필터가 모두 숨기는 고유는 모두 어둡게 덮음
+    - "설명에 가려진 칸 있음" = 아이템 설명에 덮여 못 본 칸이 있음 → 빈 곳에서 Ctrl+E 다시
+ 3. 게임 화면 어디든 왼쪽이나 오른쪽 단추를 누르면 모두 지워짐 → 다시 보려면 Ctrl+E
 
 
-■ 전투의 전리품 강조 ("전부 받기" · "전부 버리기"가 있는 창에서, 쓰고 있는 아이템 필터처럼 강조)
- 1. 전투의 전리품 창을 열고, 마우스를 아이템이 없는 곳에 두고 Ctrl+E
- 2. 표시 읽는 법 = 헌정품 강조와 같음 (화폐도 장비도 필터가 알리는 것에 색 테두리 · 화폐와 고유는 아래에 시세)
- 3. 지우기 = 전부 받기 · 전부 버리기 · 창 닫기 (아이템 하나를 가져가면 그 강조만 지워짐)
- - 한 번 누를 때 게임 화면을 한 번 읽음 (누르지 않으면 읽지 않음)
+■ 전투의 전리품 강조 ("전부 받기" · "전부 버리기"가 있는 창)
+ 1. 마우스를 빈 곳에 두고 Ctrl+E
+ 2. 헌정품과 같은 필터 강조. 고유는 베이스에 맞는 필터만 따르고 화폐만 테두리 아래에 시세 표시
+ 3. 아이템 하나든 창 밖이든 게임에서 왼쪽이나 오른쪽 단추를 누르면 모두 지워짐 → 다시 보려면 Ctrl+E
 
 
 ■ 룬형태 조합 (룬형태 조합 창에서, 줄마다 보상 시세)
@@ -279,7 +280,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.40 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.41 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -321,6 +322,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 거래가 드물어 하루 전 값을 알 수 없으면 표시 없음
  - 새로 생긴 화폐·재료를 처음 조회할 때만 이름 자료(repoe-fork.github.io)를 받아 이름을 찾음
  - 새 버전 확인: 깃허브(github.com)의 배포 저장소에 최신 버전만 물어봄. 아이템·계정 정보는 보내지 않음
+ - AI 질문: 질문을 보낼 때만 제작자의 AI 서버(Cloudflare)에 연결 (위의 "AI 질문")
  - 화면 언어: 윈도우 표시 언어가 한국어면 한국어, 그 밖은 영어
  - 창 왼쪽 아래 "개발자에게 커피 한잔": 한국어 화면은 카카오페이 QR 을 띄움 (휴대폰 카메라로 스캔) · 영어 화면은 Buy Me a Coffee 페이지를 브라우저에서 엶
 
@@ -343,13 +345,17 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Items are compared with listings of the same rarity (waystones, tablets, flasks, charms and relics with any rarity). Click the rarity button under the name to pick another; the button next to it switches between the same base and the whole item class
  - Right-click the notification area icon: My listings (your listings next to the market price, one tab or all tabs in one go; the square button frames the item's stash cell in game), Farming comparison (time per map of two pieces of gear, what you earned today, and a summary of the session when you press Off), Builds (adds .build files to the in-game list), Market (biggest 1-day moves, every currency and material by group, your watchlist, search by name and runeshape combinations ranked by reward price), Check history (the price then and now)
  - Waystones: hover a mod in the search filters and click the triangle to mark it as risky or deadly. It stands out on every waystone from then on
- - Ritual highlight: press Ctrl+E in the Ritual Favours window, and items are framed in the colours of your item filter. Keep the mouse away from the list to read all of it at once; cells hidden by an item's tooltip fill in when you press it on another item. "Not read" marks a visible item it could not recognize. Buying or deferring an item clears its own frame only. A reroll clears them all: press Ctrl+E again for the new list
- - War Spoils highlight: press Ctrl+E in the War Spoils window with the pointer away from items. Each framed item shows its price at the bottom. The thick frame marks the most valuable item (a stack counts in full); the others get a thin frame, in the colours of your item filter if it announces them. Items the filter hides are darkened, unless it hides all of them. Uniques are priced by name, without their rolls, and looked up on the trade site one by one, so with six of them the thick frame takes about 12 seconds. "Checking…" = its price is being looked up. "Unpriced" = the price is unknown and may be higher. "Rate limited" = the trade site takes no more requests for now; press again in a few minutes. "Some slots covered" = an item's tooltip hides some slots, so no item is picked yet; press again over an empty spot. Click anywhere to clear the frames
- - Spoils of Battle highlight: press Ctrl+E in the Spoils of Battle window with the pointer away from items. Items are framed the same way as in the Ritual highlight. Taking an item clears its own frame only
+ - Ritual Favours, War Spoils and Spoils of Battle share the same highlight controls. Move the pointer off items and press Ctrl+E to read the screen once. Left-click or right-click anywhere in the game to clear all marks. Press Ctrl+E again to see them. Clicks on the price or settings window, buttons already held when you press the shortcut, scrolling and moving the pointer do not clear the marks. Closing the panel with Esc still clears them.
+ - Ritual Favours uses your item filter's colours. Stronger alerts get thicker frames and the strongest glow. Uniques use the filter rule for their base type, with no price. If several uniques share an image, the strongest alert wins. No filter or no matching rule means no mark on that unique. Hidden or unhighlighted gear is dimmed. A dotted frame and "Not read" mark an item the app could not recognize. Buying, deferring or rerolling clears all marks.
+ - War Spoils uses the same rules as Spoils of Battle. It does not pick a winner. If the filter hides every unique, all of them are dimmed. "Some slots covered" means a tooltip hid part of the list. Press Ctrl+E again over an empty spot.
+ - Spoils of Battle uses the same frames as Ritual Favours. Taking even one item clears all marks. In all three panels, only framed currencies show prices, based on Currency Exchange history and stack size. ≥ means at least that much. "Unpriced" means the value is unknown. A stack worth 10 Exalted Orbs or more can get a gold frame even if hidden. Highlighting uses no trade searches. Pressing Ctrl+E over an item may also open a separate price check for that item.
  - Runeshape combinations: press Ctrl+E in the Runeshape Combinations window with the pointer away from items. Each row shows the price of its reward and a gold frame marks the most valuable row. "…" = the price of a skill or support gem is being looked up on the trade site, up to 8 gems per press; prices are remembered for a day. "Rate limited" = not looked up yet; press again. "No listings" = nobody is selling that gem. "Untradable" = quest runes. "Not fixed" = the reward itself is not known in advance. "?" = no trades on record. Scrolling the list clears the prices; press it again to read the new rows
  - Currency Exchange: pick an item and press Ctrl+E with the pointer away from items. The left panel (Sell) shows what to ask for when selling the item you have. The right panel (Buy) shows what to pay for the item you want. Only the relevant panels appear. Ratios use the last 6 hours of trades in Exalted, Chaos and Divine Orbs. The gold frame and "Best" mark the recommended currency. Percentages show the difference. When selling, compare total gold fees for the coins you receive. Within 5% of the best price, the lowest fee wins. Enter an amount to compare whole coins. "Few trades" means no recommendation. "Too few" means less than one coin. You can click inside the exchange without clearing the panels. Press Ctrl+E again to read changes. Panels clear after 90 seconds, on clicking outside or the close button, pressing Esc or a game panel key, or leaving the game. On narrow screens (4:3 or 5:4), rates appear below the opposite slot and clear on any click or after 30 seconds
  - Currency total: open your inventory or currency stash and press Ctrl+E over an empty cell. A card shows what all visible currency is worth; cells it could not read or that are covered are counted separately and not added
  - Moving to another PC: exit the program on both PCs, then copy the %APPDATA%\Poe2PriceCheck folder to the same place on the new one. Settings, watchlist and alerts come along; tick "Start with game" again there
+ - Ask AI (free, 100 questions a day): type a question at the bottom of the price window and press Enter to send it. Press Ctrl+E again on the same item to focus the box. You can attach one picture. Hover over the star for details
+   Listings collapse during a conversation. Search filters also collapse if space is tight. Click either heading to expand just that section. Press Esc to return to the usual view
+   Only when you ask, the app sends your question, the previous question and answer, item details, values in the price window, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. Questions and answers are not stored. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
  - Server: Global for the international realm, Kakao for the Korean realm
  - Item and modifier names follow the game language and the server
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent
