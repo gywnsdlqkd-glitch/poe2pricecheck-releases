@@ -29,7 +29,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+E** 를 누르
 3. 큰 숫자가 보통 가격, 그 아래가 매물 목록, 그 아래가 검색 조건입니다. 체크나 수치를 바꾸면 다시 검색합니다.
 4. 닫기 = Esc 또는 ✕. 게임 화면을 눌러도 닫히지 않습니다.
 5. 설정(조절 막대 아이콘) = 서버 · 리그 · 단축키 · 게임 실행 시 자동 실행.
-6. 내 매물 시세표 = 알림 영역 아이콘 우클릭.
+6. 시장 · 내 매물 시세표 · 빌드 · 사냥 비교 = 알림 영역 아이콘 우클릭 → 도구.
 7. 완전히 끄기 = 알림 영역 아이콘 우클릭 → 종료.
 
 전체 설명은 [사용법.txt](사용법.txt)에 있습니다.
@@ -91,7 +91,7 @@ Already using it? From 0.9.29 on, new versions install themselves. On older vers
 3. The big number is the typical price; below it are the listings, then the search filters. Change a filter and it searches again.
 4. Close with Esc or ✕. Clicking the game does not close it.
 5. Settings (sliders icon): realm, league, hotkey, start with the game.
-6. My listings: right-click the notification area icon.
+6. Market, My listings, Build and Hunt comparison: right-click the notification area icon → Tools.
 7. Quit: right-click the notification area icon → Exit.
 
 ## What it does and does not do

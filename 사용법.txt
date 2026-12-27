@@ -7,6 +7,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ 실행
  1. Poe2PriceCheck.exe 를 원하는 폴더에 둡니다. (압축으로 받았다면 풀어서 — 압축 파일 안에서 바로 실행하지 않기)
  2. Poe2PriceCheck.exe 실행
+    - 처음 실행할 때 이용 조건에 동의 (게임과 함께 켜지면 처음 사용할 때)
     - 설치·관리자 권한 불필요, Windows 10/11
     - 처음 실행할 때 "Windows의 PC 보호" 화면이 뜰 수 있음 (서명이 없는 프로그램)
       → "추가 정보" → "실행". "실행" 단추가 없으면 그 PC 의 보안 설정이 막은 것
@@ -20,6 +21,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 게임의 Ctrl+C 로는 열리지 않음 (0.9.31 까지의 방식). 키를 바꾸거나 전처럼 Ctrl+C 로 열기 = 설정의 "단축키"
  3. 창 읽는 법
     - 큰 숫자 = 적정 시세 (매물이 주로 쓰는 화폐로 표시)
+      희귀 장비 = 가장 싼 즉시 구입 매물이 6시간 이상 안 팔렸는데 나머지는 2배 넘게 비싸면, 그 최저가를 시세로 표시 (신뢰도에 이유 표시). 올라온 지 6시간이 안 됐으면 시세는 그대로 두고 신뢰도만 낮춤
     - 그 옆의 "≈ 2.57" = 같은 값의 환산 (1 카오스 이상 = 엑잘과 카오스 · 1 신성 이상 = 엑잘과 신성 · 1 카오스 미만 = 엑잘만)
     - 숫자 뒤의 그림 = 재화 (마우스를 올리면 이름: 신성한 오브 · 엑잘티드 오브 · 카오스 오브 …)
     - 매물 목록 위 오른쪽 "12 ~ 20 엑잘" = 가격 범위 (마우스를 올리면 매물 수 · 환율 · 가격대별 매물 수)
@@ -27,9 +29,9 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       · 위쪽 표 = 옵션마다 추가된 후의 시세 · 현재 시세와의 차이 · 추정 확률 (커뮤니티 추정값). 맨 아래 "그 외 옵션" = 위의 옵션이 부여되지 않았을 때
       · 아래쪽 표 = 오브마다 소모 비용 · 추정 수익 (추가 후의 평균 시세 - 현재 시세 - 소모 비용) · 위의 옵션 중 하나가 부여될 추정 확률
       · 희귀 장비 = 엑잘티드 오브 1개 · 마법 장비 = 제왕의 오브 1개 (희귀로 바뀌면서 옵션 1개 추가) 기준
+      · 일반(흰) 아이템 = 기회의 오브 1개로 나올 고유별 시세 · 추정 확률과 파괴 확률 표시. 아래쪽 표는 오브 1개의 소모 비용과 추정 수익 (확률 오차에 따라 손익이 바뀌면 흐리게 표시)
       · "매물 부족" · "매물 과다" = 비슷한 매물이 적거나 1만 건을 넘어 수익을 계산하지 않음
-    - 수치별 시세 = 고유 아이템 전용. 동일 고유의 수치 무관 · 내 수치 이상 · 최고 수치 근접 시세 ("조회" 클릭 시 검색 최대 2회)
-      · "변형별 시세" = 동일 고유의 보통 · 홈 추가 · 타락 비교
+      · "확률 미확인" = 나올 확률의 기록이 없는 고유가 있음 · "미조회" = 요청 제한 등으로 조회 중단 (↻ = 이어서 조회)
     - 장착된 룬 = 룬을 추출의 오브로 회수해 판매하는 쪽이 유리한 장비에만 룬 시세와 차익 표시
     - 화폐·재료: 가격에 마우스를 올리면 가진 개수의 합과 환율
     - 화폐별 시세 = 엑잘·카오스·신성으로 거래할 때의 개당 시세 (엑잘 환산). 맨 위 = 구매에 유리한 화폐, 맨 아래 = 판매에 유리한 화폐
@@ -55,7 +57,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 고급 복사한 아이템은 휠이 그 옵션 등급의 수치 범위 안에서만 움직임 (범위 밖 값은 직접 입력)
     - 등급 "T3"의 채워진 만큼 = 그 등급에서 나올 수 있는 수치 안의 자리 (밝은 금색 = 최고 수치 · 고유 옵션은 주황 "고유" 태그에 같은 방식으로 · 마우스를 올리면 범위)
     - 최대 칸의 흐린 값 = 그 등급의 최대 수치 (표시만, 검색 미적용 · 휠을 돌리면 그 값부터 적용)
-    - 바꾼 조건은 그 창에서만 적용. 아이템을 다시 조회하거나 재검색하면 기본 조건으로 시작 (이전 · 다음으로 돌아온 아이템은 그때 조건 그대로)
+    - 바꾼 조건은 그 창에서만 적용. 아이템을 다시 조회하면 기본 조건으로 시작 (재검색 · 이전 · 다음은 바꾼 조건 그대로)
     - 하늘색 체크박스 = 기본 선택과 다르게 바꿔 둔 줄
     - 조건에 마우스를 올리면 선택 · 해제 이유와 필요 아이템 레벨 · 변경한 조건이 있으면 초기화 단추 표시
     - 같은 옵션이 두 줄이면 켜 둔 줄을 더해서 검색 (생명력 +154 · +37 = 매물의 +191)
@@ -69,10 +71,11 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 매물 0건 = "매물 없음" (체크한 조건 그대로 · 조건을 줄이거나 최소값을 낮추면 바로 다시 검색)
     - 매물이 1만 건을 넘으면 최근 1일 · 3시간에 올라온 매물로 다시 셈 (가격 아래에 표시)
  5. 여러 아이템을 연달아 조회하거나 창을 닫아도 앞의 조회가 끝까지 감
-    - 창 위쪽의 가로줄 단추 = 조회한 아이템과 값의 목록 ("가격순" = 높은 가격부터) · ‹ › = 앞뒤 아이템
-    - 목록에서 밀려난 것은 "조회 기록"에 60일 동안 남음
+    - 창 위쪽의 가로줄 단추 = 조회한 아이템과 값의 목록 · ‹ › = 앞뒤 아이템
+    - 조회 목록 오른쪽에 지금 차례가 표시됨. "최근순"을 누르면 "가격순"(높은 가격부터), 다시 누르면 "최근순"
+    - 시세가 나온 아이템은 "조회 기록"에 남음 (보통 줄은 60일 · 500개까지, 즐겨찾기는 계속 보관)
  6. 창 아래 오른쪽 아이콘: 그림 = 시세를 이미지로 복사 (디스코드 · 게시판에 Ctrl+V) · 책 = PoE2DB 에서 그 아이템 보기
-    · 깃발 = 시세 이상 신고 · 화살표 = 재검색 (기본 조건으로 새로) · 저울 = 거래소에서 보기
+    · 깃발 = 시세 이상 신고 · 화살표 = 재검색 (조건은 그대로, 매물을 새로) · 저울 = 거래소에서 보기
  7. 닫기 = Esc, ✕. 게임 화면을 눌러도 창은 그대로 남음
     - 창이 떠 있으면 게임에서 누른 Esc 는 창만 닫음 → 게임 메뉴는 한 번 더 누르기
     - 브라우저 같은 다른 프로그램을 앞에 두면 창은 그 뒤로 감. 게임으로 돌아오면 다시 위에 보임
@@ -81,7 +84,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 내 매물 시세표 (거래소에 올려 둔 내 아이템을 한꺼번에 시세와 비교하기)
- 1. 알림 영역 아이콘 우클릭 → "내 매물 시세표"
+ 1. 알림 영역 아이콘 우클릭 → "도구" → "내 매물 시세표"
  2. 거래소 계정 이름(예: 이름#1234) 입력 → "불러오기"
  3. 탭 고르기 → "시세 조회". 줄마다 등록가 / 시세 / 판정 / 등록일
     - 판정 = 등록가 ÷ 시세. 0.6배 이하 = 저가, 1.5배 이상 = 고가, 그 사이 = 적정 (끝에 ? = 신뢰도 낮음)
@@ -100,7 +103,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 시장 (화폐·재료의 시세와 1일 변화, 관심 목록)
- 1. 알림 영역 아이콘 우클릭 → "시장"
+ 1. 알림 영역 아이콘 우클릭 → "도구" → "시장"
  2. 급등락 = 1일 상승 · 하락 폭이 큰 품목. 위쪽에서 전체 · 1엑잘 이상 · 1신성 이상으로 거르기
  3. 전체 = 모든 화폐·재료를 분류별로 (화폐 · 에센스 · 룬 …). "시세" · "1일" · "거래량" 클릭 = 해당 순서로 정렬, 다시 클릭 = 역순
  4. 관심 목록 = 시세 창이나 이 창에서 별표로 추가한 품목. 시세 · 1일 변화 · 7일 선 · 24시간 거래량
@@ -111,10 +114,15 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 조회 기록 (조회한 아이템의 당시 시세와 현재 시세)
- 1. 알림 영역 아이콘 우클릭 → "조회 기록"
+ 1. 시세 창 위쪽의 가로줄 단추 → "조회 기록"
  2. 화폐·재료의 현재 시세는 바로 표시. 장비는 줄 끝의 ↻ 클릭 시 조회 (검색 1회)
- 3. 줄을 누르면 시세 창에서 열림. 왼쪽 위 칸에 이름을 적으면 그 이름만 보임
- - 60일 · 500개까지 남음. 이 PC 에만 두고, 판매자나 제작자 이름은 적지 않음
+ 3. 옵션이 궁금하면 줄을 눌러 시세 창에서 열기. 젬은 이름 옆에 레벨과 퀄리티 표시 (퀄리티가 0이거나 없으면 레벨만, 레벨을 모르면 이름만)
+    - 현재 칸은 조회 실패 · 요청 제한 · 환율 없음의 까닭이 있을 때만 마우스를 올려 확인
+ 4. 줄 왼쪽의 ☆ 를 누르면 즐겨찾기(★)로 위에 모아 계속 보관. 왼쪽 위에서 이름을 검색하거나 리그를 골라도 즐겨찾기가 먼저 보임
+ 5. "모두 삭제"는 지금 보이는 줄 중 즐겨찾기를 빼고 삭제. 줄 끝의 ✕ 는 즐겨찾기도 한 줄씩 삭제
+    - 별을 끄면 보통 줄의 한도(첫 조회부터 60일 · 500개)가 바로 적용됨
+    - 삭제했거나 별을 끄면서 사라진 줄은 창을 닫기 전까지 "되돌리기"로 복원
+ - 이 PC 에만 두고, 판매자나 제작자 이름은 적지 않음
 
 
 ■ 경로석 위험 옵션 (내 빌드에 위험한 옵션을 눈에 띄게)
@@ -135,10 +143,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 금색 테두리 = 필터로는 알 수 없지만 시세가 10엑잘 이상
     - 테두리 아래의 숫자와 재화 그림 = 시세 (화폐는 개수까지 곱한 값 · 고유는 이름이 같은 매물의 값)
       · … = 고유의 시세를 거래소에 묻는 중 (한 번에 8종까지) · "매물 없음" = 파는 사람 없음 · "요청 제한" = 몇 분 뒤 Ctrl+E 다시
-    - 어둡게 덮임 = 필터가 숨기는 것, 또는 필터에 없고 시세가 2엑잘 미만
+    - 어둡게 덮임 = 필터가 숨기거나 강조하지 않는 것, 또는 필터에 없고 시세가 2엑잘 미만 (강조할 것이 하나도 없으면 모두 어둡게)
     - 점선과 "인식 실패" = 보이는데 무엇인지 알아보지 못한 것 (아이템마다 하나씩)
     - "시세 없음" = 무엇인지 알지만 시세를 모르는 아이템 (높은 가격일 수도 있음)
-    - 희귀·마법·일반 장비 = 필터가 알리는 것만 색 테두리 (창에 희귀도가 보이지 않아, 희귀일 때만 알리는 것은 가늘게 · 시세는 옵션을 보아야 알 수 있어 적지 않음)
+    - 희귀·마법·일반 장비 = 필터가 알리는 것만 색 테두리, 나머지는 어둡게 (홈·퀄리티·아이템 레벨에 따라 알리는 규칙은 창에 보이지 않아 따르지 못함 · 창에 희귀도도 보이지 않아, 희귀일 때만 알리는 것은 가늘게 · 시세는 옵션을 보아야 알 수 있어 적지 않음)
  3. 아이템에 마우스를 올리면 게임의 설명에 덮이는 표시만 흐려짐 (마우스를 치우면 다시 또렷하게 보임)
  4. 지우기 = 창 닫기 (저절로 꺼지지 않음)
     - 아이템이 없는 곳에서 Ctrl+E = 다시 읽기
@@ -218,7 +226,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 사냥 비교 (장비 둘 가운데 어느 쪽이 지도를 빨리 도는지)
- 1. 알림 영역 아이콘 우클릭 → "사냥 비교" → "시작"
+ 1. 알림 영역 아이콘 우클릭 → "도구" → "사냥 비교" → "시작"
     - 게임 기록 파일에서 지역 입장 · 퇴장 시각만 확인 (대화 등 다른 줄은 즉시 폐기)
  2. 장비 이름을 입력하거나 "최근 조회 장비"
  3. 장비를 교체하면 "사용 중"도 변경. 창을 닫아도 계속 측정 · 중지 = 측정 안 함
@@ -235,12 +243,14 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 빌드 (받은 빌드 파일을 게임의 빌드 목록에)
- 1. 알림 영역 아이콘 우클릭 → "빌드" → 받은 .build 파일을 창에 끌어다 놓기
+ 1. 알림 영역 아이콘 우클릭 → "도구" → "빌드" → 받은 .build 파일을 창에 끌어다 놓기
  2. 게임의 패시브 창(P) 왼쪽 위 파란 단추에서 고르면 찍을 길이 표시됨
  3. "시세 조회" = 그 빌드에 필요한 고유 아이템의 시세와 합계 (고유마다 검색 1회)
 
 
-■ 설정 (창 오른쪽 위의 조절 막대 아이콘)
+■ 설정 (시세 창 오른쪽 위의 조절 막대 아이콘)
+ - 시세 창 왼쪽에 작은 창이 열림 (자리가 없으면 오른쪽). 시세 창을 옮기면 함께 이동
+ - 설정만 닫기 = 조절 막대 다시 누르기 · 설정 창의 ✕ · Esc (한 번 더 누르면 시세 창 닫기)
  - 서버(카카오/글로벌), 리그 (옆의 화살표 = 리그 목록 새로 고침), 최소값 비율(기본 100% = 내 것과 같거나 더 좋은 매물만 비교 · 90 · 80 · 70%)
  - 단축키: 기본 Ctrl+E. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = 기본으로 되돌림
    · 시세 창 · 헌정품 강조 · 전쟁 약탈품 강조 · 전투의 전리품 강조 · 룬형태 조합 · 화폐 교환 · 화폐 합계를 모두 이 키로 엶
@@ -256,7 +266,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 기다리는 중에 Poe2PriceCheck.exe 를 직접 실행하면 바로 아이콘이 생김
    · "종료"를 누르면 다음 로그인(또는 직접 실행) 전에는 게임을 켜도 켜지지 않음
    · 체크했는데 안 켜지면: 작업 관리자 → 시작 앱 에서 "사용 안 함"인지 확인
- - 버전과 업데이트 단추는 설정 맨 아래
+ - 버전과 업데이트 단추는 이용 조건 바로 위
+ - 설정 맨 아래의 "이용 조건"에서 이용 조건과 오픈소스 고지 다시 보기
  - PC 를 바꿀 때: 두 PC 모두 프로그램을 종료한 뒤 %APPDATA%\Poe2PriceCheck 폴더를 새 PC 의 같은 자리에 복사
    · 설정 · 관심 목록 · 알림은 그대로 · "게임 실행 시 자동 실행"은 새 PC 에서 다시 체크
 
@@ -268,8 +279,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.36 업데이트 완료"가 한 번 보임)
- 1. 바로 바꾸려면: 설정 패널 오른쪽 아래의 "업데이트 확인" 단추
+    (다음에 시세 창을 열면 맨 아래에 "0.9.37 업데이트 완료"가 한 번 보임)
+ 1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
+    - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
+    - 확인에 실패하면 단추 아래에 까닭이 나옴
     - 새 버전이 있으면 단추가 노랗게 "0.5.0 으로 업데이트"로 바뀜 (설정 아이콘에도 노란 점)
     - 누르면 새 버전을 받아 바꾸고 다시 켜짐 → 안내 창에 "업데이트 완료"와 바뀐 점
     - 새 버전이 나왔다는 알림 창은 뜨지 않음. 새 버전이 있는지는 시작할 때와 30분마다 확인
@@ -280,7 +293,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  3. 단추로 안 될 때 (직접 바꾸기)
     - 알림 영역 아이콘 우클릭 → 종료 → 새 Poe2PriceCheck.exe 를 받아 같은 폴더에 덮어쓰기
     - 다른 폴더에 두었다면: 새 프로그램의 설정에서 "게임 실행 시 자동 실행"을 다시 체크
-      (옛 폴더의 프로그램이 등록되어 있다고 안내가 뜸)
+      (옛 폴더의 프로그램이 등록되어 있으면 체크가 꺼져 있음)
 
 
 ■ 지우기
@@ -297,7 +310,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 단축키를 한 번 누를 때 게임에 복사(Ctrl+C)를 많아야 한 번 보냄 (옵션 등급이 함께 오지 않는 게임이면 다음부터 Ctrl+Alt+C · 그 밖의 입력은 보내지 않음)
  - 거래소는 요청 횟수를 제한함. 창 아래에 "요청 제한"이 뜨면 적힌 시간만큼 기다리기
  - 단축키를 눌렀는데 "아이템 정보 없음"이 뜨면: 아이템 위에 마우스가 있는지, 게임 창이 앞에 있는지 보기
- - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색" (바꾼 조건은 기본으로 돌아감)
+ - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색" (바꾼 조건은 그대로)
  - 서버가 카카오여도 매물은 더 빠른 글로벌 주소에서 받음 (같은 시장, 같은 매물·가격)
    · 한글 이름(베이스·고유 이름)이 든 검색도 이름을 영어로 바꿔 글로벌 주소로 보냄 (영어 이름을 확신할 수 없는 이름만 카카오 주소로 — 대개 한 번 검색한 뒤부터 빨라짐)
    · 매물 줄에 마우스를 올렸을 때의 설명은 한글로 바꿔 보여 줌 (드문 옵션 몇 가지는 영어로 보일 수 있음)
@@ -319,11 +332,14 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
+ - Agree to the terms of use on first launch. If the program starts with the game, it asks when you first use it.
  - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, prices the Runeshape Combinations, compares currencies in the Currency Exchange and adds up your currency (see below)
  - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). The "≈" value next to the price is the same price converted: Exalted and Chaos from 1 Chaos up, Exalted and Divine from 1 Divine up
  - The game's own Ctrl+C no longer opens the window. To use it again, click the hotkey box in settings and press Ctrl+C. The game also starts with Ctrl+E on one skill slot: if you use that slot, change one of the two keys
  - Close the window with Esc or ✕. Clicking the game keeps it open. While it is open, Esc pressed in game closes the window instead; press it again for the game menu. It goes behind other programs you bring to the front
- - Sliders icon = settings (server, league, hotkey, start with game, update). New versions install themselves while the price window is closed or unused for 30 minutes
+ - The sliders icon opens settings to the left of the price window, or to the right if needed. Press Esc to close settings first, then again to close the price window
+ - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
+ - Select "Terms of use" at the bottom of settings to review the terms and open source notices.
  - Click "Listings" to sort by lowest price, highest number (DPS, defences, gem level) or newest. Hover a search filter to see why it is on or off; one button puts changed filters back. "Search again" (the round arrow) starts over with the default filters and fresh listings. "Other filters" opens the rest: sockets, quality, item level, required level, and Any / Yes / No for corrupted, fractured, desecrated, crafted, mirrored, sanctified, identified and so on
  - Items are compared with listings of the same rarity (waystones, tablets, flasks, charms and relics with any rarity). Click the rarity button under the name to pick another; the button next to it switches between the same base and the whole item class
  - Right-click the notification area icon: My listings (your listings next to the market price, one tab or all tabs in one go; the square button frames the item's stash cell in game), Farming comparison (time per map of two pieces of gear, what you earned today, and a summary of the session when you press Off), Builds (adds .build files to the in-game list), Market (biggest 1-day moves, every currency and material by group, your watchlist, search by name and runeshape combinations ranked by reward price), Check history (the price then and now)
