@@ -83,16 +83,22 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  8. 창은 화면 한가운데에 뜸. 머리줄을 끌면 그 자리를 기억함 (화면 밖으로는 안 나감)
 
 
-■ AI 질문 (보고 있는 아이템에 대해 묻기 · 무료)
- - 시세 창 맨 아래 칸에 질문을 쓰고 Enter로 전송. 같은 아이템에서 Ctrl+E 를 한 번 더 누르면 바로 입력
- - 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
- - 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
- - 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장)
+■ AI 질문 (아이템과 게임에 대해 묻기 · 무료)
+ - 아이템 질문: 시세 창 맨 아래 칸에 질문을 쓰고 Enter로 전송. 같은 아이템에서 Ctrl+E 를 한 번 더 누르면 바로 입력
+   · 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
+ - 게임 질문: 아이템이 없는 곳에서 Ctrl+E → 질문 창에 입력
+   · 예: "카오스 저항은 어떻게 올려?" · "경로석 등급은 어떻게 올려?"
+ - 답변을 기다리는 동안 게임을 계속할 수 있음. 게임을 누르면 작은 막대로 접히고 답변이 오면 자동으로 펼쳐짐
+ - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
+ - 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
+ - Ctrl+Z = 입력 되돌리기 (보낸 질문도 되살림)
  - 하루 100회. 전체 이용자의 하루 한도가 먼저 차면 그날은 답하지 않음
  - Esc = 문답을 접고 게임으로 돌아가기 · ■ = 답변 중지
  - 질문 칸 왼쪽 별에 마우스를 올리면 보내는 내용과 보관 기간을 확인할 수 있음
- - 보내는 것: 질문 · 바로 앞의 문답 · 아이템 정보 · 시세 창의 값 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄
- - 보내지 않는 것: 판매자 이름 · 계정 이름 (직접 쓴 글과 첨부 이미지는 그대로 전송). 질문과 답변은 서버에 저장하지 않음
+ - 보내는 것: 질문 · 바로 앞의 문답 · 아이템 정보 · 시세 창의 값 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄. 게임 질문에는 아이템 정보와 시세 창의 값을 보내지 않음
+ - 보내지 않는 것: 판매자 이름 · 계정 이름 (직접 쓴 글과 첨부 이미지는 그대로 전송). 질문과 답변은 제작자의 서버에 저장하지 않음
+   · 답변은 Cloudflare · Anthropic · OpenAI 의 AI 가운데 하나 이상이 만듦. 설치 번호 대신 날마다 바뀌는 값을 보내며, 보낸 내용은 AI 학습에 쓰지 않음
+   · Anthropic 과 OpenAI 는 보통 30일 안에 삭제 (규정 위반이 의심되는 내용은 더 오래 보관할 수 있음)
    · 하루 횟수를 세려고, 설치 번호와 접속 주소를 되돌릴 수 없게 바꾼 값과 사용량만 둠 (이틀 뒤 삭제 · 서버의 복구 기록에는 최대 30일)
  - AI 답변은 틀릴 수 있음 → 시세와 옵션은 화면의 값으로 확인
 
@@ -130,7 +136,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ 조회 기록 (조회한 아이템의 당시 시세와 현재 시세)
  1. 시세 창 위쪽의 가로줄 단추 → "조회 기록"
  2. 화폐·재료의 현재 시세는 바로 표시. 장비는 줄 끝의 ↻ 클릭 시 조회 (검색 1회)
- 3. 옵션이 궁금하면 줄을 눌러 시세 창에서 열기. 젬은 이름 옆에 레벨과 퀄리티 표시 (퀄리티가 0이거나 없으면 레벨만, 레벨을 모르면 이름만)
+ 3. 줄을 누르면 그때 조건으로 시세 창에서 다시 조회. ↶(처음대로)를 누르거나 그때 조건을 되살릴 수 없으면 지금 기본 조건으로 조회. 젬은 이름 옆에 레벨과 퀄리티 표시 (퀄리티가 0이거나 없으면 레벨만, 레벨을 모르면 이름만)
     - 현재 칸은 조회 실패 · 요청 제한 · 환율 없음의 까닭이 있을 때만 마우스를 올려 확인
  4. 줄 왼쪽의 ☆ 를 누르면 즐겨찾기(★)로 위에 모아 계속 보관. 왼쪽 위에서 이름을 검색하거나 리그를 골라도 즐겨찾기가 먼저 보임
  5. "모두 삭제"는 지금 보이는 줄 중 즐겨찾기를 빼고 삭제. 줄 끝의 ✕ 는 즐겨찾기도 한 줄씩 삭제
@@ -280,7 +286,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.41 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.42 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -324,7 +330,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 새 버전 확인: 깃허브(github.com)의 배포 저장소에 최신 버전만 물어봄. 아이템·계정 정보는 보내지 않음
  - AI 질문: 질문을 보낼 때만 제작자의 AI 서버(Cloudflare)에 연결 (위의 "AI 질문")
  - 화면 언어: 윈도우 표시 언어가 한국어면 한국어, 그 밖은 영어
- - 창 왼쪽 아래 "개발자에게 커피 한잔": 한국어 화면은 카카오페이 QR 을 띄움 (휴대폰 카메라로 스캔) · 영어 화면은 Buy Me a Coffee 페이지를 브라우저에서 엶
+ - 시세 창 왼쪽 아래 "개발자에게 커피 한잔": 한국어 화면은 카카오페이 QR 을 띄움 (휴대폰 카메라로 스캔) · 영어 화면은 Buy Me a Coffee 페이지를 브라우저에서 엶
 
 ■ 고지
  - 팬이 만든 프로그램. GGG · 카카오게임즈가 만들거나 승인한 것이 아님. 사용에 따른 책임은 사용자에게 있음
@@ -353,9 +359,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Currency Exchange: pick an item and press Ctrl+E with the pointer away from items. The left panel (Sell) shows what to ask for when selling the item you have. The right panel (Buy) shows what to pay for the item you want. Only the relevant panels appear. Ratios use the last 6 hours of trades in Exalted, Chaos and Divine Orbs. The gold frame and "Best" mark the recommended currency. Percentages show the difference. When selling, compare total gold fees for the coins you receive. Within 5% of the best price, the lowest fee wins. Enter an amount to compare whole coins. "Few trades" means no recommendation. "Too few" means less than one coin. You can click inside the exchange without clearing the panels. Press Ctrl+E again to read changes. Panels clear after 90 seconds, on clicking outside or the close button, pressing Esc or a game panel key, or leaving the game. On narrow screens (4:3 or 5:4), rates appear below the opposite slot and clear on any click or after 30 seconds
  - Currency total: open your inventory or currency stash and press Ctrl+E over an empty cell. A card shows what all visible currency is worth; cells it could not read or that are covered are counted separately and not added
  - Moving to another PC: exit the program on both PCs, then copy the %APPDATA%\Poe2PriceCheck folder to the same place on the new one. Settings, watchlist and alerts come along; tick "Start with game" again there
- - Ask AI (free, 100 questions a day): type a question at the bottom of the price window and press Enter to send it. Press Ctrl+E again on the same item to focus the box. You can attach one picture. Hover over the star for details
+ - Ask AI (free, 100 questions a day): type a question at the bottom of the price window and press Enter to send it. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the star for details
+   You can keep playing while you wait. The question folds into a small bar and opens again when the answer arrives
    Listings collapse during a conversation. Search filters also collapse if space is tight. Click either heading to expand just that section. Press Esc to return to the usual view
-   Only when you ask, the app sends your question, the previous question and answer, item details, values in the price window, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. Questions and answers are not stored. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
+   Only when you ask, the app sends your question, the previous question and answer, item details, values in the price window, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. Answers are made by one or more AI services from Cloudflare, Anthropic and OpenAI, which get a value that changes every day instead of the installation ID and do not use it for training. Anthropic and OpenAI normally delete it within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
  - Server: Global for the international realm, Kakao for the Korean realm
  - Item and modifier names follow the game language and the server
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent
