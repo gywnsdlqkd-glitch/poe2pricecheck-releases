@@ -7,7 +7,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+E** 를 누르
 ![시세 창](images/overlay-ko.png)
 
 ## 기능
-- 대표 가격 · 가격 범위 · 신뢰도 — 바로 살 수 있는 즉시 구입 매물 기준, 같은 판매자의 중복 매물은 집계에서 뺌 (직접 거래까지 찾으면 유독 낮은 의심 매물도 뺌)
+- 대표 가격 · 가격 범위 · 신뢰도 — 바로 살 수 있는 즉시 구입 매물 기준 (직접 거래까지 찾으면 유독 낮은 의심 매물은 뺌)
 - 매물 목록 — 판매자가 올린 값 그대로, 줄에 마우스를 올리면 매물 상세
 - 검색 조건 — 체크와 최소·최대값을 바꾸면 자동 재검색, 아이템을 새로 조회하면 다시 기본 조건
 - 화폐류 7일 가격 그래프와 날짜별 거래량
@@ -35,7 +35,7 @@ Path of Exile 2 에서 아이템에 마우스를 올리고 **Ctrl+E** 를 누르
 전체 설명은 [사용법.txt](사용법.txt)에 있습니다.
 
 ## 이 프로그램이 하는 일
-- **읽는 것**: 클립보드에 글이 복사될 때마다 읽어서 게임의 아이템 글인지 확인합니다. 아이템 글이 아니면 쓰지 않고, 파일에 저장하거나 밖으로 보내지도 않습니다. (단축키로 조회한 뒤 클립보드를 되돌리려고, 마지막으로 복사한 글 하나를 켜져 있는 동안 메모리에만 둡니다.) 게임 화면은 단축키나 정해 둔 게임패드 단추를 한 번 누를 때 최대 한 번 읽고, 저장하거나 보내지 않습니다. 게임의 설정 파일과 아이템 필터 파일도 읽습니다. 게임 기록 파일은 사냥 비교를 시작한 뒤에만 읽습니다. 게임 메모리와 통신은 읽지 않습니다.
+- **읽는 것**: 클립보드에 글이 복사될 때마다 읽어서 게임의 아이템 글인지 확인합니다. 아이템 글이 아니면 쓰지 않고, 파일에 저장하거나 밖으로 보내지도 않습니다. (단축키로 조회한 뒤 클립보드를 되돌리려고, 마지막으로 복사한 글 하나를 켜져 있는 동안 메모리에만 둡니다.) 게임 화면은 단축키를 한 번 누를 때 최대 한 번 읽고, 저장하거나 보내지 않습니다. 게임의 설정 파일과 아이템 필터 파일도 읽습니다. 게임 기록 파일은 사냥 비교를 시작한 뒤에만 읽습니다. 게임 메모리와 통신은 읽지 않습니다.
 - **보내는 곳**: 거래소(poe.kakaogames.com 또는 pathofexile.com) — 검색 조건, GGG 공개 자료 서버(web.poecdn.com 등) — 화폐·재료 거래 기록과 아이템 그림 받기, GitHub — 새 버전 확인과 새로 생긴 화폐의 이름. 그 밖의 곳으로는 아무것도 보내지 않습니다. 거래소로 가는 요청에는 프로그램 이름 · 버전과 문의 주소(이 저장소)가 함께 갑니다.
 - **로그인 없음**: 계정 비밀번호 · 세션 쿠키를 묻지도 쓰지도 않습니다. "내 매물 시세표"는 입력한 계정 이름으로 공개된 매물만 검색합니다.
 - **게임 입력**: 게임에 보내는 입력은 복사 키(Ctrl+C) 한 번뿐입니다. 옵션 등급이 함께 오지 않으면 다음부터 고급 복사 키(Ctrl+Alt+C)로 보냅니다. Ctrl+E(또는 설정에서 정한 단축키)를 한 번 누를 때 한 번만 보내고, 그 밖의 키·마우스 입력은 보내지 않습니다.
@@ -69,7 +69,7 @@ A free price-check tool for Path of Exile 2. Hover an item in game, press **Ctrl
 ![Price window](images/overlay-en.png)
 
 ## Features
-- Typical price, price range and a confidence rating — based on instant buyout listings, with duplicates from one seller left out (if you include in-person trades, suspiciously cheap ones are left out too)
+- Typical price, price range and a confidence rating — based on instant buyout listings (if you include in-person trades, suspiciously cheap ones are left out)
 - Listings shown at the price the seller set; hover a row for item details
 - Search filters — toggle a stat or edit min/max and it searches again; the next lookup starts from the default filters
 - 7-day price chart and daily trade volume for currency items
@@ -95,7 +95,7 @@ Already using it? From 0.9.29 on, new versions install themselves. On older vers
 7. Quit: right-click the notification area icon → Exit.
 
 ## What it does and does not do
-- **Reads**: each text copied to the clipboard, to check whether it is item text from the game. Anything else is ignored, never saved to disk and never sent. (The last copied text is kept in memory while the app runs, so the clipboard can be put back after a hotkey lookup.) The game screen is read at most once each time you press the hotkey or the gamepad button you set, and is never saved or sent. It also reads the game's config and item filter files, and the game's log file only after you start Farming comparison. It does not read game memory or network traffic.
+- **Reads**: each text copied to the clipboard, to check whether it is item text from the game. Anything else is ignored, never saved to disk and never sent. (The last copied text is kept in memory while the app runs, so the clipboard can be put back after a hotkey lookup.) The game screen is read at most once each time you press the hotkey, and is never saved or sent. It also reads the game's config and item filter files, and the game's log file only after you start Farming comparison. It does not read game memory or network traffic.
 - **Sends**: search filters to the trade site (pathofexile.com or poe.kakaogames.com), requests for currency exchange records and item pictures to GGG's public data servers (web.poecdn.com and others), and update checks and names of newly added currency to GitHub. Nothing else. Requests to the trade site carry the app name, version and a contact address (this repository).
 - **No login**: it never asks for or uses your password or session cookie. "My listings" searches public listings by the account name you type.
 - **Game input**: the only input it sends to the game is one copy keystroke (Ctrl+C). If mod tiers are missing from the copied text, it uses the advanced copy (Ctrl+Alt+C) from the next press on. It sends one per press of Ctrl+E (or of the hotkey you set), and no other key or mouse input.
