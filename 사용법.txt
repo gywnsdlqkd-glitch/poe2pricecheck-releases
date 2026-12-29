@@ -1,4 +1,4 @@
-﻿PoE2 시세 확인 (Poe2PriceCheck)
+PoE2 시세 확인 (Poe2PriceCheck)
 
 Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르면
 거래소의 비슷한 매물을 찾아 시세를 작은 창으로 보여 줍니다.
@@ -32,6 +32,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       새로 중요해진 옵션의 기준에 닿는 매물이 없으면 같은 베이스에서 수치에 따른 호가 차이가 뚜렷할 때만 해당 차이를 추정에 사용
       동급 매물이 없어도 주요 수치와 옵션이 가까운 즉시 구입 매물이 3건 이상 모이면 가격대 비교
       동급 매물 부족 = 유사 매물로도 가격을 추정하기 어려운 상태
+      희귀 장비의 검색 결과가 너무 많아도 요청한 상세 정보와 최근 환율을 확인하면 장비 점수로 가격 범위를 표시할 수 있음
+      이때 신뢰도는 낮음. 재검색 실패 등으로 결과를 확인하지 못하면 ‘시세 확인 보류’ 아래 이유를 표시
       육척봉의 ‘명중 시 혼미’ 고정 옵션에 확률 검색 조건이 없으면 체크해도 혼미 여부만 검색
       현재 리그 호가 반영 = 리그와 장비 부위에 따라 매일 갱신하는 옵션 가중치 적용. 표본이 적거나 오래되면 기본 기준 사용
       희귀 장비 조회 시 이미 받은 공개 매물의 리그·부위·옵션 번호·비교 쌍 수·상대 가격 차이의 중앙값을 시세 서버에 자동 전송
@@ -147,6 +149,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 게임을 눌러도 질문 창은 그대로 유지. 키보드만 게임으로 넘어감
    · 이어서 쓰기 = 질문 창 안 클릭 또는 소지품이나 게임의 빈 곳에서 Ctrl+E
  - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
+ - 무료 AI에서 지구본을 눌러 웹 검색을 켜고 글로 질문. 다시 누르면 끄기. 웹 검색 중에는 이미지 첨부 불가
+   검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문과 캐릭터 정보는 Exa에 보내지 않음
+   답변은 검색 자료와 질문을 받은 Cloudflare 무료 모델이 작성. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
+   무료 한도에 걸려도 유료 모델로 전환하지 않음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
  - 무료 AI 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
  - Ctrl+Z = 입력 되돌리기 (보낸 질문도 되살림)
  - 무료 AI는 하루 100회. 전체 이용자의 하루 한도가 먼저 차면 그날은 답하지 않음
@@ -378,7 +384,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.52 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.53 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -476,6 +482,9 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - My Guide opens once when the game comes to the foreground. The game keeps keyboard focus. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
    Drag the title bar to save the window position. Opening gear prices keeps the same width. Drag the combined window up to align it with the top edge.
    The folded icon can reach the right edge. Its separate position lasts until you exit the app.
+ - In Free AI, toggle the globe to search the web for a text question. Web search does not accept images.
+   Exa receives public game terms and your IP address. The app excludes your original question, item text, character and installation ID from the search.
+   The AI server uses the free Cloudflare model to answer with search excerpts. You can open cited sources or other search results even when the AI limit is reached. Web search never switches to a paid model.
  - Ask AI (free mode, 100 questions a day): type your question and press Enter to send it. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
    Click ✕ beside the item name to return to your game chat and draft. The title bar ✕ closes the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
@@ -503,6 +512,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - The count under the suggested price covers comparable buyouts within 10% of it. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
  - The app compares fresh asking prices from your checks on this PC by league and item type. Each offer counts toward supply. Repeated listings by one seller count once when measuring an individual modifier's effect.
  - The score includes unchecked modifiers. Hover over the price or a listing to see the comparison. On the first automatic instant buyout search for modifiable rare and magic gear, confirmed open prefixes and suffixes can affect the score. Normal items keep their original pricing.
+ - If a rare gear search hits the result limit, a low-confidence range may still be available with complete listing details and current exchange rates. When a shorter search fails, the app explains why the price is unavailable.
  - A score-based range with no current offers has low confidence. It can be far from actual offers. Manual edits survive refreshes. Reset restores the initial filters. Check the item anew to run automatic tier searches again.
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
  - When no listing reaches a newly prioritized stat minimum, a consistent price trend among lower rolls can support an estimated range.
