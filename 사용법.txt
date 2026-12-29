@@ -22,15 +22,19 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 기본 조회는 Ctrl+E. 예전처럼 Ctrl+C로 시세 창만 열려면 설정의 단축키 칸에서 Ctrl+C 입력
  3. 창 읽는 법
     - 큰 숫자 = 적정 시세 (매물이 주로 쓰는 화폐로 표시)
-      희귀 무기·방어구·장신구·주얼은 희귀로 조회할 때 동급 5건과 판매자 3명 이상이면 가운데 등록가를 표시. 아래 매물 목록에는 다른 등급의 성능을 가진 장비도 포함
+      희귀 장비는 동급 즉시 구입 매물이 3건 이상 모인 낮은 가격대를 먼저 확인
+      예를 들어 100엑잘 8건과 150엑잘 4건이면 100엑잘을 표시. 같은 판매자의 다른 매물도 한 건씩 계산
+      ‘이 가격대’는 표시한 등록가에서 위아래 10% 이내인 동급 즉시 구입 매물 수
+      신뢰도는 3건부터 보통, 8건 이상이고 가격 차이가 10% 이내면 높음. 오래된 매물이나 큰 가격 차이가 있으면 낮아질 수 있음
+      즉시 구입 근거가 부족하면 동급 5건·판매자 3명 이상에서 중앙 호가를 사용. 아래 매물 목록은 동급 외의 매물과 원래 등록가도 그대로 표시
       추정 = 동급 매물이 적어 최근 즉시 구입 매물로 계산한 참고 가격. 가격에 마우스를 올리면 근거 표시. 실제 판매가는 다를 수 있음
       동급 매물 부족 = 비교할 매물이나 정보가 부족해 추정도 보류한 상태
       현재 리그 호가 반영 = 이 PC에서 조회한 최근 매물로 장비 종류별 옵션의 중요도를 자동 조정. 검색 조건 → 옵션 분석에서 확인
       리그별로 따로 계산하며 최근 자료에 더 큰 비중을 둠. 14일 지난 자료는 제외. 자료가 적으면 기본 기준 적용. 실제 판매 가격과 차이가 날 수 있음
-      동급 즉시 구입 매물이 6시간 이상 남아 있고 가운데 등록가가 그 최저가의 2배를 넘으면 미판매 최저가를 표시. 6시간이 안 됐으면 신뢰도만 낮춤
+      동급 즉시 구입 매물이 6시간 이상 남아 있고 권장 등록가가 미판매 최저가의 2배를 넘으면 미판매 최저가를 표시. 6시간이 안 됐으면 신뢰도만 낮춤
     - 그 옆의 "≈ 2.57" = 같은 값의 환산 (1 카오스 이상 = 엑잘과 카오스 · 1 신성 이상 = 엑잘과 신성 · 1 카오스 미만 = 엑잘만)
     - 숫자 뒤의 그림 = 재화 (마우스를 올리면 이름: 신성한 오브 · 엑잘티드 오브 · 카오스 오브 …)
-    - 동급 시세 옆 범위 = 동급 등록가 중 가운데 50%. 그 외 매물 목록 위 오른쪽 "12 ~ 20 엑잘" = 가격 범위 (마우스를 올리면 매물 수 · 환율 · 가격대별 매물 수)
+    - 가격에 마우스를 올리면 등록가 주변 매물의 범위를 확인. 일반 중앙 호가의 범위는 가운데 50%. 매물 목록 위 오른쪽 "12 ~ 20 엑잘"은 목록의 가격 범위
     - 검색 조건 → 옵션 분석 → 이 장비에서 붙은 옵션의 활용 빌드와 이유를 확인. 부위별 참고표에서 부위를 선택하면 과거 호가를 비교한 항목과 활용 예시를 구분해 표시
     - poe.ninja 근거 ⓘ에 마우스를 올리면 97레벨 이상 빌드의 리그, 확인 날짜, 인원과 확인된 장비 사례 표시
       2026.12.28 기준 빌드 조합으로 수요를 추정. 옵션 채택률이나 판매 가격을 뜻하지 않음
@@ -361,7 +365,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.48 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.49 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -474,6 +478,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, your character (class, level, attributes, resistances, life, spirit and gear) and current area, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. One or more AI services from Cloudflare, Anthropic and OpenAI generate answers without using the content for training. Anthropic and OpenAI receive a value that changes daily in place of the installation ID. Anthropic and OpenAI normally delete it within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
  - Korean and English item text is detected automatically. Your selected league and saved gear stay the same.
  - Choose a league to apply it immediately. The circular arrow reloads the league list.
+ - For rare gear, the app looks for a lower price range with at least three comparable instant buyouts. Each listing counts, even if the seller has several. The list keeps the original asking prices.
+ - The count under the suggested price covers comparable buyouts within 10% of it. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
  - New searches for identified rare gear automatically start at 90% for eligible DPS, defences, life, resistances and attributes. Known tier floors still apply. Previous percentage settings are ignored.
  - With plenty of listings, a second search tries 100%. It needs at least 20 results. The first search must return 60, 150 or 240 listings for one, two or three or more adjustable filters. All DPS filters count as one.
  - Skill levels and boot movement speed stay unchanged. Valuations use your original stats. Manual changes survive refreshes. Reset the search filters to resume automatic adjustments.
