@@ -28,8 +28,11 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       신뢰도는 3건부터 보통, 8건 이상이고 가격 차이가 10% 이내면 높음. 오래된 매물이나 큰 가격 차이가 있으면 낮아질 수 있음
       즉시 구입 근거가 부족하면 동급 5건·판매자 3명 이상에서 중앙 호가를 사용. 아래 매물 목록은 동급 외의 매물과 원래 등록가도 그대로 표시
       추정 = 동급 매물이 적어 최근 즉시 구입 매물로 계산한 참고 가격. 가격에 마우스를 올리면 근거 표시. 실제 판매가는 다를 수 있음
+      새로 중요해진 옵션의 기준에 닿는 매물이 없으면 같은 베이스에서 수치에 따른 호가 차이가 뚜렷할 때만 해당 차이를 추정에 사용
       동급 매물 부족 = 비교할 매물이나 정보가 부족해 추정도 보류한 상태
       현재 리그 호가 반영 = 이 PC에서 조회한 최근 매물로 장비 종류별 옵션의 중요도를 자동 조정. 검색 조건 → 옵션 분석에서 확인
+      새 검색에서는 여러 번 값 차이가 난 옵션을 우선합니다. 새 조건으로도 20건 이상일 때만 추가합니다.
+      새 리그나 관측이 적은 장비는 기본 기준을 씁니다. 직접 바꾼 조건과 조회 기록은 유지합니다.
       리그별로 따로 계산하며 최근 자료에 더 큰 비중을 둠. 14일 지난 자료는 제외. 자료가 적으면 기본 기준 적용. 실제 판매 가격과 차이가 날 수 있음
       동급 즉시 구입 매물이 6시간 이상 남아 있고 권장 등록가가 미판매 최저가의 2배를 넘으면 미판매 최저가를 표시. 6시간이 안 됐으면 신뢰도만 낮춤
     - 그 옆의 "≈ 2.57" = 같은 값의 환산 (1 카오스 이상 = 엑잘과 카오스 · 1 신성 이상 = 엑잘과 신성 · 1 카오스 미만 = 엑잘만)
@@ -60,7 +63,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       · 등급 "P2"의 채워진 만큼 = 그 등급에서 나올 수 있는 수치 안의 자리 (밝은 태그 = 최고 수치) · "P4+P6" = 접두어 2개가 더해진 옵션
       · "퀄리티 20% 기준" = 퀄리티를 20%까지 올렸을 때의 DPS · 방어 수치
     - "바로가기"는 판매자와 매물 조건으로 거래소를 엶. 같은 조건의 매물이 여러 건이면 구입 전 옵션과 가격 확인
-      · "바로가기"와 "거래소에서 보기"는 글로벌 거래소 우선. 원래 검색 조건을 정확히 옮길 수 없으면 카카오에서 엶
+      · "바로가기"와 "거래소에서 보기"는 복사한 아이템이 한글이면 카카오, 영어면 글로벌 거래소에서 엶
+      · 주소가 너무 길고 카카오 검색 번호가 없으면 "거래소에서 보기"를 처음 누를 때 한 번 더 조회
     - 매물 상세의 접두어 · 접미어 · 내 아이템에만 있는 옵션은 구분선으로 나뉨. P3은 접두어 3등급, S3은 접미어 3등급, T3은 구분을 모르는 3등급
     - 공격 무기는 총 DPS(초당 피해)와 물리 DPS를 나란히 표시. 값이 없으면 —, 실제로 0이면 0
     - 매물 줄의 "방어도 344" · "레벨 19 · 20%" · "20개" = 그 매물의 수치 (밝은 숫자 = 내 것보다 좋음). "매물"을 누를 때마다 낮은 가격 → 수치 높은 → 최근 등록 순
@@ -365,7 +369,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.49 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.50 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -399,7 +403,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색" (바꾼 조건은 그대로)
  - 한글은 한국어 목록, 영어는 영어 목록으로 검색. 같은 리그라면 두 주소에서 같은 시장을 조회
    · 리그가 다르면 매물도 분리됨. 앱은 두 주소에서 보낸 요청을 함께 집계
-   · 한글 이름(베이스·고유 이름)이 든 검색도 이름을 영어로 바꿔 글로벌 주소로 보냄 (영어 이름을 확신할 수 없는 이름만 카카오 주소로 — 대개 한 번 검색한 뒤부터 빨라짐)
+   · 앱에서 시세를 조회할 때 베이스·고유 이름의 영어 표기가 확인되면 글로벌 주소로 검색. 한글 아이템의 거래소 링크는 그대로 카카오에서 엶
    · 매물 줄에 마우스를 올렸을 때의 설명은 한글로 바꿔 보여 줌 (드문 옵션 몇 가지는 영어로 보일 수 있음)
    · 한글 매물은 번역 준비 중이거나 글로벌 연결이 어려우면 카카오에서 받음. 횟수 제한이 걸리면 기다림
    · "환율 갱신 실패"는 화폐 교환 자료가 3시간 이상 지나 이전 값을 사용 중이라는 안내. 다른 화폐로 환산한 금액과 정렬에 차이가 날 수 있음
@@ -480,9 +484,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Choose a league to apply it immediately. The circular arrow reloads the league list.
  - For rare gear, the app looks for a lower price range with at least three comparable instant buyouts. Each listing counts, even if the seller has several. The list keeps the original asking prices.
  - The count under the suggested price covers comparable buyouts within 10% of it. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
+ - Repeated differences in recent asking prices on this PC can change option priorities for each league and gear type. A new filter is added only if at least 20 listings remain. Manual edits and saved searches are preserved.
  - New searches for identified rare gear automatically start at 90% for eligible DPS, defences, life, resistances and attributes. Known tier floors still apply. Previous percentage settings are ignored.
  - With plenty of listings, a second search tries 100%. It needs at least 20 results. The first search must return 60, 150 or 240 listings for one, two or three or more adjustable filters. All DPS filters count as one.
  - Skill levels and boot movement speed stay unchanged. Valuations use your original stats. Manual changes survive refreshes. Reset the search filters to resume automatic adjustments.
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
- - Trade links prefer the global site. When an exact English query is unavailable, a Korean result keeps its original Kakao link.
+ - When no listing reaches a newly prioritized stat minimum, a consistent price trend among lower rolls can support an estimated range.
+ - Trade links open Kakao for items copied in Korean and the global site for items copied in English, regardless of the app language.
+   If the full Kakao link is too long and there is no Kakao search ID, clicking “View on trade site” requests an ID once and reuses it.
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of the keys that open the character panel or inventory, and at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. When you ask AI a question or open those panels, the current area and a change of character are read from the area lines of the game's log file; chat lines are dropped at once
