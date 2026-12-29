@@ -58,7 +58,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - "바로가기"는 판매자와 매물 조건으로 거래소를 엶. 같은 조건의 매물이 여러 건이면 구입 전 옵션과 가격 확인
       · "바로가기"와 "거래소에서 보기"는 글로벌 거래소 우선. 원래 검색 조건을 정확히 옮길 수 없으면 카카오에서 엶
     - 매물 상세의 접두어 · 접미어 · 내 아이템에만 있는 옵션은 구분선으로 나뉨. P3은 접두어 3등급, S3은 접미어 3등급, T3은 구분을 모르는 3등급
-    - 매물 줄의 "DPS 312" · "방어도 344" · "레벨 19 · 20%" · "20개" = 그 매물의 수치 (밝은 숫자 = 내 것보다 좋음). "매물"을 누를 때마다 낮은 가격 → 수치 높은 → 최근 등록 순
+    - 공격 무기는 총 DPS(초당 피해)와 물리 DPS를 나란히 표시. 값이 없으면 —, 실제로 0이면 0
+    - 매물 줄의 "방어도 344" · "레벨 19 · 20%" · "20개" = 그 매물의 수치 (밝은 숫자 = 내 것보다 좋음). "매물"을 누를 때마다 낮은 가격 → 수치 높은 → 최근 등록 순
     - 매물 줄의 "직접 거래" = 판매자와 직접 거래하는 매물 (직접 거래까지 함께 검색할 때만 표시)
     - 금색 닉네임 = 내가 올린 매물 (내 매물 시세표에 계정 이름을 적어 두었을 때)
     - 매물 상세의 "+14" · "-8" = 내 아이템과의 차이 (초록 = 매물이 좋음 · 빨강 = 내 것이 좋음). "내 아이템에만 있는 옵션" = 매물에 없는 내 옵션
@@ -89,7 +90,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 조회 목록 오른쪽에 지금 차례가 표시됨. "최근순"을 누르면 "가격순"(높은 가격부터), 다시 누르면 "최근순"
     - 시세가 나온 아이템은 "조회 기록"에 남음 (보통 줄은 60일 · 500개까지, 즐겨찾기는 계속 보관)
  6. 창 아래 오른쪽 아이콘: 그림 = 시세를 이미지로 복사 (디스코드 · 게시판에 Ctrl+V) · 책 = PoE2DB 에서 그 아이템 보기
-    · 깃발 = 시세 이상 신고 · 화살표 = 재검색 (조건은 그대로, 매물을 새로) · 저울 = 거래소에서 보기
+    · 깃발 = 시세 이상 신고 · 화살표 = 재검색 (직접 바꾼 조건은 유지, 자동 범위는 다시 판단) · 저울 = 거래소에서 보기
  7. 닫기 = Esc, ✕. 게임 화면을 눌러도 창은 그대로 남음
     - 창이 떠 있으면 게임에서 누른 Esc 는 창만 닫음 → 게임 메뉴는 한 번 더 누르기
     - 브라우저 같은 다른 프로그램을 앞에 두면 창은 그 뒤로 감. 게임으로 돌아오면 다시 위에 보임
@@ -321,8 +322,13 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 설정만 닫기 = 조절 막대 다시 누르기 · 설정 창의 ✕ · Esc (한 번 더 누르면 시세 창 닫기)
  - 한글·영문 아이템을 자동으로 구분. 언어가 바뀌어도 리그와 장비 기록은 그대로
  - 리그는 선택 즉시 적용. 옆의 둥근 화살표는 리그 목록만 새로 고침
- - 검색 범위는 내 수치 이상(기본) · 10% 완화 · 20% 완화 · 30% 완화
-   · 등급을 모르는 생명력 +100에서 10% 완화 시 +90 이상. 등급을 알면 해당 등급의 최저치를 지킴
+ - 검색 범위는 자동 적용. 이전에 고른 비율은 새 조회에 쓰지 않음
+   · 확인한 희귀 장비의 DPS · 방어도 · 회피 · 에너지 보호막 · 생명력 · 저항 · 능력치는 보통 내 수치의 90%부터 검색
+   · 매물이 많으면 내 수치 이상(100%)으로 한 번 더 확인. 20건 이상 남을 때만 100%로 전환
+   · 검색 하한이 바뀌는 조건이 1개면 60건, 2개면 150건, 3개 이상이면 240건부터 확인. DPS는 한 묶음
+   · 생명력 +100은 평소 +90 이상, 등급이 +95~109면 +95 이상, 100%로 전환하면 +100 이상
+   · 스킬 레벨과 장화 이동 속도는 그대로. 시세를 비교할 때도 내 장비의 원래 수치를 사용
+   · 직접 바꾼 조건은 재검색해도 유지. 자동 조절을 다시 쓰려면 검색 조건에서 "처음대로"
  - 다른 모니터를 눌러도 설정 창은 열려 있음
  - 단축키: 기본 Ctrl+E. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = 기본으로 되돌림
    · 시세 창 · 헌정품 강조 · 전쟁 약탈품 강조 · 전투의 전리품 강조 · 룬형태 조합 · 화폐 교환 · 화폐 합계를 모두 이 키로 엶
@@ -355,7 +361,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.47 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.48 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -418,6 +424,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - The sliders icon opens settings to the left of the price window, or to the right if needed. Press Esc to close settings first, then again to close the price window
  - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
  - Select "Terms of use" at the bottom of settings to read the terms and open source notices.
+ - Compare total and physical DPS side by side for attack weapons. A dash means the value is unavailable. A reported zero stays 0.
  - Click "Listings" to sort by lowest price, highest number (DPS, defences, gem level) or newest. Hover a search filter to see why it is on or off; one button puts changed filters back. "Search again" (the round arrow) starts over with the default filters and fresh listings. "Other filters" opens the rest: sockets, quality, item level, required level, and Any / Yes / No for corrupted, fractured, desecrated, crafted, mirrored, sanctified, identified and so on
  - Items are compared with listings of the same rarity (waystones, tablets, flasks, charms and relics with any rarity). Click the rarity button under the name to pick another; the button next to it switches between the same base and the whole item class
  - Right-click the notification area icon: My listings (your listings next to the market price, one tab or all tabs in one go; the square button frames the item's stash cell in game), Farming comparison (time per map of two pieces of gear, what you earned today, and a summary of the session when you press Off), Builds (adds .build files to the in-game list), Market (biggest 1-day moves, every currency and material by group, your watchlist, search by name and runeshape combinations ranked by reward price), Check history (the price then and now)
@@ -466,7 +473,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    Both free and personal AI receive character details only for the character confirmed in this session. Viewing previous or unlinked records does not attach them to your question.
    In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, your character (class, level, attributes, resistances, life, spirit and gear) and current area, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. One or more AI services from Cloudflare, Anthropic and OpenAI generate answers without using the content for training. Anthropic and OpenAI receive a value that changes daily in place of the installation ID. Anthropic and OpenAI normally delete it within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
  - Korean and English item text is detected automatically. Your selected league and saved gear stay the same.
- - Choose a league to apply it immediately. The circular arrow reloads the league list. The search range can relax minimum values by 10%, 20% or 30%.
+ - Choose a league to apply it immediately. The circular arrow reloads the league list.
+ - New searches for identified rare gear automatically start at 90% for eligible DPS, defences, life, resistances and attributes. Known tier floors still apply. Previous percentage settings are ignored.
+ - With plenty of listings, a second search tries 100%. It needs at least 20 results. The first search must return 60, 150 or 240 listings for one, two or three or more adjustable filters. All DPS filters count as one.
+ - Skill levels and boot movement speed stay unchanged. Valuations use your original stats. Manual changes survive refreshes. Reset the search filters to resume automatic adjustments.
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
  - Trade links prefer the global site. When an exact English query is unavailable, a Korean result keeps its original Kakao link.
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of the keys that open the character panel or inventory, and at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. When you ask AI a question or open those panels, the current area and a change of character are read from the area lines of the game's log file; chat lines are dropped at once
