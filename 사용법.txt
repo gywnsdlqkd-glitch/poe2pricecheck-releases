@@ -12,7 +12,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       → "추가 정보" → "실행". "실행" 단추가 없으면 그 PC 의 보안 설정이 막은 것
  3. 안내 창이 뜨고(다른 곳을 누르면 숨음), 작업 표시줄 오른쪽 알림 영역에 돋보기 아이콘이 생김 (안 보이면 ^ 안)
     - 아이콘 우클릭 → "창 열기" → "나만의 길잡이". 게임을 켜지 않아도 기존 대화와 쓰던 질문을 이어서 사용
-    - 아이콘 두 번 누르기 → 시세 창. 설정도 이 창에서 열기
+    - 아이콘 두 번 누르기 → 시세 창. 설정은 길잡이 제목줄이나 단독 시세 창에서 열기
 
 
 ■ 쓰는 법
@@ -33,10 +33,13 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       동급 매물이 없어도 주요 수치와 옵션이 가까운 즉시 구입 매물이 3건 이상 모이면 가격대 비교
       동급 매물 부족 = 유사 매물로도 가격을 추정하기 어려운 상태
       육척봉의 ‘명중 시 혼미’ 고정 옵션에 확률 검색 조건이 없으면 체크해도 혼미 여부만 검색
-      현재 리그 호가 반영 = 이 PC에서 조회한 최근 매물로 장비 종류별 옵션의 중요도를 자동 조정. 검색 조건 → 옵션 분석에서 확인
-      새 검색에서는 여러 번 값 차이가 난 옵션을 우선합니다. 새 조건으로도 20건 이상일 때만 추가합니다.
-      새 리그나 관측이 적은 장비는 기본 기준을 씁니다. 직접 바꾼 조건과 조회 기록은 유지합니다.
-      리그별로 따로 계산하며 최근 자료에 더 큰 비중을 둠. 14일 지난 자료는 제외. 자료가 적으면 기본 기준 적용. 실제 판매 가격과 차이가 날 수 있음
+      현재 리그 호가 반영 = 리그와 장비 부위에 따라 매일 갱신하는 옵션 가중치 적용. 표본이 적거나 오래되면 기본 기준 사용
+      희귀 장비 조회 시 이미 받은 공개 매물의 리그·부위·옵션 번호·비교 쌍 수·상대 가격 차이의 중앙값을 시세 서버에 자동 전송
+      판매자 5명 이상의 매물에서 계산한 점수대와 100점당 가격 구간도 전송. 내 장비 점수·개별 매물 가격·계정·설치 번호·아이템 원문 제외
+      접속 주소로 매일 다른 중복 확인값 생성. 가격 구간별 건수는 다음 날 집계 후 삭제. 옵션 합계는 14일간 사용. 자세한 내용은 이용 조건에서 확인
+      비교 매물과 최근 3일의 유사 장비 가격 기록이 없으면 같은 리그·부위의 전날 점수대별 호가를 참고
+      표본이 부족하면 기본 점수 환산표 사용. 둘 다 신뢰도 낮음으로 표시하며 가격 위에 마우스를 올리면 근거 확인 가능
+      같은 옵션 가중치를 써도 조회 시각·조건과 매물이 없을 때 참고하는 최근 조회 이력에 따라 시세는 달라질 수 있습니다.
       동급 즉시 구입 매물이 6시간 이상 남아 있고 권장 등록가가 미판매 최저가의 2배를 넘으면 미판매 최저가를 표시. 6시간이 안 됐으면 신뢰도만 낮춤
     - 그 옆의 "≈ 2.57" = 같은 값의 환산 (1 카오스 이상 = 엑잘과 카오스 · 1 신성 이상 = 엑잘과 신성 · 1 카오스 미만 = 엑잘만)
     - 숫자 뒤의 그림 = 재화 (마우스를 올리면 이름: 신성한 오브 · 엑잘티드 오브 · 카오스 오브 …)
@@ -66,8 +69,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       · 등급 "P2"의 채워진 만큼 = 그 등급에서 나올 수 있는 수치 안의 자리 (밝은 태그 = 최고 수치) · "P4+P6" = 접두어 2개가 더해진 옵션
       · "퀄리티 20% 기준" = 퀄리티를 20%까지 올렸을 때의 DPS · 방어 수치
     - "바로가기"는 판매자와 매물 조건으로 거래소를 엶. 같은 조건의 매물이 여러 건이면 구입 전 옵션과 가격 확인
-      · "바로가기"와 "거래소에서 보기"는 복사한 아이템이 한글이면 카카오, 영어면 글로벌 거래소에서 엶
-      · 주소가 너무 길고 카카오 검색 번호가 없으면 "거래소에서 보기"를 처음 누를 때 한 번 더 조회
+      · "바로가기"와 하단 "거래소에서 보기"는 설정의 "거래소 링크"에서 선택한 사이트로 이동
+      · 카카오로 열 때 주소가 너무 길고 카카오 검색 번호가 없으면 "거래소에서 보기"를 처음 누를 때 한 번 더 조회
     - 매물 상세의 접두어 · 접미어 · 내 아이템에만 있는 옵션은 구분선으로 나뉨. P3은 접두어 3등급, S3은 접미어 3등급, T3은 구분을 모르는 3등급
     - 공격 무기는 총 DPS(초당 피해)와 물리 DPS를 나란히 표시. 값이 없으면 —, 실제로 0이면 0
     - 매물 줄의 "방어도 344" · "레벨 19 · 20%" · "20개" = 그 매물의 수치 (밝은 숫자 = 내 것보다 좋음). "매물"을 누를 때마다 낮은 가격 → 수치 높은 → 최근 등록 순
@@ -94,7 +97,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - "요구 레벨"은 켜면 그 레벨 이하의 매물만
     - 미확인 아이템은 식별 "아니요"로 검색 ("모두"로 바꾸면 확인된 매물도 함께 검색)
     - 그래프 (화폐류·일부 젬) = 창 아래쪽에 값과 거래량 막대. "7일"(날짜별) · "24시간"(시간별) 단추로 전환 · 마우스를 올리면 그때의 값과 거래량
-    - 매물 0건 = "매물 없음" (체크한 조건 그대로 · 조건을 줄이거나 최소값을 낮추면 바로 다시 검색)
+    - 확인한 희귀 장비·주얼의 첫 자동 즉시 구입 검색은 체크한 옵션의 현재 등급 최솟값부터 시작
+      · 매물이 10건 미만이면 체크와 기간을 유지하고 한 등급씩 낮춤. 10건을 받거나 더 낮출 등급이 없으면 종료
+      · 점수는 체크하지 않은 옵션도 포함. 가격 위에 마우스를 올리면 내 점수, 매물에 올리면 해당 매물과 내 점수를 확인
+      · 희귀·마법 장비는 남은 접두·접미와 제작 가능 등급도 고려. 타락·복제·변경 불가 장비와 일반 장비에는 제작 점수를 더하지 않음
+      · 현재 매물 없이 점수로만 계산한 범위는 신뢰도 낮음. 실제로 그 값에 팔린다는 뜻은 아님
+      · 저울은 원래 검색 조건, ‘바로가기’는 선택한 매물. 직접 고친 조건과 내 매물 시세표에는 자동 완화 없음
     - 매물이 1만 건을 넘으면 최근 1일 · 3시간에 올라온 매물로 다시 셈 (가격 아래에 표시)
  5. 여러 아이템을 연달아 조회하거나 창을 닫아도 앞의 조회가 끝까지 감
     - 창 위쪽의 가로줄 단추 = 조회한 아이템과 값의 목록 · ‹ › = 앞뒤 아이템
@@ -130,7 +138,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
  - 게임 시작 시 AI 질문 창 “나만의 길잡이”가 한 번 열림. 키보드는 게임에 유지. 직접 질문을 보내기 전에는 AI 사용량이 차감되지 않음
    · 설정의 "게임 실행 시 자동 실행"은 0.9.47부터 첫 실행 시 기본으로 켜짐. 원치 않으면 체크 해제
-   · 제목줄이나 접힌 돋보기를 끌어 옮기면 새 위치 기억
+   · 길잡이의 너비는 장비 시세를 열어도 동일. 시세와 함께 위로 끌면 화면 상단에 붙음
+   · 제목줄을 끌면 새 위치를 기억. 접힌 돋보기는 오른쪽 끝까지 이동 가능하며 별도 아이콘 위치는 앱 실행 중에 유지
    · 별도 시세 창과 길잡이는 처음부터 겹쳐 놓을 수 있음. 두 창의 테두리를 가까이 끌어 놓으면 잡은 창만 가지런히 붙음
  - 게임 질문: 아이템이 없는 곳에서 Ctrl+E → 질문 창에 입력
    · 예: "카오스 저항은 어떻게 올려?" · "경로석 등급은 어떻게 올려?"
@@ -161,7 +170,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 10/10은 빈 칸과 양손 무기의 보조 칸까지 모두 확인한 상태. 실제 착용 수는 따로 표시
    · 직접 복사(Ctrl+C) 모드에서는 앱 조회 단축키 설정 필요
    · 직업·레벨 확인 전에는 장비 글과 칸 상태를 이 PC에 따로 보관. 같은 플레이 중 직업·레벨을 확인하면 이번 기록만 자동 연결
-   · 캐릭터 요약 → '미연결 장비'에서 현재 리그의 기록을 좌우 화살표로 넘기기. 장비 이름에 마우스를 올리면 읽은 글 표시
+   · 캐릭터 요약 펼치기 → 장비 목록 아래 '미연결 장비'에서 현재 리그의 기록을 좌우 화살표로 넘기기. 장비 이름에 마우스를 올리면 읽은 글 표시
    · 장비 글이 있는 기록은 최근 16개, 그림 확인 상태만 있는 기록은 최근 8개까지 보관. 그림 자체와 캐릭터·계정 이름은 제외
    · 게임·앱 재시작, 캐릭터 선택, 리그 변경 후에는 이전 미연결 기록은 열람만 가능. 현재 직업·레벨 확인 후 장비 위에서 조회 단축키로 다시 등록
    · 같은 직업·레벨이어도 새 플레이에서는 ‘지난 장비’로 표시하고 AI 질문에서 제외. 새로 조회한 장비와 섞일 수 있는 이전 한 벌은 미연결 장비에서 확인
@@ -238,7 +247,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 어둡게 덮임 = 필터가 숨기거나 강조하지 않는 장비, 필터가 숨긴 싼 화폐, 필터에 없고 2엑잘 미만인 화폐. 강조할 것이 없으면 판단한 것을 모두 덮음
     - 금색 테두리 = 필터로 알 수 없거나 필터가 숨겨도 겹친 값이 10엑잘 이상인 화폐
     - 테두리 아래의 숫자와 재화 그림 = 화폐만 표시 (화폐 교환 기록의 한 개 값 × 개수). ≥28 은 적어도 28, "시세 없음"은 화폐 값을 모름
-    - 점선과 "인식 실패" = 온전히 보이는데 무엇인지 알아보지 못한 아이템
+    - 장비의 빈 홈과 룬이 들어간 홈은 테두리를 찾으면 그 부분을 빼고 모양과 색을 다시 비교
+    - 점선과 "인식 실패" = 아이템을 확실히 구별하지 못한 칸
  3. 게임 화면 어디서든 마우스 왼쪽이나 오른쪽 단추를 누르면 표시가 모두 지워짐 (사기 · 보류 · 무작위 변경도 같음) → 다시 보려면 Ctrl+E
     - 시세 창 · 설정 등 다른 창에서 누르거나, 단축키를 누를 때부터 계속 누르고 있던 단추는 세지 않음
     - 휠이나 마우스 움직임으로는 지워지지 않음. 아이템 설명에 덮이는 표시만 흐려졌다가 마우스를 치우면 다시 또렷해짐
@@ -321,18 +331,21 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  3. "시세 조회" = 그 빌드에 필요한 고유 아이템의 시세와 합계 (고유마다 검색 1회)
 
 
-■ 설정 (시세 창 오른쪽 위의 조절 막대 아이콘)
- - 시세 창 왼쪽에 작은 창이 열림 (자리가 없으면 오른쪽). 시세 창을 옮기면 함께 이동
- - 설정만 닫기 = 조절 막대 다시 누르기 · 설정 창의 ✕ · Esc (한 번 더 누르면 시세 창 닫기)
+■ 설정 (길잡이 제목줄의 조절 막대 아이콘)
+ - 접기 왼쪽에서 설정 열기. 시세 창만 따로 열렸을 때는 시세 창 오른쪽 위에서 열기
+ - 창 왼쪽에 설정이 열림 (자리가 없으면 오른쪽). 창을 옮기면 함께 이동
+ - 설정만 닫기 = 조절 막대 다시 누르기 · 설정 창의 ✕ · 설정에서 Esc
+ - 거래소 링크 = 시세 창 하단의 저울과 매물 줄의 "바로가기"에만 적용. 선택은 자동 저장
+   · 자동 (아이템 언어) = 한글은 카카오, 영어는 글로벌. 원하는 사이트를 직접 고를 수도 있음
+   · 이름이 모호하거나 주소가 너무 길어 같은 조건을 옮길 수 없으면 원래 거래소에서 엶
  - 한글·영문 아이템을 자동으로 구분. 언어가 바뀌어도 리그와 장비 기록은 그대로
  - 리그는 선택 즉시 적용. 옆의 둥근 화살표는 리그 목록만 새로 고침
  - 검색 범위는 자동 적용. 이전에 고른 비율은 새 조회에 쓰지 않음
-   · 확인한 희귀 장비의 DPS · 방어도 · 회피 · 에너지 보호막 · 생명력 · 저항 · 능력치는 보통 내 수치의 90%부터 검색
-   · 매물이 많으면 내 수치 이상(100%)으로 한 번 더 확인. 20건 이상 남을 때만 100%로 전환
-   · 검색 하한이 바뀌는 조건이 1개면 60건, 2개면 150건, 3개 이상이면 240건부터 확인. DPS는 한 묶음
-   · 생명력 +100은 평소 +90 이상, 등급이 +95~109면 +95 이상, 100%로 전환하면 +100 이상
-   · 스킬 레벨과 장화 이동 속도는 그대로. 시세를 비교할 때도 내 장비의 원래 수치를 사용
-   · 직접 바꾼 조건은 재검색해도 유지. 자동 조절을 다시 쓰려면 검색 조건에서 "처음대로"
+   · 생명력 +134의 현재 등급이 120~139라면 120부터 검색. 다음 등급이 100~119라면 다음 검색은 100부터
+   · 등급을 확인하지 못한 옵션과 DPS 등 등급이 없는 수치는 기존 기본 조건 유지
+   · 조건이 달라질 때마다 검색 한도 사용. 상세는 한 번에 최대 10건이며 이전에 받은 매물은 재사용할 수 있음
+   · 보조 검색은 거래소 한도가 부족하거나 다른 아이템으로 넘어가면 중단. 가격 비교는 내 장비의 원래 수치를 사용
+   · 직접 바꾼 조건은 재검색해도 유지. "처음대로"는 초기 조건을 복원. 자동 등급 검색은 아이템을 새로 조회할 때 적용
  - 다른 모니터를 눌러도 설정 창은 열려 있음
  - 단축키: 기본 Ctrl+E. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = 기본으로 되돌림
    · 시세 창 · 헌정품 강조 · 전쟁 약탈품 강조 · 전투의 전리품 강조 · 룬형태 조합 · 화폐 교환 · 화폐 보관함 합계를 모두 이 키로 엶
@@ -365,7 +378,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.51 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.52 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -373,10 +386,14 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 누르면 새 버전을 받아 바꾸고 다시 켜짐 → 안내 창에 "업데이트 완료"와 바뀐 점
     - 새 버전이 나왔다는 알림 창은 뜨지 않음. 새 버전이 있는지는 시작할 때와 30분마다 확인
  2. 이전 버전으로 되돌리기
-    - 이전 버전은 같은 폴더에 Poe2PriceCheck.old.exe 로 남음 (바로 앞 버전 하나)
-    - 종료 → Poe2PriceCheck.exe 삭제 → Poe2PriceCheck.old.exe 를 Poe2PriceCheck.exe 로 이름 바꾸기
-    - 업데이트가 중간에 끊겨 Poe2PriceCheck.exe 가 없어졌을 때도 같음 (.old.exe 의 이름 바꾸기)
+    - 새 버전이 정상적으로 켜지면 이전 버전은 따로 보관됨
+    - 알림 영역 아이콘 우클릭 → 종료 → 탐색기 주소창에 %LOCALAPPDATA%\Poe2PriceCheck\Backups 입력
+    - 다른 Windows 관리자 계정으로 실행을 허용했다면 그 계정의 백업 폴더 확인
+    - 설치 위치별 하위 폴더에서 Poe2PriceCheck-버전-긴번호.exe의 버전 확인 → 원래 프로그램 폴더로 복사
+    - 현재 실행 파일을 다른 폴더로 옮긴 뒤 복사한 파일의 이름을 Poe2PriceCheck.exe 로 변경
+    - 교체가 중간에 끊겨 Poe2PriceCheck.exe 가 없으면 같은 폴더의 Poe2PriceCheck.old.exe 를 Poe2PriceCheck.exe 로 이름 바꾸기
  3. 단추로 안 될 때 (직접 바꾸기)
+    - Poe2PriceCheck.old.exe 이동 안내가 나오면 이 파일을 다른 폴더에 보관한 뒤 다시 시도
     - 알림 영역 아이콘 우클릭 → 종료 → 새 Poe2PriceCheck.exe 를 받아 같은 폴더에 덮어쓰기
     - 폴더를 옮겼다면 새 프로그램에서 "게임 실행 시 자동 실행" 상태 확인
       (옛 폴더의 프로그램이 등록되어 있으면 체크가 꺼져 있음)
@@ -387,6 +404,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  2. 알림 영역 아이콘 우클릭 → 종료
  3. 프로그램 폴더 삭제
  4. 설정·데이터 폴더 삭제: 탐색기 주소창에 %APPDATA%\Poe2PriceCheck 입력
+ 5. 업데이트 백업도 지우려면 %LOCALAPPDATA%\Poe2PriceCheck\Backups 에서 해당 백업 삭제
 
 
 ■ 알아 둘 점
@@ -399,7 +417,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 같은 조건은 5분 동안 결과를 기억함. 최신으로 보려면 "재검색" (바꾼 조건은 그대로)
  - 한글은 한국어 목록, 영어는 영어 목록으로 검색. 같은 리그라면 두 주소에서 같은 시장을 조회
    · 리그가 다르면 매물도 분리됨. 앱은 두 주소에서 보낸 요청을 함께 집계
-   · 앱에서 시세를 조회할 때 베이스·고유 이름의 영어 표기가 확인되면 글로벌 주소로 검색. 한글 아이템의 거래소 링크는 그대로 카카오에서 엶
+   · 앱에서 시세를 조회할 때 베이스·고유 이름의 영어 표기가 확인되면 글로벌 주소로 검색. 거래소 링크 선택은 이 조회에 영향을 주지 않음
    · 매물 줄에 마우스를 올렸을 때의 설명은 한글로 바꿔 보여 줌 (드문 옵션 몇 가지는 영어로 보일 수 있음)
    · 한글 매물은 번역 준비 중이거나 글로벌 연결이 어려우면 카카오에서 받음. 횟수 제한이 걸리면 기다림
    · "환율 갱신 실패"는 화폐 교환 자료가 3시간 이상 지나 이전 값을 사용 중이라는 안내. 다른 화폐로 환산한 금액과 정렬에 차이가 날 수 있음
@@ -428,6 +446,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - The sliders icon opens settings to the left of the price window, or to the right if needed. Press Esc to close settings first, then again to close the price window
  - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
  - Select "Terms of use" at the bottom of settings to read the terms and open source notices.
+ - The first automatic instant buyout search for identified rare equipment or jewels starts at the minimum of each known modifier tier. With fewer than 10 listings, the app lowers the minimum one tier at a time, keeping the selected stats and time window. It stops at 10 listings, the lowest known tier or a request limit. This does not apply to manual searches or My Listings. The scales open the original query and a listing shortcut opens that offer.
  - Compare total and physical DPS side by side for attack weapons. A dash means the value is unavailable. A reported zero stays 0.
  - Click "Listings" to sort by lowest price, highest number (DPS, defences, gem level) or newest. Hover a search filter to see why it is on or off; one button puts changed filters back. "Search again" (the round arrow) starts over with the default filters and fresh listings. "Other filters" opens the rest: sockets, quality, item level, required level, and Any / Yes / No for corrupted, fractured, desecrated, crafted, mirrored, sanctified, identified and so on
  - Items are compared with listings of the same rarity (waystones, tablets, flasks, charms and relics with any rarity). Click the rarity button under the name to pick another; the button next to it switches between the same base and the whole item class
@@ -437,6 +456,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    For open slots, the largest asking price increases are compared by prefix and suffix across up to three existing crafting candidates. Costs and estimated odds per orb are separate. Sparse or mismatched listings may prevent a ranking.
    Opening this panel sends no extra trade requests. Press Esc or click "Back to filters" to return.
  - Waystones: hover a mod in the search filters and click the triangle to mark it as risky or deadly. It stands out on every waystone from then on
+ - When matching gear in reward panels, the app can ignore detected sockets, including filled ones.
  - Ritual Favours, War Spoils and Spoils of Battle share the same highlight controls. Move the pointer off items and press Ctrl+E to read the screen once. Left-click or right-click anywhere in the game to clear all marks. Press Ctrl+E again to see them. Clicks on the price or settings window, buttons already held when you press the shortcut, scrolling and moving the pointer do not clear the marks. Closing the panel with Esc still clears them.
  - Ritual Favours uses your item filter's colours. Stronger alerts get thicker frames and the strongest glow. Uniques use the filter rule for their base type, with no price. If several uniques share an image, the strongest alert wins. No filter or no matching rule means no mark on that unique. Hidden or unhighlighted gear is dimmed. A dotted frame and "Not read" mark an item the app could not recognize. Buying, deferring or rerolling clears all marks.
  - War Spoils uses the same rules as Spoils of Battle. It does not pick a winner. If the filter hides every unique, all of them are dimmed. "Some slots covered" means a tooltip hid part of the list. Press Ctrl+E again over an empty spot.
@@ -454,7 +474,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    3. Send a question. On failure, check sign-in, usage limits and the installed version. Questions never switch services automatically.
    Personal AI uses the official local program. Your question may include the previous exchange with that AI, game rules, character and area, item details, prices and resistance estimates. Typed text is sent as entered. Images and the installation ID are omitted. The author's AI server is not involved. PriceCheck never reads or stores login credentials. Web search may be used. Your provider's terms, limits, billing and retention settings apply.
  - My Guide opens once when the game comes to the foreground. The game keeps keyboard focus. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
-   Drag the title bar or the folded magnifying glass to move the chat. The new position is saved.
+   Drag the title bar to save the window position. Opening gear prices keeps the same width. Drag the combined window up to align it with the top edge.
+   The folded icon can reach the right edge. Its separate position lasts until you exit the app.
  - Ask AI (free mode, 100 questions a day): type your question and press Enter to send it. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
    Click ✕ beside the item name to return to your game chat and draft. The title bar ✕ closes the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
@@ -470,7 +491,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    At 10/10, the panel shows the equipped item count separately from empty slots and the off hand used by a two-handed weapon.
    Direct copy (Ctrl+C) requires switching to an app hotkey to link items.
    Until the app reads your class and level, it saves gear details and slot status separately on this PC. Only the current record links automatically when your class and level are confirmed during the same play session.
-   Expand the character summary and select "Unlinked gear" and use the arrows to browse records for your league. Hover over an item name to read its details.
+   Expand the character summary, select "Unlinked gear" below the equipment slots and use the arrows to browse records for your league. Hover over an item name to read its details.
    The app keeps the latest 16 records with item text and 8 with icon status only. These records exclude images, character names and account names.
    After restarting the game or app, visiting character selection or changing leagues, earlier unlinked records are read-only. To register your current gear, confirm your class and level, then use the lookup hotkey over each item.
    Even if class and level match, “Previous gear” is excluded from AI. Once you check gear again, look under “Unlinked gear” for any earlier set that could otherwise be mixed in.
@@ -480,12 +501,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Choose a league to apply it immediately. The circular arrow reloads the league list.
  - For rare gear, the app looks for a lower price range with at least three comparable instant buyouts. Each listing counts, even if the seller has several. The list keeps the original asking prices.
  - The count under the suggested price covers comparable buyouts within 10% of it. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
- - Repeated differences in recent asking prices on this PC can change option priorities for each league and gear type. A new filter is added only if at least 20 listings remain. Manual edits and saved searches are preserved.
- - New searches for identified rare gear automatically start at 90% for eligible DPS, defences, life, resistances and attributes. Known tier floors still apply. Previous percentage settings are ignored.
- - With plenty of listings, a second search tries 100%. It needs at least 20 results. The first search must return 60, 150 or 240 listings for one, two or three or more adjustable filters. All DPS filters count as one.
- - Skill levels and boot movement speed stay unchanged. Valuations use your original stats. Manual changes survive refreshes. Reset the search filters to resume automatic adjustments.
+ - The app compares fresh asking prices from your checks on this PC by league and item type. Each offer counts toward supply. Repeated listings by one seller count once when measuring an individual modifier's effect.
+ - The score includes unchecked modifiers. Hover over the price or a listing to see the comparison. On the first automatic instant buyout search for modifiable rare and magic gear, confirmed open prefixes and suffixes can affect the score. Normal items keep their original pricing.
+ - A score-based range with no current offers has low confidence. It can be far from actual offers. Manual edits survive refreshes. Reset restores the initial filters. Check the item anew to run automatic tier searches again.
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
  - When no listing reaches a newly prioritized stat minimum, a consistent price trend among lower rolls can support an estimated range.
- - Trade links open Kakao for items copied in Korean and the global site for items copied in English, regardless of the app language.
-   If the full Kakao link is too long and there is no Kakao search ID, clicking “View on trade site” requests an ID once and reuses it.
+ - Open Settings from the My Guide title bar or the top of a standalone price window.
+ - The Trade links setting applies only to the bottom trade button and each listing shortcut. Select Kakao, Global or Auto (Kakao for Korean items and Global for English items). The app remembers your choice. If the same filters cannot be preserved, the original site opens.
+   When opening Kakao, if the full link is too long and no Kakao search ID is available, clicking “View on trade site” requests an ID once and reuses it.
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of the keys that open the character panel or inventory, and at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. When you ask AI a question or open those panels, the current area and a change of character are read from the area lines of the game's log file; chat lines are dropped at once
