@@ -18,7 +18,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ 쓰는 법
  1. 게임은 "창 모드 전체 화면"으로 (그래야 창이 게임 위에 보임)
  2. 아이템에 마우스를 올리고 Ctrl+E → 시세 창이 바로 뜸
-    - 같은 키로: 헌정품 창 · 전쟁 약탈품 창 · 전투의 전리품 창 = 강조 · 룬형태 조합 창 = 보상 시세 · 화폐 교환 창 = 교환비와 추천 화폐 · 소지품과 화폐 보관함의 빈 칸 = 칸별 시세와 합계 (아래의 각 절)
+    - 같은 키로: 헌정품 창 · 전쟁 약탈품 창 · 전투의 전리품 창 = 강조 · 룬형태 조합 창 = 필터 강조 · 화폐 교환 창 = 교환비와 추천 화폐 · 소지품 빈 곳 = 나만의 길잡이 · 화폐 보관함 = 보관함 합계 (아래의 각 절)
     - 기본 조회는 Ctrl+E. 예전처럼 Ctrl+C로 시세 창만 열려면 설정의 단축키 칸에서 Ctrl+C 입력
  3. 창 읽는 법
     - 큰 숫자 = 적정 시세 (매물이 주로 쓰는 화폐로 표시)
@@ -27,9 +27,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       ‘이 가격대’는 표시한 등록가에서 위아래 10% 이내인 동급 즉시 구입 매물 수
       신뢰도는 3건부터 보통, 8건 이상이고 가격 차이가 10% 이내면 높음. 오래된 매물이나 큰 가격 차이가 있으면 낮아질 수 있음
       즉시 구입 근거가 부족하면 동급 5건·판매자 3명 이상에서 중앙 호가를 사용. 아래 매물 목록은 동급 외의 매물과 원래 등록가도 그대로 표시
-      추정 = 동급 매물이 적어 최근 즉시 구입 매물로 계산한 참고 가격. 가격에 마우스를 올리면 근거 표시. 실제 판매가는 다를 수 있음
+      길잡이에는 금액만 표시. 동급 매물이 적으면 최근 즉시 구입 매물로 추정하며 신뢰도는 낮음으로 표시
+      가격이나 신뢰도에 마우스를 올리면 동급·유사 매물 수 등 비교 근거를 확인할 수 있음
       새로 중요해진 옵션의 기준에 닿는 매물이 없으면 같은 베이스에서 수치에 따른 호가 차이가 뚜렷할 때만 해당 차이를 추정에 사용
-      동급 매물 부족 = 비교할 매물이나 정보가 부족해 추정도 보류한 상태
+      동급 매물이 없어도 주요 수치와 옵션이 가까운 즉시 구입 매물이 3건 이상 모이면 가격대 비교
+      동급 매물 부족 = 유사 매물로도 가격을 추정하기 어려운 상태
+      육척봉의 ‘명중 시 혼미’ 고정 옵션에 확률 검색 조건이 없으면 체크해도 혼미 여부만 검색
       현재 리그 호가 반영 = 이 PC에서 조회한 최근 매물로 장비 종류별 옵션의 중요도를 자동 조정. 검색 조건 → 옵션 분석에서 확인
       새 검색에서는 여러 번 값 차이가 난 옵션을 우선합니다. 새 조건으로도 20건 이상일 때만 추가합니다.
       새 리그나 관측이 적은 장비는 기본 기준을 씁니다. 직접 바꾼 조건과 조회 기록은 유지합니다.
@@ -127,21 +130,22 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
  - 게임 시작 시 AI 질문 창 “나만의 길잡이”가 한 번 열림. 키보드는 게임에 유지. 직접 질문을 보내기 전에는 AI 사용량이 차감되지 않음
    · 설정의 "게임 실행 시 자동 실행"은 0.9.47부터 첫 실행 시 기본으로 켜짐. 원치 않으면 체크 해제
-   · 제목줄을 눌러도 제자리 유지. 접은 상태에서도 끌어 옮기면 새 위치 기억
+   · 제목줄이나 접힌 돋보기를 끌어 옮기면 새 위치 기억
    · 별도 시세 창과 길잡이는 처음부터 겹쳐 놓을 수 있음. 두 창의 테두리를 가까이 끌어 놓으면 잡은 창만 가지런히 붙음
  - 게임 질문: 아이템이 없는 곳에서 Ctrl+E → 질문 창에 입력
    · 예: "카오스 저항은 어떻게 올려?" · "경로석 등급은 어떻게 올려?"
  - 대화 글은 마우스로 긁어 Ctrl+C로 복사
  - 게임을 눌러도 질문 창은 그대로 유지. 키보드만 게임으로 넘어감
-   · 이어서 쓰기 = 질문 창 안 클릭 또는 게임의 빈 곳에서 Ctrl+E
+   · 이어서 쓰기 = 질문 창 안 클릭 또는 소지품이나 게임의 빈 곳에서 Ctrl+E
  - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
  - 무료 AI 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
  - Ctrl+Z = 입력 되돌리기 (보낸 질문도 되살림)
  - 무료 AI는 하루 100회. 전체 이용자의 하루 한도가 먼저 차면 그날은 답하지 않음
- - ⌃ = 제목줄만 남기고 접기 · ⌄ = 쓰던 질문과 대화 다시 펼치기
-   · 직접 접은 창은 답변이 도착해도 접힌 상태 유지
- - ✕ = 답변을 중지하고 창 닫기 · ■ = 답변만 중지
-   · 질문 창만 띄운 채 게임에서 Esc를 누르면 게임이 처리. AI 질문 창과 접은 제목줄은 그대로 유지
+ - ⌃ = 반투명 돋보기로 접기 · 돋보기 클릭 = 쓰던 질문과 대화 다시 펼치기
+   · 마우스를 올려도 크기와 위치는 그대로, 돋보기만 선명하게 표시
+   · 돋보기의 작은 점은 금색이면 답변 작성 중, 녹색이면 도착, 빨간색이면 실패. 답변이 와도 접힌 상태 유지
+ - 펼친 창의 ✕ = 답변을 중지하고 창 닫기 · ■ = 답변만 중지
+   · 질문 창만 띄운 채 게임에서 Esc를 누르면 게임이 처리. 길잡이와 접힌 돋보기는 그대로 유지
    · 질문을 쓰던 중에는 Esc로 키보드만 게임에 반환. 시세 창이나 확대 이미지는 기존대로 Esc로 닫기
  - 질문 칸 왼쪽 서비스 단추에 마우스를 올리면 보내는 내용과 보관 기간을 확인할 수 있음
  - 내 캐릭터: 캐릭터 창(C)과 소지품 창(I)을 열 때 수치와 장비 변화를 자동으로 읽음. 장비 위에서 Ctrl+E로 이름과 옵션 확인
@@ -255,20 +259,12 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  3. 아이템 하나든 창 밖이든 게임에서 왼쪽이나 오른쪽 단추를 누르면 모두 지워짐 → 다시 보려면 Ctrl+E
 
 
-■ 룬형태 조합 (룬형태 조합 창에서, 줄마다 보상 시세)
- 1. 룬형태 조합 창을 열고, 마우스를 아이템이 없는 곳에 두고 Ctrl+E
- 2. 표시 읽는 법
-    - 룬 그림과 보상 이름 사이의 숫자 = 그 조합으로 나오는 보상의 시세 (개수가 여럿이면 합친 값)
-    - 금색 테두리 = 가격이 가장 높은 줄
-    - 3 ~ 9 = 나올 수 있는 보상이 여럿일 때의 시세 범위
-    - 기대 12 = 고유 아이템처럼 무엇이 나올지 모르는 보상의 평균 값 (미리 재어 둔 값 · 1신성이 넘는 고유는 빼고 셈함)
-    - … = 스킬 젬 · 보조 젬의 시세 조회 중. 답이 오는 순서대로 채우고 하루 동안 기억
-    - 매물 없음 = 판매 중인 매물이 없는 젬
-    - 요청 제한 = 아직 조회하지 못한 젬 (한 번에 8가지까지). Ctrl+E 를 다시 누르면 이어서 조회
-    - 거래 불가 = 퀘스트 룬 · 미확정 = 내용이 정해지지 않은 보상 (희귀한 고유 아이템 등)
-    - ? = 거래 기록이 없는 보상
-    - 점선과 "인식 실패" = 알아보지 못한 줄 (다른 창이 룬 그림을 가렸을 때 등)
- 3. 지우기 = 아무 데나 누르기 · 목록 스크롤 · 창 닫기 · 30초. 스크롤한 뒤에는 Ctrl+E 다시 누르기
+■ 룬형태 조합 (아이템 필터로 강조)
+ 1. 룬형태 조합 창에서 마우스를 빈 곳에 두고 Ctrl+E
+ 2. 게임에서 선택한 필터에 소리, 지속 빛기둥, 미니맵 표시 중 하나라도 있는 보상에 테두리가 생김
+    - 가격을 조회하거나 저장한 시세를 쓰지 않음. 조합별 가격은 시장 → 룬형태에서 확인
+    - 무작위 보상과 퀘스트 룬은 제외. 점선과 ‘인식 실패’는 가려져 읽을 수 없는 줄
+ 3. 클릭하거나 목록을 스크롤하거나 30초가 지나면 표시가 사라짐. 스크롤한 뒤에는 Ctrl+E 다시 누르기
 
 
 ■ 화폐 교환 (화폐 교환 창에서, 엑잘 · 카오스 · 신성 가운데 무엇으로 사고파는 것이 유리한지)
@@ -293,8 +289,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 양옆의 창은 빈 곳에 맞춰 설정의 글자 크기를 따름. 자리가 모자라면(4:3 · 5:4) 칸 아래 나무판에 표시하고 아무 데나 누르거나 30초가 지나면 지움
 
 
-■ 가진 화폐 합계 (소지품 · 화폐 보관함)
- 1. 소지품이나 화폐 보관함을 열고, 마우스를 빈 칸에 두고 Ctrl+E
+■ 화폐 보관함 합계
+ 1. 화폐 보관함의 빈 곳에서 Ctrl+E. 소지품은 합산하지 않음
  2. 카드 읽는 법
     - 큰 값 = 보이는 화폐를 모두 더한 값, 그 아래 = 비싼 다섯 가지와 나머지
     - "제외" = 합계에 넣지 않은 칸: 인식 실패(알아보지 못한 칸) · 가려짐(다른 창에 덮인 칸) · 장비
@@ -339,8 +335,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 직접 바꾼 조건은 재검색해도 유지. 자동 조절을 다시 쓰려면 검색 조건에서 "처음대로"
  - 다른 모니터를 눌러도 설정 창은 열려 있음
  - 단축키: 기본 Ctrl+E. 칸을 누르고 키 입력 (F1~F11 또는 Ctrl/Alt + 글자·숫자), Backspace = 기본으로 되돌림
-   · 시세 창 · 헌정품 강조 · 전쟁 약탈품 강조 · 전투의 전리품 강조 · 룬형태 조합 · 화폐 교환 · 화폐 합계를 모두 이 키로 엶
-   · 칸에서 Ctrl+C 누르기 = 게임의 복사 키로 시세 창만 엶 (강조 · 보상 시세 · 합계는 없음)
+   · 시세 창 · 헌정품 강조 · 전쟁 약탈품 강조 · 전투의 전리품 강조 · 룬형태 조합 · 화폐 교환 · 화폐 보관함 합계를 모두 이 키로 엶
+   · 칸에서 Ctrl+C 누르기 = 게임의 복사 키로 시세 창만 엶 (강조 · 합계는 없음)
    · 아이템만 Ctrl+C로 열리고 화폐 교환은 Ctrl+E로 열리면 단축키 칸 아래 안내 확인
      게임으로 복사 키 전달이 막히면 아이템만 임시로 Ctrl+C 사용. 게임과 앱의 실행 권한 확인
    · 게임도 처음에 Ctrl+E 를 스킬 칸 하나에 씀 → 그 칸을 쓰고 있으면 둘 중 하나의 키를 바꾸기
@@ -369,7 +365,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.50 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.51 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -425,7 +421,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
- - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, prices the Runeshape Combinations, compares currencies in the Currency Exchange and adds up your currency (see below)
+ - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, highlights Runeshape rewards using your item filter, compares currencies in the Currency Exchange and adds up your currency (see below)
  - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). The "≈" value next to the price is the same price converted: Exalted and Chaos from 1 Chaos up, Exalted and Divine from 1 Divine up
  - If only item lookups need Ctrl+C, check the notice under the hotkey. When the copy key cannot reach the game, screen lookups can still use the configured key. To select direct copy, click the hotkey box in settings and press Ctrl+C. The game also starts with Ctrl+E on one skill slot: if you use that slot, change one of the two keys
  - Close the window with Esc or ✕. Clicking the game keeps it open. While it is open, Esc pressed in game closes the window instead; press it again for the game menu. It goes behind other programs you bring to the front
@@ -445,7 +441,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Ritual Favours uses your item filter's colours. Stronger alerts get thicker frames and the strongest glow. Uniques use the filter rule for their base type, with no price. If several uniques share an image, the strongest alert wins. No filter or no matching rule means no mark on that unique. Hidden or unhighlighted gear is dimmed. A dotted frame and "Not read" mark an item the app could not recognize. Buying, deferring or rerolling clears all marks.
  - War Spoils uses the same rules as Spoils of Battle. It does not pick a winner. If the filter hides every unique, all of them are dimmed. "Some slots covered" means a tooltip hid part of the list. Press Ctrl+E again over an empty spot.
  - Spoils of Battle uses the same frames as Ritual Favours. Taking even one item clears all marks. In all three panels, only framed currencies show prices, based on Currency Exchange history and stack size. ≥ means at least that much. "Unpriced" means the value is unknown. A stack worth 10 Exalted Orbs or more can get a gold frame even if hidden. Highlighting uses no trade searches. Pressing Ctrl+E over an item may also open a separate price check for that item.
- - Runeshape combinations: press Ctrl+E in the Runeshape Combinations window with the pointer away from items. Each row shows the price of its reward and a gold frame marks the most valuable row. "…" = the price of a skill or support gem is being looked up on the trade site, up to 8 gems per press; prices are remembered for a day. "Rate limited" = not looked up yet; press again. "No listings" = nobody is selling that gem. "Untradable" = quest runes. "Not fixed" = the reward itself is not known in advance. "?" = no trades on record. Scrolling the list clears the prices; press it again to read the new rows
+ - In Runeshape Combinations, point to an empty spot and press Ctrl+E. A border marks rewards with a sound, persistent beam or minimap icon in your selected item filter. Scroll and press again to check the new rows. No prices are fetched or reused. See the Runeshape tab in Market for prices.
  - Currency Exchange: pick an item and press Ctrl+E with the pointer away from items. The left panel (Sell) shows what to ask for when selling the item you have. The right panel (Buy) shows what to pay for the item you want. Only the relevant panels appear. Ratios use the last 6 hours of trades in Exalted, Chaos and Divine Orbs. The gold frame and "Best" mark the recommended currency. Percentages show the difference. When selling, compare total gold fees for the coins you receive. Within 5% of the best price, the lowest fee wins. Enter an amount to compare whole coins. "Few trades" means no recommendation. "Too few" means less than one coin. You can click inside the exchange without clearing the panels. Press Ctrl+E again to read changes. Panels clear after 90 seconds, on clicking outside or the close button, pressing Esc or a game panel key, or leaving the game. On narrow screens (4:3 or 5:4), rates appear below the opposite slot and clear on any click or after 30 seconds
  - Currency total: open your inventory or currency stash and press Ctrl+E over an empty cell. A card shows what all visible currency is worth; cells it could not read or that are covered are counted separately and not added
  - Moving to another PC: exit the program on both PCs, then copy the %APPDATA%\Poe2PriceCheck folder to the same place on the new one. Settings, watchlist and alerts come along. Check "Start with game" on the new PC
@@ -458,11 +454,11 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    3. Send a question. On failure, check sign-in, usage limits and the installed version. Questions never switch services automatically.
    Personal AI uses the official local program. Your question may include the previous exchange with that AI, game rules, character and area, item details, prices and resistance estimates. Typed text is sent as entered. Images and the installation ID are omitted. The author's AI server is not involved. PriceCheck never reads or stores login credentials. Web search may be used. Your provider's terms, limits, billing and retention settings apply.
  - My Guide opens once when the game comes to the foreground. The game keeps keyboard focus. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
-   Clicking the title bar keeps it in place. Drag it to move the chat, even when collapsed. The new position is saved.
+   Drag the title bar or the folded magnifying glass to move the chat. The new position is saved.
  - Ask AI (free mode, 100 questions a day): type your question and press Enter to send it. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
    Click ✕ beside the item name to return to your game chat and draft. The title bar ✕ closes the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
-   You can keep playing while you wait. Click the game to return keyboard focus. Click ⌃ to keep only the title bar visible. Click ⌄ to return to your draft and chat. A reply leaves the title bar collapsed.
+   You can keep playing while you wait. Click the game to return keyboard focus. Click ⌃ to fold My Guide into a translucent magnifying glass. Click the icon to return to your draft and chat. Hovering brightens the icon without changing its size or position. To close My Guide, expand it and click ✕. A gold dot means a reply is in progress, green means it arrived, and red means it failed. The guide stays folded.
    Click ✕ to stop the reply and close the chat. Esc keeps chat open, even when collapsed. While typing, Esc returns keyboard focus to the game. Esc still closes the price window or an enlarged image.
    Listings collapse during a conversation. Search filters also collapse if space is tight. Click either heading to expand just that section. Press Esc to return to the usual view
    Opening the character panel (C) or inventory (I) automatically checks stats or gear changes. Press Ctrl+E over equipped gear to read its name and modifiers.
