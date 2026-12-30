@@ -50,6 +50,9 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       단계가 많으면 가장 넓은 조건의 건수를 먼저 확인해 불필요한 중간 검색과 대기를 줄임
       희귀 공격 무기의 비교 매물이 한두 건뿐이고 수치가 다르면, 같은 리그·무기 종류·점수대의 전날 호가를 참고해 높은 시세를 보정할 수 있음
       매물 목록·거래소 링크·최소/최대 칸은 원래 조건을 유지하므로 시세가 표시돼도 목록은 비어 있을 수 있음
+      매물이 없으면 목록 안에 0건 안내 표시. 비교 검색까지 매물이 없으면 같은 리그·부위의 최근 3일 유사 장비 호가를 우선 참고
+      거래소가 검색 조건이 복잡하다고 거부하면 복제·두 번 타락 제외 조건을 앱에서 확인할 수 있을 때 한 번 더 검색함
+      브라우저에서는 원래 조건을 유지하므로 긴 검색 링크의 번호를 다시 요청할 때 같은 오류가 날 수 있음
       마법·희귀 장비 조회 시 이미 받은 공개 매물의 리그·부위·희귀도·옵션 번호·비교 쌍 수·상대 가격 차이의 중앙값을 시세 서버에 자동 전송
       희귀 장비에 한해 판매자 5명 이상의 매물에서 계산한 점수대와 100점당 가격 구간도 전송. 내 장비 점수·개별 매물 가격·계정·설치 번호·아이템 원문 제외
       접속 주소로 매일 다른 중복 확인값 생성. 가격 구간별 건수는 다음 날 집계 후 삭제. 옵션 합계는 14일간 사용. 자세한 내용은 이용 조건에서 확인
@@ -155,7 +158,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 장비 이름 옆 ✕로 시세만 닫으면 이전 게임 대화와 쓰던 글로 복귀. 길잡이 제목의 ✕는 전체 닫기
    · 화폐와 경로석 등은 따로 열림. 이때는 시세 창 하단에서 아이템에 대해 질문
    · 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
- - 게임 시작 시 AI 질문 창 “나만의 길잡이”가 한 번 열림. 키보드는 게임에 유지. 직접 질문을 보내기 전에는 AI 사용량이 차감되지 않음
+ - 게임에 들어가면 “나만의 길잡이”가 접힌 돋보기로 한 번 표시됨. 돋보기를 누르면 펼쳐짐. 게임 진입 기록을 확인할 수 없을 때는 빈 곳에서 Ctrl+E로 열기. 직접 질문을 보내기 전에는 AI 사용량이 차감되지 않음
    · 설정의 "게임 실행 시 자동 실행"은 0.9.47부터 첫 실행 시 기본으로 켜짐. 원치 않으면 체크 해제
    · 길잡이의 너비는 장비 시세를 열어도 동일. 시세와 함께 위로 끌면 화면 상단에 붙음
    · 제목줄을 끌면 새 위치를 기억. 접힌 돋보기는 오른쪽 끝까지 이동 가능하며 별도 아이콘 위치는 앱 실행 중에 유지
@@ -166,7 +169,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 게임을 눌러도 질문 창은 그대로 유지. 키보드만 게임으로 넘어감
    · 이어서 쓰기 = 질문 창 안 클릭 또는 소지품이나 게임의 빈 곳에서 Ctrl+E
  - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
- - 무료 AI에서 지구본을 눌러 웹 검색을 켜고 글로 질문. 다시 누르면 끄기. 웹 검색 중에는 이미지 첨부 불가
+ - 질문 입력 후 오른쪽 전송 단추 또는 Enter로 보내기. 무료 AI는 공략·빌드·패치 등 자료가 필요한 글 질문에서 자동으로 웹을 검색함. 이미지를 첨부하거나 “웹 검색 없이”라고 요청하면 자동 검색 생략
    검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문과 캐릭터 정보는 Exa에 보내지 않음
    답변은 검색 자료와 질문을 받은 Cloudflare 무료 모델이 작성. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
    무료 한도에 걸려도 유료 모델로 전환하지 않음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
@@ -401,7 +404,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.54 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.55 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -498,13 +501,15 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    2. Select Gemini or Codex. The menu detects the program, not your login. Use the launch check to test the official program without sending a question. This does not check sign-in or quota. The app remembers the selection. Drafts in the other window keep their AI.
    3. Send a question. On failure, check sign-in, usage limits and the installed version. Questions never switch services automatically.
    Personal AI uses the official local program. Your question may include the previous exchange with that AI, game rules, character and area, item details, prices and resistance estimates. Typed text is sent as entered. Images and the installation ID are omitted. The author's AI server is not involved. PriceCheck never reads or stores login credentials. Web search may be used. Your provider's terms, limits, billing and retention settings apply.
- - My Guide opens once when the game comes to the foreground. The game keeps keyboard focus. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
+ - An empty list keeps its heading and shows the message inside. With no comparable listings, the estimate can use similar gear from recent checks in the same league.
+   For overly complex searches the app may retry once and check excluded mirrored or double-corrupted items locally. Opening the original filters in the browser can still encounter the trade limit.
+ - My Guide starts as a magnifying glass once you enter a game area. Click it to expand. If entry cannot be detected, press Ctrl+E over empty space. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
    Drag the title bar to save the window position. Opening gear prices keeps the same width. Drag the combined window up to align it with the top edge.
    The folded icon can reach the right edge. Its separate position lasts until you exit the app.
- - In Free AI, toggle the globe to search the web for a text question. Web search does not accept images.
+ - Free AI automatically searches the web for text questions about guides, builds, patches and related topics. Questions with images skip web search. You can also ask it not to search the web.
    Exa receives public game terms and your IP address. The app excludes your original question, item text, character and installation ID from the search.
    The AI server uses the free Cloudflare model to answer with search excerpts. You can open cited sources or other search results even when the AI limit is reached. Web search never switches to a paid model.
- - Ask AI (free mode, 100 questions a day): type your question and press Enter to send it. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
+ - Ask AI (free mode, 100 questions a day): type your question and click Send or press Enter. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
    Click ✕ beside the item name to return to your game chat and draft. The title bar ✕ closes the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
    You can keep playing while you wait. Click the game to return keyboard focus. Click ⌃ to fold My Guide into a translucent magnifying glass. Click the icon to return to your draft and chat. Hovering brightens the icon without changing its size or position. To close My Guide, expand it and click ✕. A gold dot means a reply is in progress, green means it arrived, and red means it failed. The guide stays folded.
