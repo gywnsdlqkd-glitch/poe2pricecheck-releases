@@ -32,8 +32,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       새로 중요해진 옵션의 기준에 닿는 매물이 없으면 같은 베이스에서 수치에 따른 호가 차이가 뚜렷할 때만 해당 차이를 추정에 사용
       동급 매물이 없어도 주요 수치와 옵션이 가까운 즉시 구입 매물이 3건 이상 모이면 가격대 비교
       동급 매물 부족 = 유사 매물로도 가격을 추정하기 어려운 상태
-      희귀 장비의 검색 결과가 너무 많아도 요청한 상세 정보와 최근 환율을 확인하면 장비 점수로 가격 범위를 표시할 수 있음
-      이때 신뢰도는 낮음. 재검색 실패 등으로 결과를 확인하지 못하면 ‘시세 확인 보류’ 아래 이유를 표시
+      마법·희귀 장비의 검색 결과가 일부만 확인되면 확인된 매물과 장비 점수로 가격을 추정하고 신뢰도를 낮음으로 표시
+      재검색 실패 등으로 결과를 검증할 수 없으면 ‘시세 확인 보류’ 아래에 이유를 표시
       육척봉의 ‘명중 시 혼미’ 고정 옵션에 확률 검색 조건이 없으면 체크해도 혼미 여부만 검색
       의식 단검의 매복 명중 고정 옵션도 거래소에서 비율을 지정할 수 없으면 타락한 피 유발 여부만 검색
       일반 장비에서 원소 저항이 룬에만 있으면 합계는 기본 해제. 저항도 비교하려면 직접 체크
@@ -44,8 +44,9 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       조건을 바꿔 매물이 늘면 화면 높이에 맞춰 최대 여섯 줄까지 표시
       현재 리그 호가 반영 = 마법·희귀 장비별로 리그와 부위에 따라 매일 갱신하는 옵션 가중치 적용. 표본이 적거나 오래되면 기본 기준 사용
       마법·희귀 장비는 첫 자동 검색에서 즉시 구입 매물이 10건 미만이면 시세 계산용으로만 비교 범위를 넓힘
-      선택한 옵션과 검색 기간은 유지하고 현재 등급에서 아래 등급까지 최솟값을 비교
+      검색 기간을 유지하고 현재 등급에서 아래 등급까지 최솟값을 비교
       그래도 10건이 안 되면 방어 수치와 초당 피해(DPS)를 낮추고, 필요하면 수치 옵션의 하한을 1까지 완화
+      최솟값에서도 부족하면 배점이 낮은 조건부터 하나씩 제외. 제외한 옵션도 장비 점수에는 반영
       예를 들어 보호막 120은 108, 96, 84 등 원래 수치의 10% 단위로 비교. 거래소 한도나 시간 제한에 걸리면 10건 전에 멈출 수 있음
       단계가 많으면 가장 넓은 조건의 건수를 먼저 확인해 불필요한 중간 검색과 대기를 줄임
       희귀 공격 무기의 비교 매물이 한두 건뿐이고 수치가 다르면, 같은 리그·무기 종류·점수대의 전날 호가를 참고해 높은 시세를 보정할 수 있음
@@ -119,8 +120,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - "요구 레벨"은 켜면 그 레벨 이하의 매물만
     - 미확인 아이템은 식별 "아니요"로 검색 ("모두"로 바꾸면 확인된 매물도 함께 검색)
     - 그래프 (화폐류·일부 젬) = 창 아래쪽에 값과 거래량 막대. "7일"(날짜별) · "24시간"(시간별) 단추로 전환 · 마우스를 올리면 그때의 값과 거래량
-    - 희귀 장비·주얼의 첫 즉시 구입 매물이 10건 미만이면 시세 계산에 쓸 매물을 추가로 비교
-      · 10건을 목표로 등급, 방어 수치·DPS, 수치 옵션의 하한을 넓혀 비교. 매물 목록과 검색 조건은 원래 수치 유지
+    - 마법·희귀 장비와 주얼의 첫 즉시 구입 매물이 10건 미만이면 시세 계산에 쓸 매물을 추가로 비교
+      · 수치 하한을 낮춰도 10건 미만이면 시세 계산에만 배점이 낮은 조건부터 하나씩 해제. 매물 목록과 검색 조건은 원래 수치 유지
       · 점수는 체크하지 않은 옵션도 포함. 가격 위에 마우스를 올리면 내 점수, 매물에 올리면 해당 매물과 내 점수를 확인
       · 희귀·마법 장비는 남은 접두·접미와 제작 가능 등급도 고려. 타락·복제·변경 불가 장비와 일반 장비에는 제작 점수를 더하지 않음
       · 현재 매물 없이 점수로만 계산한 범위는 신뢰도 낮음. 실제로 그 값에 팔린다는 뜻은 아님
@@ -132,7 +133,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 시세가 나온 아이템은 "조회 기록"에 남음 (보통 줄은 60일 · 500개까지, 즐겨찾기는 계속 보관)
  6. 창 아래 오른쪽 아이콘: 그림 = 시세를 이미지로 복사 (디스코드 · 게시판에 Ctrl+V) · 책 = PoE2DB 에서 그 아이템 보기
     · 깃발 = 시세 이상 신고 · 화살표 = 재검색 (직접 바꾼 조건은 유지, 자동 범위는 다시 판단) · 저울 = 거래소에서 보기
- 7. 장비 시세는 Esc 또는 제목줄 ⌃로 접기. 돋보기를 누르면 기본 길잡이로 복귀. 제목줄 ✕로 전체 닫기
+ 7. Esc 또는 제목줄 ✕로 시세 창과 길잡이 닫기. 제목줄 ⌃로만 돋보기로 접기
     - 따로 열린 시세 창은 Esc로 닫기. 게임 메뉴를 열려면 Esc 한 번 더 누르기
     - 다른 모니터에서 작업할 때 길잡이는 제자리에 유지. 게임을 가리는 창이 앞에 오면 그 뒤로 이동
     - 새 리그가 아닌 리그로 보고 있으면 창 위쪽에 리그 이름이 보임 (누르면 바꾸기)
@@ -180,8 +181,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 마우스를 올려도 크기와 위치는 그대로, 돋보기만 선명하게 표시
    · 돋보기의 작은 점은 금색이면 답변 작성 중, 녹색이면 도착, 빨간색이면 실패. 답변이 와도 접힌 상태 유지
  - 펼친 창의 ✕ = 답변을 중지하고 창 닫기 · ■ = 답변만 중지
-   · 질문 창만 띄운 채 게임에서 Esc를 누르면 게임이 처리. 길잡이와 접힌 돋보기는 그대로 유지
-   · 질문을 쓰던 중에는 Esc로 키보드만 게임에 반환. 설정·옵션 분석·확대 이미지가 열려 있다면 먼저 닫기
+   · Esc는 길잡이가 펼쳐져 있거나 돋보기만 남아 있어도 닫기. 빈 곳에서 Ctrl+E로 다시 열기
+   · 설정·옵션 분석·확대 이미지가 열려 있으면 Esc로 해당 창부터 닫기
  - 질문 칸 왼쪽 서비스 단추에 마우스를 올리면 보내는 내용과 보관 기간을 확인할 수 있음
  - 내 캐릭터: 캐릭터 창(C)과 소지품 창(I)을 열 때 수치와 장비 변화를 자동으로 읽음. 장비 위에서 Ctrl+E로 이름과 옵션 확인
    · 화면은 창을 여는 키를 누를 때 한 번만 읽고, 저장하거나 보내지 않음. 현재 지역과 캐릭터 변경은 게임 기록 파일의 지역 줄에서만 확인 (대화 등 다른 줄은 즉시 폐기)
@@ -404,7 +405,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.56 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.57 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -434,7 +435,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 
 ■ 알아 둘 점
- - 게임에 갈 키를 대신 받는 것은 둘뿐: 정해 둔 단축키 · 시세 창이 떠 있고 게임이 앞에 있는 동안의 Esc (길잡이의 장비 시세는 접고 별도 시세 창은 닫음). 윈도우에 단축키로 등록해서 받고, 그 밖의 키는 가로채지 않음
+ - 게임에 갈 키를 대신 받는 것은 둘뿐: 정해 둔 단축키 · 시세 창이나 길잡이(돋보기 포함)가 보이고 게임이 앞에 있는 동안의 Esc. 윈도우에 단축키로 등록해서 받고, 그 밖의 키는 가로채지 않음
  - 복사된 글이 아이템 글인지 확인하고, 아니면 저장하거나 보내지 않음
  - 화면은 단축키를 한 번 누를 때, 그리고 캐릭터 창이나 소지품 창을 여는 키를 누를 때 많아야 한 번 읽음 (단축키는 아이템 위가 아닐 때 · 헌정품 · 전쟁 약탈품 · 전투의 전리품 · 보관함이 놓이는 화면 왼쪽과 가운데의 아이템 · 영혼의 우물에 든 아이템). 게임의 설정 파일과 아이템 필터 파일도 읽음 (바꾸지 않음). 게임 메모리는 읽지 않음
  - 단축키를 한 번 누를 때 게임에 복사(Ctrl+C)를 많아야 한 번 보냄 (옵션 등급이 함께 오지 않는 게임이면 다음부터 Ctrl+Alt+C · 그 밖의 입력은 보내지 않음)
@@ -468,7 +469,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, highlights Runeshape rewards using your item filter, compares currencies in the Currency Exchange and adds up your currency (see below)
  - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). The "≈" value next to the price is the same price converted: Exalted and Chaos from 1 Chaos up, Exalted and Divine from 1 Divine up
  - If only item lookups need Ctrl+C, check the notice under the hotkey. When the copy key cannot reach the game, screen lookups can still use the configured key. To select direct copy, click the hotkey box in settings and press Ctrl+C. The game also starts with Ctrl+E on one skill slot: if you use that slot, change one of the two keys
- - Press Esc or click ⌃ to fold gear prices into the magnifying glass. Click the glass to open My Guide without the item panel or ✕ in the title bar to close it. Esc closes a separate price window. Press Esc again for the game menu.
+ - Press Esc to close My Guide and the price window. Click ⌃ to keep the magnifying glass on screen. Click the glass to open My Guide without the item panel. Press Esc again for the game menu.
  - The sliders icon opens settings. Press Esc to close settings first. My Guide stays in place when you work on a second monitor and moves behind windows covering the game.
  - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
  - Select "Terms of use" at the bottom of settings to read the terms and open source notices.
@@ -513,7 +514,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    Folding My Guide keeps chat and drafts. The icon opens the game question view without gear prices. Click ✕ in the title bar to close the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
    You can keep playing while you wait. Click the game to return keyboard focus. Click ⌃ to fold My Guide into a translucent magnifying glass. Click the icon to return to your draft and chat. Hovering brightens the icon without changing its size or position. To close My Guide, expand it and click ✕. A gold dot means a reply is in progress, green means it arrived, and red means it failed. The guide stays folded.
-   With chat alone, Esc in the game leaves My Guide open. While typing, Esc returns keyboard focus to the game. Esc dismisses an enlarged image first.
+   Esc closes My Guide even when only the magnifying glass is visible. Press Ctrl+E away from an item to reopen it. Esc dismisses an enlarged image first.
    Listings collapse during a conversation. Search filters also collapse if space is tight. Click either heading to expand just that section.
    Press Ctrl+E over equipped gear to show it right away. Open the character panel (C) to confirm your class and stats. Hover over a row or resistance icon to check for values read before a gear change.
    The app neither stores nor sends your character's name. Expand the character summary in My Guide to review all ten slots.
