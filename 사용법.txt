@@ -173,8 +173,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 질문 입력 후 오른쪽 전송 단추 또는 Enter로 보내기. 무료 AI는 필요한 자료를 자동으로 검색함. “웹 검색 없이”라고 요청하면 검색 생략
    “액체 감성 시세표 알려줘”처럼 단가나 표만 물으면 선택한 리그의 화폐 거래소 자료로 바로 답할 수 있는 경우 AI 횟수를 쓰지 않음. 관련 질문에는 확인한 시세와 환율을 AI에 전달할 수 있음
    검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문, 첨부 이미지와 캐릭터 정보는 Exa에 보내지 않음
-   답변은 검색 자료와 질문을 받은 Cloudflare 무료 모델이 작성. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
-   무료 한도에 걸려도 유료 모델로 전환하지 않음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
+   일반 질문과 웹 검색, 사진 판독 모두 Claude 우선 사용. 답변 시작 전에 Claude 예산이나 개인별 Claude 한도에 도달하거나 Claude를 쓸 수 없으면 남은 무료 한도 안에서 Gemma로 전환. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
+   무료 AI 이용자에게 추가 요금 없음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
  - 무료 AI 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
  - Ctrl+Z = 입력 되돌리기 (보낸 질문도 되살림)
  - 무료 AI가 답변을 길게 작성할 때는 같은 모델이 자동으로 이어 씁니다. 질문 횟수는 한 번만 차감합니다.
@@ -209,8 +209,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 최근 저항 합계를 읽었을 때만 상한 적용 전 예상치 포함. 실제 착용 후 수치는 캐릭터 창에서 확인
  - 무료 AI가 받는 것: 질문 · 같은 AI와 나눈 직전 문답 · 아이템 정보 · 시세 창의 값 · 장비 교체 시 저항 변화(계산 가능할 때) · 내 캐릭터(직업 · 레벨 · 능력치 · 저항 · 생명력 · 정신력 · 장비) · 현재 지역 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄. 게임 질문에는 조회 중인 아이템 정보와 시세 창의 값을 보내지 않음
  - 보내지 않는 것: 판매자 이름 · 계정 이름 (직접 쓴 글과 첨부 이미지는 그대로 전송). 질문과 답변은 제작자의 서버에 저장하지 않음
-   · 답변은 Cloudflare · Anthropic · OpenAI 의 AI 가운데 하나 이상이 만듦. 설치 번호 대신 날마다 바뀌는 값을 보내며, 보낸 내용은 AI 학습에 쓰지 않음
-   · Anthropic 과 OpenAI 는 보통 30일 안에 삭제 (규정 위반이 의심되는 내용은 더 오래 보관할 수 있음)
+   · 답변은 Anthropic의 Claude 또는 Cloudflare의 Gemma가 작성. Anthropic에는 설치 번호 대신 날마다 바뀌는 값을 보내며, 보낸 내용은 AI 학습에 쓰지 않음
+   · Anthropic은 보통 30일 안에 삭제 (규정 위반이 의심되는 내용은 더 오래 보관할 수 있음)
    · 하루 횟수를 세려고, 설치 번호와 접속 주소를 되돌릴 수 없게 바꾼 값과 사용량만 둠 (이틀 뒤 삭제 · 서버의 복구 기록에는 최대 30일)
  - AI 답변은 틀릴 수 있음 → 시세와 옵션은 화면의 값으로 확인
 
@@ -407,7 +407,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.58 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.59 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -512,7 +512,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Free AI looks up relevant public game terms automatically, even when a picture is attached. You can ask it to skip web search. Exa never receives attachments.
    Ask for a unit price or a table such as “Liquid Emotions prices”. When the selected league has Currency Exchange data that can answer directly, the app shows it without using an AI question. Related requests may include prices and exchange rates in the AI context.
    Exa receives public game terms and your IP address. The app excludes your original question, item text, character and installation ID from the search.
-   The AI server uses the free Cloudflare model to answer with search excerpts. You can open cited sources or other search results even when the AI limit is reached. Web search never switches to a paid model.
+   Free AI tries Claude first for general questions, web answers and image reading. If the shared daily budget or your Claude allowance runs out or Claude is unavailable, the app can switch to Gemma before a reply starts, within the remaining free quota and at no charge to you. You can open cited sources or other search results even when the AI limit is reached.
  - Ask AI (free mode, 100 questions a day): type your question and click Send or press Enter. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
    Folding My Guide keeps chat and drafts. The icon opens the game question view without gear prices. Click ✕ in the title bar to close the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
@@ -533,7 +533,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    After restarting the game or app, visiting character selection or changing leagues, earlier unlinked records are read-only. To register your current gear, confirm your class and level, then use the lookup hotkey over each item.
    Even if class and level match, “Previous gear” is excluded from AI. Once you check gear again, look under “Unlinked gear” for any earlier set that could otherwise be mixed in.
    Both free and personal AI receive character details only for the character confirmed in this session. Viewing previous or unlinked records does not attach them to your question.
-   In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, your character (class, level, attributes, resistances, life, spirit and gear) and current area, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. One or more AI services from Cloudflare, Anthropic and OpenAI generate answers without using the content for training. Anthropic and OpenAI receive a value that changes daily in place of the installation ID. Anthropic and OpenAI normally delete it within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
+   In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, your character (class, level, attributes, resistances, life, spirit and gear) and current area, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. Anthropic’s Claude or Cloudflare’s Gemma generates answers without using the content for training. Anthropic receives a value that changes daily in place of the installation ID and normally deletes the content within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
  - Korean and English item text is detected automatically. Your selected league and saved gear stay the same.
  - Choose a league to apply it immediately. The circular arrow reloads the league list.
  - For rare gear, the app looks for a lower price range with at least three comparable instant buyouts. Each listing counts, even if the seller has several. The list keeps the original asking prices.
