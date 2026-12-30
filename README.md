@@ -10,7 +10,7 @@
 
 1. Windows 10/11에서 [최신 공개판](https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/releases/latest)의 `Poe2PriceCheck.exe`를 받습니다. 설치할 필요가 없습니다.
 2. [파일 확인 방법](https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/#verify)에 따라 SHA-256(파일 대조값)을 확인하세요. 실행 파일에는 디지털 서명이 없어 Windows 보안 경고가 뜰 수 있습니다. 출처가 불분명하거나 값이 다르면 실행하지 마세요.
-3. 게임을 창 모드 전체 화면으로 설정하고 앱에서 리그를 확인하세요. 아이템 위에서 **Ctrl+E**로 시세를 보고, 장비 시세 창에서 **Esc**로 접습니다.
+3. 게임을 창 모드 전체 화면으로 설정하고 앱에서 리그를 확인하세요. 아이템 위에서 **Ctrl+E**로 시세를 보고, **Esc**로 길잡이를 닫습니다.
 4. 거래소 단추와 매물 바로가기는 설정에서 자동(아이템 언어), 카카오, 글로벌 중 하나로 지정하세요. 앱 내부의 시세 조회 주소는 자동으로 정해집니다.
 
 ## 화면에 보이는 가격은 무엇인가요?
@@ -46,7 +46,7 @@ Hover over an item and press **Ctrl+E** to compare its estimated value with aski
 ![PoE2 price check with trade listings and filters](images/overlay-en.png)
 
 1. Get `Poe2PriceCheck.exe` from the [latest release](https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/releases/latest). The executable is unsigned and may trigger Windows SmartScreen. [Check the file hash](https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/#verify) before running it.
-2. Use Windowed Fullscreen and check your league. Press **Ctrl+E** over gear and **Esc** to fold the panel. Choose Auto (item language), Global or Kakao for trade links. Internal queries select the endpoint automatically.
+2. Use Windowed Fullscreen and check your league. Press **Ctrl+E** over gear and **Esc** to close the guide. Choose Auto (item language), Global or Kakao for trade links. Internal queries select the endpoint automatically.
 3. Changing filters updates the listings while keeping the initial estimate. If no listings match, magic and rare gear can use broader comparisons or a low-confidence score range. Asking prices can differ from completed sales.
 
 Price checks use copied item information and some features read the game screen. The app sends aggregate market data for magic and rare gear automatically. AI questions use the selected service. [Data handling](https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/en/#data) · [User guide](https://github.com/gywnsdlqkd-glitch/poe2pricecheck-releases/blob/main/사용법.txt)
