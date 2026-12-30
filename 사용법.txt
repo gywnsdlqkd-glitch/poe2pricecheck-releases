@@ -170,12 +170,14 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 게임을 눌러도 질문 창은 그대로 유지. 키보드만 게임으로 넘어감
    · 이어서 쓰기 = 질문 창 안 클릭 또는 소지품이나 게임의 빈 곳에서 Ctrl+E
  - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
- - 질문 입력 후 오른쪽 전송 단추 또는 Enter로 보내기. 무료 AI는 공략·빌드·패치 등 자료가 필요한 글 질문에서 자동으로 웹을 검색함. 이미지를 첨부하거나 “웹 검색 없이”라고 요청하면 자동 검색 생략
-   검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문과 캐릭터 정보는 Exa에 보내지 않음
+ - 질문 입력 후 오른쪽 전송 단추 또는 Enter로 보내기. 무료 AI는 필요한 자료를 자동으로 검색함. “웹 검색 없이”라고 요청하면 검색 생략
+   “액체 감성 시세표 알려줘”처럼 단가나 표만 물으면 선택한 리그의 화폐 거래소 자료로 바로 답할 수 있는 경우 AI 횟수를 쓰지 않음. 관련 질문에는 확인한 시세와 환율을 AI에 전달할 수 있음
+   검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문, 첨부 이미지와 캐릭터 정보는 Exa에 보내지 않음
    답변은 검색 자료와 질문을 받은 Cloudflare 무료 모델이 작성. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
    무료 한도에 걸려도 유료 모델로 전환하지 않음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
  - 무료 AI 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
  - Ctrl+Z = 입력 되돌리기 (보낸 질문도 되살림)
+ - 무료 AI가 답변을 길게 작성할 때는 같은 모델이 자동으로 이어 씁니다. 질문 횟수는 한 번만 차감합니다.
  - 무료 AI는 하루 100회. 전체 이용자의 하루 한도가 먼저 차면 그날은 답하지 않음
  - ⌃ = 반투명 돋보기로 접기 · 돋보기 클릭 = 쓰던 질문과 대화 다시 펼치기
    · 마우스를 올려도 크기와 위치는 그대로, 돋보기만 선명하게 표시
@@ -405,7 +407,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.57 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.58 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -507,7 +509,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - My Guide starts as a magnifying glass once you enter a game area. Click it to expand. If entry cannot be detected, press Ctrl+E over empty space. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
    Drag the title bar to save the window position. Opening gear prices keeps the same width. Drag the combined window up to align it with the top edge.
    The folded icon can reach the right edge. Its separate position lasts until you exit the app.
- - Free AI automatically searches the web for text questions about guides, builds, patches and related topics. Questions with images skip web search. You can also ask it not to search the web.
+ - Free AI looks up relevant public game terms automatically, even when a picture is attached. You can ask it to skip web search. Exa never receives attachments.
+   Ask for a unit price or a table such as “Liquid Emotions prices”. When the selected league has Currency Exchange data that can answer directly, the app shows it without using an AI question. Related requests may include prices and exchange rates in the AI context.
    Exa receives public game terms and your IP address. The app excludes your original question, item text, character and installation ID from the search.
    The AI server uses the free Cloudflare model to answer with search excerpts. You can open cited sources or other search results even when the AI limit is reached. Web search never switches to a paid model.
  - Ask AI (free mode, 100 questions a day): type your question and click Send or press Enter. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
