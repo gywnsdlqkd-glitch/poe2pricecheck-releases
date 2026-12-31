@@ -100,7 +100,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 흐린 줄 = 집계에서 뺀 매물 (오른쪽에 이유)
     - 이름 앞 초록 점 = 판매자 접속 중 · 빈 점 = 미접속
  4. 검색 조건
-    - 장비 매물은 내 옵션 수치의 100%부터 검색. 생명력 +115라면 기본 최소값은 115
+    - 장비 매물의 최소값은 설정의 "매물 검색 기준"을 따름. 생명력 +120이면 기본 100%에서 120, 90%에서 108
     - 체크·최소값·최대값·베이스·기간을 바꾸면 매물 목록과 거래소 링크만 바뀜. 매물이 0건이어도 상단의 시세와 신뢰도는 그대로 유지
     - 시세를 다시 계산하려면 새로고침. 조건을 직접 바꿔 두었다면 목록에는 변경한 조건을 유지
     - 체크·최소/최대값을 바꾸면 잠시 뒤 자동으로 다시 검색 (수치 칸은 손을 멈추고 1.5초 뒤 · Enter = 즉시 검색)
@@ -121,7 +121,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 미확인 아이템은 식별 "아니요"로 검색 ("모두"로 바꾸면 확인된 매물도 함께 검색)
     - 그래프 (화폐류·일부 젬) = 창 아래쪽에 값과 거래량 막대. "7일"(날짜별) · "24시간"(시간별) 단추로 전환 · 마우스를 올리면 그때의 값과 거래량
     - 마법·희귀 장비와 주얼의 첫 즉시 구입 매물이 10건 미만이면 시세 계산에 쓸 매물을 추가로 비교
-      · 수치 하한을 낮춰도 10건 미만이면 시세 계산에만 배점이 낮은 조건부터 하나씩 해제. 매물 목록과 검색 조건은 원래 수치 유지
+      · 수치 하한을 낮춰도 10건 미만이면 시세 계산에만 배점이 낮은 조건부터 하나씩 해제. 매물 목록과 검색 조건은 선택한 기준 유지
       · 점수는 체크하지 않은 옵션도 포함. 가격 위에 마우스를 올리면 내 점수, 매물에 올리면 해당 매물과 내 점수를 확인
       · 희귀·마법 장비는 남은 접두·접미와 제작 가능 등급도 고려. 타락·복제·변경 불가 장비와 일반 장비에는 제작 점수를 더하지 않음
       · 현재 매물 없이 점수로만 계산한 범위는 신뢰도 낮음. 실제로 그 값에 팔린다는 뜻은 아님
@@ -369,7 +369,10 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 이름이 모호하거나 주소가 너무 길어 같은 조건을 옮길 수 없으면 원래 거래소에서 엶
  - 한글·영문 아이템을 자동으로 구분. 언어가 바뀌어도 리그와 장비 기록은 그대로
  - 리그는 선택 즉시 적용. 옆의 둥근 화살표는 리그 목록만 새로 고침
- - 검색 범위는 자동 적용. 이전에 고른 비율은 새 조회에 쓰지 않음
+ - 매물 검색 기준은 100%(기본) · 95% · 90% · 85% · 80% 중 선택. 낮을수록 더 넓게 검색하며 선택은 자동 저장
+   · 현재 장비의 자동 최소값과 새 장비에 적용. 직접 고친 범위, 아이템 레벨, 홈, 퀄리티, 스킬 단계는 유지
+   · 시세와 신뢰도는 그대로 유지. 매물 조건이 달라지면 목록을 따로 조회할 수 있음
+ - 시세 계산에 쓰는 비교 매물은 자동으로 범위를 조절
    · 생명력 +134의 현재 등급이 120~139라면 120부터 검색. 다음 등급이 100~119라면 다음 검색은 100부터
    · 등급을 확인하지 못한 옵션과 DPS 등 등급이 없는 수치는 기존 기본 조건 유지
    · 조건이 달라질 때마다 검색 한도 사용. 상세는 한 번에 최대 10건이며 이전에 받은 매물은 재사용할 수 있음
@@ -407,7 +410,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.59 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.60 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -475,7 +478,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - The sliders icon opens settings. Press Esc to close settings first. My Guide stays in place when you work on a second monitor and moves behind windows covering the game.
  - Click "Check updates" in settings. If you have the latest version, "Up to date" appears in green next to the version number. New versions install themselves while the price window is closed or unused for 30 minutes
  - Select "Terms of use" at the bottom of settings to read the terms and open source notices.
- - Gear listings start at 100% of your item's rolled values. Changing filters updates the listings and trade link while keeping the estimate and confidence level. The scales open the visible search, and a listing shortcut opens that offer.
+ - Gear listings start at 100% of your item's rolled values by default. Changing filters updates the listings and trade link while keeping the estimate and confidence level. The scales open the visible search, and a listing shortcut opens that offer.
  - If fewer than 10 instant buyouts match, the app can compare lower tiers of magic or rare gear for pricing. It can lower defence and DPS in 10% steps and finally check for modifiers with a minimum of 1. The displayed filters and listings stay unchanged. Time and request limits can stop the search before 10 offers.
  - When only one or two offers with different stats are available for a rare attack weapon, the app can temper high estimates using the previous day's asking prices for the same league, weapon type and score band.
  - Compare total and physical DPS side by side for attack weapons. A dash means the value is unavailable. A reported zero stays 0.
@@ -549,6 +552,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
  - When no listing reaches a newly prioritized stat minimum, a consistent price trend among lower rolls can support an estimated range.
  - Open Settings from the My Guide title bar or the top of a standalone price window.
+ - Listing minimum sets automatic minimums to 100% (default), 95%, 90%, 85% or 80% of your gear's stats. At 90%, +120 Life searches for at least +108. Your choice is saved. Manual ranges, item level, sockets, quality and skill levels stay the same. Different filters may require a separate listing search.
  - The Trade links setting applies only to the bottom trade button and each listing shortcut. Select Kakao, Global or Auto (Kakao for Korean items and Global for English items). The app remembers your choice. If the same filters cannot be preserved, the original site opens.
    When opening Kakao, if the full link is too long and no Kakao search ID is available, clicking “View on trade site” requests an ID once and reuses it.
  - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of the keys that open the character panel or inventory, and at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. When you ask AI a question or open those panels, the current area and a change of character are read from the area lines of the game's log file; chat lines are dropped at once
