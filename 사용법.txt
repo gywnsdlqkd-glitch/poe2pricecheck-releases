@@ -21,19 +21,20 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
     - 같은 키로: 헌정품 창 · 전쟁 약탈품 창 · 전투의 전리품 창 = 강조 · 룬형태 조합 창 = 필터 강조 · 화폐 교환 창 = 교환비와 추천 화폐 · 소지품 빈 곳 = 나만의 길잡이 · 화폐 보관함 = 보관함 합계 (아래의 각 절)
     - 기본 조회는 Ctrl+E. 예전처럼 Ctrl+C로 시세 창만 열려면 설정의 단축키 칸에서 Ctrl+C 입력
  3. 창 읽는 법
-    - 큰 숫자 = 적정 시세 (매물이 주로 쓰는 화폐로 표시)
+    - 큰 숫자 = 적정 시세 (1신성 이상 = 신성 · 1카오스 이상 = 카오스 · 그 아래 = 엑잘)
       희귀 장비는 동급 즉시 구입 매물이 3건 이상 모인 낮은 가격대를 먼저 확인
       예를 들어 100엑잘 8건과 150엑잘 4건이면 100엑잘을 표시. 같은 판매자의 다른 매물도 한 건씩 계산
       ‘이 가격대’는 표시한 등록가에서 위아래 10% 이내인 동급 즉시 구입 매물 수
       신뢰도는 3건부터 보통, 8건 이상이고 가격 차이가 10% 이내면 높음. 오래된 매물이나 큰 가격 차이가 있으면 낮아질 수 있음
       즉시 구입 근거가 부족하면 동급 5건·판매자 3명 이상에서 중앙 호가를 사용. 아래 매물 목록은 동급 외의 매물과 원래 등록가도 그대로 표시
       길잡이에는 금액만 표시. 동급 매물이 적으면 최근 즉시 구입 매물로 추정하며 신뢰도는 낮음으로 표시
-      가격이나 신뢰도에 마우스를 올리면 동급·유사 매물 수 등 비교 근거를 확인할 수 있음
+      신뢰도에 마우스를 올리면 동급·유사 매물 수, 비교 기준, 환율 상태 등 가격의 근거 확인
       새로 중요해진 옵션의 기준에 닿는 매물이 없으면 같은 베이스에서 수치에 따른 호가 차이가 뚜렷할 때만 해당 차이를 추정에 사용
       동급 매물이 없어도 주요 수치와 옵션이 가까운 즉시 구입 매물이 3건 이상 모이면 가격대 비교
-      동급 매물 부족 = 유사 매물로도 가격을 추정하기 어려운 상태
+      퀄리티가 붙은 반지·목걸이는 아이템 창에 보이는 수치(퀄리티 적용 후)로 검색
+      동급 매물이 부족한 마법·희귀 장비도 받은 매물과 옵션 점수로 추정 시세를 표시. 신뢰도는 낮음
       마법·희귀 장비의 검색 결과가 일부만 확인되면 확인된 매물과 장비 점수로 가격을 추정하고 신뢰도를 낮음으로 표시
-      재검색 실패 등으로 결과를 검증할 수 없으면 ‘시세 확인 보류’ 아래에 이유를 표시
+      재검색에 실패하면 그때까지 받은 매물로 추정하고 신뢰도 툴팁에 이유를 표시
       육척봉의 ‘명중 시 혼미’ 고정 옵션에 확률 검색 조건이 없으면 체크해도 혼미 여부만 검색
       의식 단검의 매복 명중 고정 옵션도 거래소에서 비율을 지정할 수 없으면 타락한 피 유발 여부만 검색
       일반 장비에서 원소 저항이 룬에만 있으면 합계는 기본 해제. 저항도 비교하려면 직접 체크
@@ -61,7 +62,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       표본이 부족하면 부위별 기본 점수 환산표 사용. 둘 다 신뢰도 낮음으로 표시하며 가격 위에 마우스를 올리면 근거 확인 가능
       같은 옵션 가중치를 써도 조회 시각·조건과 매물이 없을 때 참고하는 최근 조회 이력에 따라 시세는 달라질 수 있습니다.
       동급 즉시 구입 매물이 6시간 이상 남아 있고 권장 등록가가 미판매 최저가의 2배를 넘으면 미판매 최저가를 표시. 6시간이 안 됐으면 신뢰도만 낮춤
-    - 그 옆의 "≈ 2.57" = 같은 값의 환산 (1 카오스 이상 = 엑잘과 카오스 · 1 신성 이상 = 엑잘과 신성 · 1 카오스 미만 = 엑잘만)
+    - 그 옆의 "≈ 77.7" = 같은 값을 한 단계 아래 재화로 환산 (신성 → 카오스 · 카오스 → 엑잘)
     - 숫자 뒤의 그림 = 재화 (마우스를 올리면 이름: 신성한 오브 · 엑잘티드 오브 · 카오스 오브 …)
     - 가격에 마우스를 올리면 등록가 주변 매물의 범위를 확인. 일반 중앙 호가의 범위는 가운데 50%. 매물 목록 위 오른쪽 "12 ~ 20 엑잘"은 목록의 가격 범위
     - 검색 조건 → 옵션 분석 → 이 장비에서 붙은 옵션의 활용 빌드와 이유를 확인. 부위별 참고표에서 부위를 선택하면 과거 호가를 비교한 항목과 활용 예시를 구분해 표시
@@ -151,11 +152,11 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       · 메뉴에서 "실행 점검"을 누르면 질문을 보내지 않고 공식 프로그램과 일반 권한 실행을 확인. 로그인과 사용 한도는 별도로 확인
    3. 질문 입력 후 Enter. 응답이 없으면 공식 프로그램에서 로그인·사용 한도·버전을 확인. 무료 AI로 자동 재전송하지 않음
  - 두 창이 마지막 선택을 공유함. 다른 창에 이미 쓰고 있거나 보낸 질문은 원래 선택을 유지함. 직전 문답은 같은 AI일 때만 전달
- - 개인 AI는 공식 프로그램에 질문과 관련 게임 규칙, 캐릭터·지역 정보, 아이템 질문에는 아이템·시세·저항 변화도 함께 전달
+ - 개인 AI는 공식 프로그램에 질문과 관련 게임 규칙, 아이템 질문에는 아이템·시세도 함께 전달
    · 직접 입력한 글은 그대로 보냄. 이미지·설치 번호 제외. 제작자 AI 서버 미사용. 이 앱은 로그인 정보를 읽거나 저장하지 않음
    · 웹 검색이 쓰일 수 있음. 이용 한도·비용·기록 보관은 해당 계정과 서비스의 정책·설정에 따름
  - 장비를 조회하면 나만의 길잡이 아래에 장비 시세가 함께 표시됨
-   · 캐릭터 요약 바로 아래 입력 칸에서 해당 장비에 대해 질문. Enter로 전송. 같은 아이템에서 Ctrl+E를 다시 누르면 바로 입력
+   · 제목 바로 아래 입력 칸에서 해당 장비에 대해 질문. Enter로 전송. 같은 아이템에서 Ctrl+E를 다시 누르면 바로 입력
    · 장비 시세를 접어도 대화와 쓰던 글은 유지. 돋보기를 누르면 시세 목록 없이 기본 게임 질문 표시
    · 화폐와 경로석 등은 따로 열림. 이때는 시세 창 하단에서 아이템에 대해 질문
    · 예: "이거 얼마에 팔면 적당해?" · "빈 접두어에 뭘 붙이면 이득이야?"
@@ -166,13 +167,14 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · 별도 시세 창과 길잡이는 처음부터 겹쳐 놓을 수 있음. 두 창의 테두리를 가까이 끌어 놓으면 잡은 창만 가지런히 붙음
  - 게임 질문: 아이템이 없는 곳에서 Ctrl+E → 질문 창에 입력
    · 예: "카오스 저항은 어떻게 올려?" · "경로석 등급은 어떻게 올려?"
+   · 고유 아이템은 이름이나 효과로 질문. 예: "헤드헌터 옵션이 뭐야?" · "동결 면역 주는 고유 아이템 있어?"
  - 대화 글은 마우스로 긁어 Ctrl+C로 복사
  - 게임을 눌러도 질문 창은 그대로 유지. 키보드만 게임으로 넘어감
    · 이어서 쓰기 = 질문 창 안 클릭 또는 소지품이나 게임의 빈 곳에서 Ctrl+E
  - 시세 창에서 대화 중에는 매물 칸이 접히고 자리가 좁으면 검색 조건도 접힘. 제목을 누르면 그 칸만 다시 펼쳐짐
  - 질문 입력 후 오른쪽 전송 단추 또는 Enter로 보내기. 무료 AI는 필요한 자료를 자동으로 검색함. “웹 검색 없이”라고 요청하면 검색 생략
    “액체 감성 시세표 알려줘”처럼 단가나 표만 물으면 선택한 리그의 화폐 거래소 자료로 바로 답할 수 있는 경우 AI 횟수를 쓰지 않음. 관련 질문에는 확인한 시세와 환율을 AI에 전달할 수 있음
-   검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문, 첨부 이미지와 캐릭터 정보는 Exa에 보내지 않음
+   검색어는 공개 게임 용어만 사용. Exa에 검색어와 접속 주소가 전달됨. 질문 원문과 첨부 이미지는 Exa에 보내지 않음
    일반 질문과 웹 검색, 사진 판독 모두 Claude 우선 사용. 답변 시작 전에 Claude 예산이나 개인별 Claude 한도에 도달하거나 Claude를 쓸 수 없으면 남은 무료 한도 안에서 Gemma로 전환. 인용한 글은 ‘웹 출처’, 인용이 확인되지 않은 글은 ‘검색 결과’에서 열기
    무료 AI 이용자에게 추가 요금 없음. 답변이 없어도 검색된 자료가 있으면 링크로 확인 가능
  - 무료 AI 이미지 첨부: 클립 단추 · Ctrl+V · 파일 끌어 놓기 (한 장). 첨부한 이미지를 누르면 크게 보임
@@ -186,28 +188,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    · Esc는 길잡이가 펼쳐져 있거나 돋보기만 남아 있어도 닫기. 빈 곳에서 Ctrl+E로 다시 열기
    · 설정·옵션 분석·확대 이미지가 열려 있으면 Esc로 해당 창부터 닫기
  - 질문 칸 왼쪽 서비스 단추에 마우스를 올리면 보내는 내용과 보관 기간을 확인할 수 있음
- - 내 캐릭터: 캐릭터 창(C)과 소지품 창(I)을 열 때 수치와 장비 변화를 자동으로 읽음. 장비 위에서 Ctrl+E로 이름과 옵션 확인
-   · 화면은 창을 여는 키를 누를 때 한 번만 읽고, 저장하거나 보내지 않음. 현재 지역과 캐릭터 변경은 게임 기록 파일의 지역 줄에서만 확인 (대화 등 다른 줄은 즉시 폐기)
-   · 레벨 표기가 흐리면 같은 화면에서 다시 확인. 직업이나 레벨을 확인하지 못하면 캐릭터 창을 가리지 않게 다시 열기
-   · 캐릭터 이름은 저장하지도 보내지도 않음. 나만의 길잡이에서 제목 아래 레벨과 직업이 보이는 줄을 누르면 장비 10칸 확인
-   · 저항은 화염·냉기·번개·카오스 순서. 장비 변경 전 수치인지 확인하려면 해당 줄이나 저항 아이콘에 마우스 올리기
-   · 장비 3/10에서 빨간 3은 지금까지 확인한 칸 수. 열 칸을 모두 확인하면 기본색으로 돌아옴
-   · 이번에 Ctrl+E로 확인한 착용 장비는 바로 표시. 직업과 수치를 확인하려면 캐릭터 창(C)을 다시 열기
-   · '그림 확인'은 이름과 옵션 확인 전 상태. 해당 칸의 장비 위에서 표시된 단축키 사용 (기본 Ctrl+E)
-   · 양손검은 주무기의 홈과 흐린 보조 그림까지 대조한 뒤 보조 칸을 양손 무기로 표시. 다른 보조 장비가 보이면 별도 취급
-   · 현재 직업을 확인한 뒤 펼치면 ‘남은 칸’에 확인할 부위와 단축키 표시
-   · 10/10은 빈 칸과 양손 무기의 보조 칸까지 모두 확인한 상태. 실제 착용 수는 따로 표시
-   · 직접 복사(Ctrl+C) 모드에서는 앱 조회 단축키 설정 필요
-   · 직업·레벨 확인 전에는 장비 글과 칸 상태를 이 PC에 따로 보관. 같은 플레이 중 직업·레벨을 확인하면 이번 기록만 자동 연결
-   · 캐릭터 요약 펼치기 → 장비 목록 아래 '미연결 장비'에서 현재 리그의 기록을 좌우 화살표로 넘기기. 장비 이름에 마우스를 올리면 읽은 글 표시
-   · 장비 글이 있는 기록은 최근 16개, 그림 확인 상태만 있는 기록은 최근 8개까지 보관. 그림 자체와 캐릭터·계정 이름은 제외
-   · 게임·앱 재시작, 캐릭터 선택, 리그 변경 후에는 이전 미연결 기록은 열람만 가능. 현재 직업·레벨 확인 후 장비 위에서 조회 단축키로 다시 등록
-   · 같은 직업·레벨이어도 새 플레이에서는 ‘지난 장비’로 표시하고 AI 질문에서 제외. 새로 조회한 장비와 섞일 수 있는 이전 한 벌은 미연결 장비에서 확인
-   · 무료·개인 AI에는 이번에 확인한 캐릭터 정보만 전달. 지난 기록이나 미연결 장비를 열어도 해당 기록은 전송하지 않음
- - 장비 교체 비교: 착용한 장비 위에서 Ctrl+E → 캐릭터 창(C) 열기 → 바꿀 아이템 위에서 Ctrl+E → AI 질문
-   · 확인한 고정 저항 옵션의 차이를 계산. 반지는 왼쪽과 오른쪽을 따로 비교
-   · 최근 저항 합계를 읽었을 때만 상한 적용 전 예상치 포함. 실제 착용 후 수치는 캐릭터 창에서 확인
- - 무료 AI가 받는 것: 질문 · 같은 AI와 나눈 직전 문답 · 아이템 정보 · 시세 창의 값 · 장비 교체 시 저항 변화(계산 가능할 때) · 내 캐릭터(직업 · 레벨 · 능력치 · 저항 · 생명력 · 정신력 · 장비) · 현재 지역 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄. 게임 질문에는 조회 중인 아이템 정보와 시세 창의 값을 보내지 않음
+ - 무료 AI가 받는 것: 질문 · 같은 AI와 나눈 직전 문답 · 아이템 정보 · 시세 창의 값 · 첨부 이미지 · 무작위 설치 번호 → 제작자의 AI 서버 (Cloudflare). 질문할 때만 보냄. 게임 질문에는 조회 중인 아이템 정보와 시세 창의 값을 보내지 않음
  - 보내지 않는 것: 판매자 이름 · 계정 이름 (직접 쓴 글과 첨부 이미지는 그대로 전송). 질문과 답변은 제작자의 서버에 저장하지 않음
    · 답변은 Anthropic의 Claude 또는 Cloudflare의 Gemma가 작성. Anthropic에는 설치 번호 대신 날마다 바뀌는 값을 보내며, 보낸 내용은 AI 학습에 쓰지 않음
    · Anthropic은 보통 30일 안에 삭제 (규정 위반이 의심되는 내용은 더 오래 보관할 수 있음)
@@ -368,7 +349,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - 거래소 링크 = 시세 창 하단의 저울과 매물 줄의 "바로가기"에만 적용. 선택은 자동 저장
    · 자동 (아이템 언어) = 한글은 카카오, 영어는 글로벌. 원하는 사이트를 직접 고를 수도 있음
    · 이름이 모호하거나 주소가 너무 길어 같은 조건을 옮길 수 없으면 원래 거래소에서 엶
- - 한글·영문 아이템을 자동으로 구분. 언어가 바뀌어도 리그와 장비 기록은 그대로
+ - 한글·영문 아이템을 자동으로 구분. 언어가 바뀌어도 리그는 그대로
  - 리그는 선택 즉시 적용. 옆의 둥근 화살표는 리그 목록만 새로 고침
  - 매물 검색 기준은 100%(기본) · 95% · 90% · 85% · 80% 중 선택. 낮을수록 더 넓게 검색하며 선택은 자동 저장
    · 현재 장비의 자동 최소값과 새 장비에 적용. 직접 고친 범위, 아이템 레벨, 홈, 퀄리티, 스킬 단계는 유지
@@ -412,7 +393,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 
 ■ 업데이트
  ※ 새 버전이 나오면 시세 창을 닫고 3분쯤 지난 뒤 스스로 설치됨 (창을 열어 두었으면 30분 동안 쓰지 않은 뒤)
-    (다음에 시세 창을 열면 맨 아래에 "0.9.66 업데이트 완료"가 한 번 보임)
+    (다음에 시세 창을 열면 맨 아래에 "0.9.67 업데이트 완료"가 한 번 보임)
  1. 설정 창 오른쪽 아래에서 "업데이트 확인" 누르기
     - "확인 중…" 뒤에 새 버전이 없으면 버전 번호 옆에 초록색으로 "최신 버전" 표시
     - 확인에 실패하면 단추 아래에 까닭이 나옴
@@ -444,7 +425,8 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ 알아 둘 점
  - 게임에 갈 키를 대신 받는 것은 둘뿐: 정해 둔 단축키 · 시세 창이나 길잡이(돋보기 포함)가 보이고 게임이 앞에 있는 동안의 Esc. 윈도우에 단축키로 등록해서 받고, 그 밖의 키는 가로채지 않음
  - 복사된 글이 아이템 글인지 확인하고, 아니면 저장하거나 보내지 않음
- - 화면은 단축키를 한 번 누를 때, 그리고 캐릭터 창이나 소지품 창을 여는 키를 누를 때 많아야 한 번 읽음 (단축키는 아이템 위가 아닐 때 · 영혼의 우물에 든 아이템 · 캐릭터 창의 장비). 게임의 설정 파일과 아이템 필터 파일도 읽음 (바꾸지 않음). 게임 메모리는 읽지 않음
+ - 화면은 단축키를 한 번 누를 때 많아야 한 번 읽음 (아이템 위가 아닐 때 · 영혼의 우물에 든 아이템). 게임의 설정 파일과 아이템 필터 파일도 읽음 (바꾸지 않음). 게임 메모리는 읽지 않음
+ - 길잡이를 처음 띄울 때는 게임 기록 파일에서 지역 입장 줄만 확인 (대화 등 다른 줄은 즉시 폐기)
  - 단축키를 한 번 누를 때 게임에 복사(Ctrl+C)를 많아야 한 번 보냄 (옵션 등급이 함께 오지 않는 게임이면 다음부터 Ctrl+Alt+C · 그 밖의 입력은 보내지 않음)
  - 거래소는 요청 횟수를 제한함. 창 아래에 "요청 제한"이 뜨면 적힌 시간만큼 기다리기
  - 단축키를 눌렀는데 "아이템 정보 없음"이 뜨면: 아이템 위에 마우스가 있는지, 게임 창이 앞에 있는지 보기
@@ -474,7 +456,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
 ■ English (the program shows English when Windows is not set to Korean)
  - Run Poe2PriceCheck.exe. It stays in the notification area (right side of the taskbar)
  - In game, hover an item and press Ctrl+E. The price window opens. The same key frames the Ritual Favours list, the War Spoils and the Spoils of Battle, highlights Runeshape rewards using your item filter, compares currencies in the Currency Exchange and adds up your currency (see below)
- - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). The "≈" value next to the price is the same price converted: Exalted and Chaos from 1 Chaos up, Exalted and Divine from 1 Divine up
+ - The picture after a number is the currency; hover it for the name (Divine Orb, Exalted Orb, Chaos Orb). Prices use Divine from 1 Divine up, Chaos from 1 Chaos up and Exalted below that. The "≈" value is the same price one currency lower (Divine → Chaos, Chaos → Exalted)
  - If only item lookups need Ctrl+C, check the notice under the hotkey. When the copy key cannot reach the game, screen lookups can still use the configured key. To select direct copy, click the hotkey box in settings and press Ctrl+C. The game also starts with Ctrl+E on one skill slot: if you use that slot, change one of the two keys
  - Press Esc to close My Guide and the price window. Click ⌃ to keep the magnifying glass on screen. Click the glass to open My Guide without the item panel. Press Esc again for the game menu.
  - The sliders icon opens settings. Press Esc to close settings first. My Guide stays in place when you work on a second monitor and moves behind windows covering the game.
@@ -499,7 +481,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Spoils of Battle uses the same frames as Ritual Favours. Taking even one item clears all marks. In all three panels, only framed currencies show prices, based on Currency Exchange history and stack size. ≥ means at least that much. "Unpriced" means the value is unknown. A stack worth 10 Exalted Orbs or more can get a gold frame even if hidden. Highlighting uses no trade searches. Pressing Ctrl+E over an item may also open a separate price check for that item.
  - In Runeshape Combinations, point to an empty spot and press Ctrl+E. A border marks rewards with a sound, persistent beam or minimap icon in your selected item filter. Scroll and press again to check the new rows. No prices are fetched or reused. See the Runeshape tab in Market for prices.
  - Currency Exchange: pick an item and press Ctrl+E with the pointer away from items. The left panel (Sell) shows what to ask for when selling the item you have. The right panel (Buy) shows what to pay for the item you want. Only the relevant panels appear. Ratios use the last 6 hours of trades in Exalted, Chaos and Divine Orbs. The gold frame and "Best" mark the recommended currency. Percentages show the difference. When selling, compare total gold fees for the coins you receive. Within 5% of the best price, the lowest fee wins. Enter an amount to compare whole coins. "Few trades" means no recommendation. "Too few" means less than one coin. You can click inside the exchange without clearing the panels. Press Ctrl+E again to read changes. Panels clear after 90 seconds, on clicking outside or the close button, pressing Esc or a game panel key, or leaving the game. On narrow screens (4:3 or 5:4), rates appear below the opposite slot and clear on any click or after 30 seconds
- - Currency total: open your inventory or currency stash and press Ctrl+E over an empty cell. A card shows what all visible currency is worth; cells it could not read or that are covered are counted separately and not added
+ - Currency total: open your currency stash and press Ctrl+E over an empty cell. A card shows what all visible currency is worth; cells it could not read or that are covered are counted separately and not added
  - Moving to another PC: exit the program on both PCs, then copy the %APPDATA%\Poe2PriceCheck folder to the same place on the new one. Settings, watchlist and alerts come along. Check "Start with game" on the new PC
  - Right-click the system tray icon and choose "Open window" to resume AI chat, even when the game is closed. Double-click the icon to open the price window, where you can access settings.
  - Click the service icon and name in either question bar to open “Choose AI service”. Free AI is the default. Each answer shows its source.
@@ -508,7 +490,7 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
       Claude Code is not enabled in this release.
    2. Select Gemini or Codex. The menu detects the program, not your login. Use the launch check to test the official program without sending a question. This does not check sign-in or quota. The app remembers the selection. Drafts in the other window keep their AI.
    3. Send a question. On failure, check sign-in, usage limits and the installed version. Questions never switch services automatically.
-   Personal AI uses the official local program. Your question may include the previous exchange with that AI, game rules, character and area, item details, prices and resistance estimates. Typed text is sent as entered. Images and the installation ID are omitted. The author's AI server is not involved. PriceCheck never reads or stores login credentials. Web search may be used. Your provider's terms, limits, billing and retention settings apply.
+   Personal AI uses the official local program. Your question may include the previous exchange with that AI, game rules, item details and prices. Typed text is sent as entered. Images and the installation ID are omitted. The author's AI server is not involved. PriceCheck never reads or stores login credentials. Web search may be used. Your provider's terms, limits, billing and retention settings apply.
  - An empty list keeps its heading and shows the message inside. With no comparable listings, the estimate can use similar gear from recent checks in the same league.
    For overly complex searches the app may retry once and check excluded mirrored or double-corrupted items locally. Opening the original filters in the browser can still encounter the trade limit.
  - My Guide starts as a magnifying glass once you enter a game area. Click it to expand. If entry cannot be detected, press Ctrl+E over empty space. No AI request is sent until you ask. "Start with game" is on by default from version 0.9.47. You can turn it off in settings.
@@ -516,40 +498,27 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
    The folded icon can reach the right edge. Its separate position lasts until you exit the app.
  - Free AI looks up relevant public game terms automatically, even when a picture is attached. You can ask it to skip web search. Exa never receives attachments.
    Ask for a unit price or a table such as “Liquid Emotions prices”. When the selected league has Currency Exchange data that can answer directly, the app shows it without using an AI question. Related requests may include prices and exchange rates in the AI context.
-   Exa receives public game terms and your IP address. The app excludes your original question, item text, character and installation ID from the search.
+   Exa receives public game terms and your IP address. The app excludes your original question, item text and installation ID from the search.
    Free AI tries Claude first for general questions, web answers and image reading. If the shared daily budget or your Claude allowance runs out or Claude is unavailable, the app can switch to Gemma before a reply starts, within the remaining free quota and at no charge to you. You can open cited sources or other search results even when the AI limit is reached.
- - Ask AI (free mode, 100 questions a day): type your question and click Send or press Enter. Gear prices appear below the character summary and question box in My Guide. The box now asks about that item.
+ - Ask AI (free mode, 100 questions a day): type your question and click Send or press Enter. Gear prices appear below the question box in My Guide. The box now asks about that item.
    Folding My Guide keeps chat and drafts. The icon opens the game question view without gear prices. Click ✕ in the title bar to close the whole window.
    Separate price windows for currency and waystones keep their input at the bottom. Windows may overlap. Drop one close to another to align their edges. Press Ctrl+E again on the same item to focus the box. Press Ctrl+E over an empty spot to ask about the game instead. You can attach one picture and click it to enlarge. Hover over the service button for details
    You can keep playing while you wait. Click the game to return keyboard focus. Click ⌃ to fold My Guide into a translucent magnifying glass. Click the icon to return to your draft and chat. Hovering brightens the icon without changing its size or position. To close My Guide, expand it and click ✕. A gold dot means a reply is in progress, green means it arrived, and red means it failed. The guide stays folded.
    Esc closes My Guide even when only the magnifying glass is visible. Press Ctrl+E away from an item to reopen it. Esc dismisses an enlarged image first.
    Listings collapse during a conversation. Search filters also collapse if space is tight. Click either heading to expand just that section.
-   Press Ctrl+E over equipped gear to show it right away. Open the character panel (C) to confirm your class and stats. Hover over a row or resistance icon to check for values read before a gear change.
-   The app neither stores nor sends your character's name. Expand the character summary in My Guide to review all ten slots.
-   Hover over an icon to see the applied Fire, Cold, Lightning or Chaos resistance. The number of checked slots stays red until you reach 10/10.
-   If you see "Previous", reopen the character panel in the game with its assigned key (C by default).
-   "Icon seen" means the name and modifiers are still unknown. Hover over the equipped item and use the hotkey shown (Ctrl+E by default).
-   Once your class is confirmed, expand the character summary to see which slots still need checking and the hotkey to use.
-   At 10/10, the panel shows the equipped item count separately from empty slots and the off hand used by a two-handed weapon.
-   Direct copy (Ctrl+C) requires switching to an app hotkey to link items.
-   Until the app reads your class and level, it saves gear details and slot status separately on this PC. Only the current record links automatically when your class and level are confirmed during the same play session.
-   Expand the character summary, select "Unlinked gear" below the equipment slots and use the arrows to browse records for your league. Hover over an item name to read its details.
-   The app keeps the latest 16 records with item text and 8 with icon status only. These records exclude images, character names and account names.
-   After restarting the game or app, visiting character selection or changing leagues, earlier unlinked records are read-only. To register your current gear, confirm your class and level, then use the lookup hotkey over each item.
-   Even if class and level match, “Previous gear” is excluded from AI. Once you check gear again, look under “Unlinked gear” for any earlier set that could otherwise be mixed in.
-   Both free and personal AI receive character details only for the character confirmed in this session. Viewing previous or unlinked records does not attach them to your question.
-   In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, your character (class, level, attributes, resistances, life, spirit and gear) and current area, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. Anthropic’s Claude or Cloudflare’s Gemma generates answers without using the content for training. Anthropic receives a value that changes daily in place of the installation ID and normally deletes the content within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
- - Korean and English item text is detected automatically. Your selected league and saved gear stay the same.
+   In free mode, the app sends your question, the last exchange with that AI, item details, values in the price window, any attached image and a random installation ID to the author's AI server (Cloudflare). Seller and account names are excluded, but what you type and attach is sent as is. The author's server does not store questions or answers. Anthropic’s Claude or Cloudflare’s Gemma generates answers without using the content for training. Anthropic receives a value that changes daily in place of the installation ID and normally deletes the content within 30 days. Usage and irreversible hashes of the installation ID and IP address are kept for two days to count questions (up to 30 days in recovery logs). Answers can be wrong
+ - Korean and English item text is detected automatically. Your selected league stays the same.
  - Choose a league to apply it immediately. The circular arrow reloads the league list.
  - For rare gear, the app looks for a lower price range with at least three comparable instant buyouts. Each listing counts, even if the seller has several. The list keeps the original asking prices.
- - The count under the suggested price covers comparable buyouts within 10% of it. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
+ - Rings and amulets with quality are searched by the values shown on the item, after quality.
+ - Hover over the confidence label to see how the price was worked out: comparable buyouts within 10% of it, the basis and the exchange rate status. Confidence starts at medium with 3 nearby listings and can reach high with 8 if the spread is within 10%. When buyout evidence is insufficient, the median requires at least 5 matches from 3 sellers.
  - Default filters and scores for magic and rare gear use separate daily weights by league and item type. With fewer than ten magic listings, automatic pricing can compare the current tier minimum and the next lower tier. If there are no matches and a tier range is unknown, it can look for the same modifier at a lower value. Manual edits are preserved.
- - The app automatically sends league, item type, rarity, modifier IDs, pair counts and median relative asking price differences from public offers to the pricing server. For rare gear, the app also sends score and price bands from at least five sellers when available. See Terms of Use, version 11.
+ - The app automatically sends league, item type, rarity, modifier IDs, pair counts and median relative asking price differences from public offers to the pricing server. For rare gear, the app also sends score and price bands from at least five sellers when available. See Terms of Use.
  - Each listing counts toward supply. Repeated listings by one seller count once when measuring a modifier's effect. After a new search, the list expands to show up to six rows.
  - On normal gear, total elemental resistance starts unchecked when only runes grant it. Select the total to include it in the search.
  - The dagger's Ambush modifier can be selected even when the trade site supports only its presence. In that case the displayed Corrupted Blood percentage is for reference.
  - The score includes unchecked modifiers. Hover over the price or a listing to see the comparison. On the first automatic instant buyout search for modifiable rare and magic gear, confirmed open prefixes and suffixes can affect the score. Normal items keep their original pricing.
- - If a rare gear search hits the result limit, a low-confidence range may still be available with complete listing details and current exchange rates. When a shorter search fails, the app explains why the price is unavailable.
+ - If a rare gear search hits the result limit, a low-confidence range may still be available with complete listing details and current exchange rates. When a shorter search fails, the price is estimated from the listings received and the confidence tooltip explains why. Magic and rare gear without enough comparable listings also shows a low-confidence estimate.
  - A score-based range with no current offers has low confidence. It can be far from actual offers. Manual edits survive refreshes. Reset restores the initial filters. Check the item anew to run automatic tier searches again.
  - Switching monitors keeps settings open. Drag the title to move the Terms or open source notices.
  - When no listing reaches a newly prioritized stat minimum, a consistent price trend among lower rolls can support an estimated range.
@@ -557,4 +526,4 @@ Path of Exile 2 에서 아이템 위에 마우스를 올리고 Ctrl+E 를 누르
  - Listing minimum sets automatic minimums to 100% (default), 95%, 90%, 85% or 80% of your gear's stats. At 90%, +120 Life searches for at least +108. Your choice is saved. Manual ranges, item level, sockets, quality and skill levels stay the same. Different filters may require a separate listing search.
  - The Trade links setting applies only to the bottom trade button and each listing shortcut. Select Kakao, Global or Auto (Kakao for Korean items and Global for English items). The app remembers your choice. If the same filters cannot be preserved, the original site opens.
    When opening Kakao, if the full link is too long and no Kakao search ID is available, clicking “View on trade site” requests an ID once and reuses it.
- - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of the keys that open the character panel or inventory, and at most once per press of Ctrl+E: away from items, on an item in the left or middle of the screen (where the ritual list, the War Spoils, the Spoils of Battle and the stash sit), or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. When you ask AI a question or open those panels, the current area and a change of character are read from the area lines of the game's log file; chat lines are dropped at once
+ - It reads copied text to look for item text; anything else is ignored, not saved, not sent. It does not hook keys or read game memory. The screen is read at most once per press of Ctrl+E: away from items, or on an item in the Well of Souls. The game's config and item filter files are read too; nothing of that is saved or sent. To show My Guide once you enter a game area, the area lines of the game's log file are read; chat lines are dropped at once
